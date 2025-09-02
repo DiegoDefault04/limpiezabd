@@ -1,0 +1,12202 @@
+[
+  {
+    "grupo": 2608,
+    "nombre_ejemplo": "Dr  ",
+    "cantidad": 11,
+    "ids": [
+      5680,
+      5681,
+      5682,
+      7746,
+      7850,
+      7851,
+      7949,
+      8562,
+      9621,
+      13722,
+      13731
+    ]
+  },
+  {
+    "grupo": 867,
+    "nombre_ejemplo": "PATRICIA PELLICANO ",
+    "cantidad": 8,
+    "ids": [
+      2174,
+      2877,
+      7478,
+      7558,
+      8550,
+      10109,
+      11096,
+      11656
+    ]
+  },
+  {
+    "grupo": 127,
+    "nombre_ejemplo": "JOSHUE EDUARDO VERGARA GAMEZ",
+    "cantidad": 7,
+    "ids": [
+      176,
+      10378,
+      10538,
+      10539,
+      12784,
+      13243,
+      14393
+    ]
+  },
+  {
+    "grupo": 1040,
+    "nombre_ejemplo": "HECTOR JESUS CERON GAMEZ",
+    "cantidad": 6,
+    "ids": [
+      2599,
+      7533,
+      15098,
+      17227,
+      17826,
+      19680
+    ]
+  },
+  {
+    "grupo": 3280,
+    "nombre_ejemplo": "Francisco Guerrero  ",
+    "cantidad": 6,
+    "ids": [
+      8369,
+      8425,
+      8426,
+      8692,
+      12252,
+      17215
+    ]
+  },
+  {
+    "grupo": 76,
+    "nombre_ejemplo": "LUZ ELENA MOJICA CONTRERAS",
+    "cantidad": 5,
+    "ids": [
+      103,
+      7591,
+      9175,
+      10328,
+      19175
+    ]
+  },
+  {
+    "grupo": 110,
+    "nombre_ejemplo": "FERNANDO HASFIELD ARISTA",
+    "cantidad": 5,
+    "ids": [
+      150,
+      7800,
+      8235,
+      9435,
+      12171
+    ]
+  },
+  {
+    "grupo": 323,
+    "nombre_ejemplo": "JULIETA MENDOZA PORRAS",
+    "cantidad": 5,
+    "ids": [
+      624,
+      4858,
+      9122,
+      9562,
+      13023
+    ]
+  },
+  {
+    "grupo": 655,
+    "nombre_ejemplo": "EDUARDO ROSAS HERNANDEZ",
+    "cantidad": 5,
+    "ids": [
+      1629,
+      1894,
+      7908,
+      12149,
+      18333
+    ]
+  },
+  {
+    "grupo": 783,
+    "nombre_ejemplo": "SALVADOR A. FUENTES ALEXANDRO",
+    "cantidad": 5,
+    "ids": [
+      1950,
+      4067,
+      4135,
+      7119,
+      7121
+    ]
+  },
+  {
+    "grupo": 1486,
+    "nombre_ejemplo": "GERARDO GUINTE ",
+    "cantidad": 5,
+    "ids": [
+      3658,
+      3680,
+      9634,
+      10694,
+      13339
+    ]
+  },
+  {
+    "grupo": 2532,
+    "nombre_ejemplo": "Francisco  ",
+    "cantidad": 5,
+    "ids": [
+      5401,
+      5516,
+      11665,
+      11879,
+      13159
+    ]
+  },
+  {
+    "grupo": 2779,
+    "nombre_ejemplo": "Dr. Joshue Vergara Gámez  ",
+    "cantidad": 5,
+    "ids": [
+      6427,
+      6544,
+      6547,
+      13213,
+      18086
+    ]
+  },
+  {
+    "grupo": 3859,
+    "nombre_ejemplo": "ALEJANDRO LIRA .",
+    "cantidad": 5,
+    "ids": [
+      10335,
+      10336,
+      11335,
+      11567,
+      19349
+    ]
+  },
+  {
+    "grupo": 25,
+    "nombre_ejemplo": "CARLOS HUMBERTO BRIONES LANDA",
+    "cantidad": 4,
+    "ids": [
+      31,
+      3865,
+      9884,
+      10658
+    ]
+  },
+  {
+    "grupo": 27,
+    "nombre_ejemplo": "CARLOS RUBEN SALINAS DORANTES",
+    "cantidad": 4,
+    "ids": [
+      33,
+      491,
+      8937,
+      10875
+    ]
+  },
+  {
+    "grupo": 39,
+    "nombre_ejemplo": "ERIC ACOSTA PONCE DE LEON",
+    "cantidad": 4,
+    "ids": [
+      49,
+      7837,
+      8958,
+      8959
+    ]
+  },
+  {
+    "grupo": 68,
+    "nombre_ejemplo": "ALFREDO DOMINGUEZ PEREGRINA",
+    "cantidad": 4,
+    "ids": [
+      94,
+      7041,
+      16747,
+      19625
+    ]
+  },
+  {
+    "grupo": 97,
+    "nombre_ejemplo": "FERNANDO LOZANO ZARAIN",
+    "cantidad": 4,
+    "ids": [
+      131,
+      468,
+      9786,
+      11776
+    ]
+  },
+  {
+    "grupo": 104,
+    "nombre_ejemplo": "JOSE ANTONIO SANCHEZ TOMAY",
+    "cantidad": 4,
+    "ids": [
+      140,
+      8059,
+      17015,
+      17972
+    ]
+  },
+  {
+    "grupo": 120,
+    "nombre_ejemplo": "FLAVIO  MALDONADO SALAZAR",
+    "cantidad": 4,
+    "ids": [
+      164,
+      14550,
+      15440,
+      16012
+    ]
+  },
+  {
+    "grupo": 126,
+    "nombre_ejemplo": "GUSTAVO JIMENEZ BRITO",
+    "cantidad": 4,
+    "ids": [
+      175,
+      12970,
+      13180,
+      13181
+    ]
+  },
+  {
+    "grupo": 142,
+    "nombre_ejemplo": "JOAQUIN ORREGO RUIZ",
+    "cantidad": 4,
+    "ids": [
+      201,
+      10044,
+      10166,
+      12229
+    ]
+  },
+  {
+    "grupo": 184,
+    "nombre_ejemplo": "DANIEL ARIZPE BRAVO",
+    "cantidad": 4,
+    "ids": [
+      301,
+      6495,
+      6496,
+      7350
+    ]
+  },
+  {
+    "grupo": 256,
+    "nombre_ejemplo": "JOSE CARLOS HERRERA GARCIA",
+    "cantidad": 4,
+    "ids": [
+      449,
+      3409,
+      4063,
+      7007
+    ]
+  },
+  {
+    "grupo": 283,
+    "nombre_ejemplo": "NORBERTO JUSTINO SANCHEZ FERNANDEZ",
+    "cantidad": 4,
+    "ids": [
+      517,
+      1649,
+      8511,
+      9809
+    ]
+  },
+  {
+    "grupo": 311,
+    "nombre_ejemplo": "JOSE RAMON MARTINEZ MORGADO",
+    "cantidad": 4,
+    "ids": [
+      596,
+      8630,
+      10061,
+      10062
+    ]
+  },
+  {
+    "grupo": 334,
+    "nombre_ejemplo": "NADIA ESPINOSA PINEDA",
+    "cantidad": 4,
+    "ids": [
+      646,
+      11928,
+      15248,
+      18359
+    ]
+  },
+  {
+    "grupo": 337,
+    "nombre_ejemplo": "LUIS CARLOS FERNANDEZ ALVAREZ",
+    "cantidad": 4,
+    "ids": [
+      650,
+      1646,
+      13865,
+      17767
+    ]
+  },
+  {
+    "grupo": 373,
+    "nombre_ejemplo": "JOSE MANUEL ALBISUA VERGARA",
+    "cantidad": 4,
+    "ids": [
+      756,
+      7168,
+      7169,
+      8294
+    ]
+  },
+  {
+    "grupo": 484,
+    "nombre_ejemplo": "MARIA DE JESUS GONZALEZ BLANCO",
+    "cantidad": 4,
+    "ids": [
+      1094,
+      12566,
+      12645,
+      12729
+    ]
+  },
+  {
+    "grupo": 604,
+    "nombre_ejemplo": "SANDRA NUÑEZ BARRERA",
+    "cantidad": 4,
+    "ids": [
+      1456,
+      1464,
+      5260,
+      11720
+    ]
+  },
+  {
+    "grupo": 657,
+    "nombre_ejemplo": "MANUEL CASTILLO ",
+    "cantidad": 4,
+    "ids": [
+      1632,
+      7259,
+      7260,
+      12186
+    ]
+  },
+  {
+    "grupo": 707,
+    "nombre_ejemplo": "OCTAVIO HERRERA OSORIO",
+    "cantidad": 4,
+    "ids": [
+      1769,
+      12324,
+      14516,
+      14996
+    ]
+  },
+  {
+    "grupo": 725,
+    "nombre_ejemplo": "JUAN CARLOS PEREZ  ALVA",
+    "cantidad": 4,
+    "ids": [
+      1818,
+      7126,
+      9825,
+      9826
+    ]
+  },
+  {
+    "grupo": 744,
+    "nombre_ejemplo": "MARCO ANTONIO GARCIA JUAREZ",
+    "cantidad": 4,
+    "ids": [
+      1858,
+      14613,
+      15617,
+      19527
+    ]
+  },
+  {
+    "grupo": 854,
+    "nombre_ejemplo": "ANTONIO ALAMEDA CHAVEZ",
+    "cantidad": 4,
+    "ids": [
+      2148,
+      4056,
+      7697,
+      15336
+    ]
+  },
+  {
+    "grupo": 940,
+    "nombre_ejemplo": "SERGIO ASSIA ROBLES",
+    "cantidad": 4,
+    "ids": [
+      2336,
+      4032,
+      9067,
+      18355
+    ]
+  },
+  {
+    "grupo": 960,
+    "nombre_ejemplo": "MARGARITA BARRIENTOS PEREZ",
+    "cantidad": 4,
+    "ids": [
+      2373,
+      6401,
+      8331,
+      14307
+    ]
+  },
+  {
+    "grupo": 1049,
+    "nombre_ejemplo": "SALVADOR INGMAR CONTRERAS RIVERA",
+    "cantidad": 4,
+    "ids": [
+      2619,
+      4200,
+      4308,
+      14229
+    ]
+  },
+  {
+    "grupo": 1069,
+    "nombre_ejemplo": "ISMAEL VENTA SOBERO",
+    "cantidad": 4,
+    "ids": [
+      2678,
+      9096,
+      18786,
+      19719
+    ]
+  },
+  {
+    "grupo": 1223,
+    "nombre_ejemplo": "FRANCISCO JAVIER GONZALEZ VIDAL",
+    "cantidad": 4,
+    "ids": [
+      3091,
+      13401,
+      15658,
+      17864
+    ]
+  },
+  {
+    "grupo": 1277,
+    "nombre_ejemplo": "J. CESAR GARIBAY DIAZ",
+    "cantidad": 4,
+    "ids": [
+      3233,
+      5083,
+      17875,
+      19847
+    ]
+  },
+  {
+    "grupo": 1462,
+    "nombre_ejemplo": "CHRISTIAN ISAAC VILLEDA SANDOVAL",
+    "cantidad": 4,
+    "ids": [
+      3610,
+      5235,
+      11949,
+      11950
+    ]
+  },
+  {
+    "grupo": 1560,
+    "nombre_ejemplo": "ROBERTO ESTRADA GOMEZ",
+    "cantidad": 4,
+    "ids": [
+      3783,
+      4807,
+      8487,
+      11560
+    ]
+  },
+  {
+    "grupo": 1708,
+    "nombre_ejemplo": "MA. FERNANDA GONZALEZ R.",
+    "cantidad": 4,
+    "ids": [
+      3957,
+      3976,
+      4010,
+      8654
+    ]
+  },
+  {
+    "grupo": 1725,
+    "nombre_ejemplo": "GIOVANI SORCIA .",
+    "cantidad": 4,
+    "ids": [
+      3977,
+      4722,
+      5887,
+      7018
+    ]
+  },
+  {
+    "grupo": 1948,
+    "nombre_ejemplo": "ROBERTO OSORIO ESCAMILLA",
+    "cantidad": 4,
+    "ids": [
+      4245,
+      10254,
+      12532,
+      17699
+    ]
+  },
+  {
+    "grupo": 1961,
+    "nombre_ejemplo": "ALEJANDRO CESAR YUNES ANCONA",
+    "cantidad": 4,
+    "ids": [
+      4261,
+      6152,
+      6153,
+      6589
+    ]
+  },
+  {
+    "grupo": 1989,
+    "nombre_ejemplo": "JOSUE RUIZ  ",
+    "cantidad": 4,
+    "ids": [
+      4294,
+      10846,
+      17189,
+      19022
+    ]
+  },
+  {
+    "grupo": 2453,
+    "nombre_ejemplo": "JOSÉ GUILLERMO ZACAULA AGUILAR",
+    "cantidad": 4,
+    "ids": [
+      5117,
+      7427,
+      11515,
+      14324
+    ]
+  },
+  {
+    "grupo": 2620,
+    "nombre_ejemplo": "Rolf Albrecht  ",
+    "cantidad": 4,
+    "ids": [
+      5729,
+      8173,
+      8652,
+      18844
+    ]
+  },
+  {
+    "grupo": 2715,
+    "nombre_ejemplo": "José Antonio veslaco  ",
+    "cantidad": 4,
+    "ids": [
+      6127,
+      6562,
+      10611,
+      10612
+    ]
+  },
+  {
+    "grupo": 2733,
+    "nombre_ejemplo": "Carlos  ",
+    "cantidad": 4,
+    "ids": [
+      6201,
+      7882,
+      13714,
+      13715
+    ]
+  },
+  {
+    "grupo": 2786,
+    "nombre_ejemplo": "Rogelio A Romero Olavarrieta  ",
+    "cantidad": 4,
+    "ids": [
+      6463,
+      7900,
+      7901,
+      7938
+    ]
+  },
+  {
+    "grupo": 2828,
+    "nombre_ejemplo": "Luis  ",
+    "cantidad": 4,
+    "ids": [
+      6620,
+      15251,
+      15257,
+      15480
+    ]
+  },
+  {
+    "grupo": 2996,
+    "nombre_ejemplo": "Dra Silvia Llerandi  ",
+    "cantidad": 4,
+    "ids": [
+      7250,
+      7309,
+      12580,
+      16541
+    ]
+  },
+  {
+    "grupo": 3039,
+    "nombre_ejemplo": "Silvia Portillo  ",
+    "cantidad": 4,
+    "ids": [
+      7403,
+      7904,
+      7905,
+      10363
+    ]
+  },
+  {
+    "grupo": 3049,
+    "nombre_ejemplo": "Paulo guevara  ",
+    "cantidad": 4,
+    "ids": [
+      7458,
+      7782,
+      11602,
+      12020
+    ]
+  },
+  {
+    "grupo": 3072,
+    "nombre_ejemplo": "Jaumed Arias  ",
+    "cantidad": 4,
+    "ids": [
+      7542,
+      7550,
+      13081,
+      13179
+    ]
+  },
+  {
+    "grupo": 3207,
+    "nombre_ejemplo": "Andrés Faure  ",
+    "cantidad": 4,
+    "ids": [
+      8077,
+      8078,
+      12214,
+      12215
+    ]
+  },
+  {
+    "grupo": 3651,
+    "nombre_ejemplo": "SOPHIE ANGELIQUE MARIE D HERBEMONT",
+    "cantidad": 4,
+    "ids": [
+      9641,
+      10563,
+      11344,
+      11345
+    ]
+  },
+  {
+    "grupo": 3753,
+    "nombre_ejemplo": "Adrian Armienta  ",
+    "cantidad": 4,
+    "ids": [
+      9966,
+      14218,
+      15126,
+      15129
+    ]
+  },
+  {
+    "grupo": 3956,
+    "nombre_ejemplo": "MARIA FERNANDA MONTES REBOLLEDO  ",
+    "cantidad": 4,
+    "ids": [
+      10661,
+      10915,
+      11714,
+      11715
+    ]
+  },
+  {
+    "grupo": 4040,
+    "nombre_ejemplo": "ANTONIO TORRE PEREZ",
+    "cantidad": 4,
+    "ids": [
+      10950,
+      14312,
+      16412,
+      19003
+    ]
+  },
+  {
+    "grupo": 4086,
+    "nombre_ejemplo": "KARLA BEGUERISSE GUITIERREZ  ",
+    "cantidad": 4,
+    "ids": [
+      11125,
+      11126,
+      17792,
+      18174
+    ]
+  },
+  {
+    "grupo": 4462,
+    "nombre_ejemplo": "GUILLERMO MUÑOZ .",
+    "cantidad": 4,
+    "ids": [
+      12355,
+      12572,
+      12722,
+      15426
+    ]
+  },
+  {
+    "grupo": 4701,
+    "nombre_ejemplo": "Dra. Daniela Julian  ",
+    "cantidad": 4,
+    "ids": [
+      13249,
+      13250,
+      14374,
+      14446
+    ]
+  },
+  {
+    "grupo": 5265,
+    "nombre_ejemplo": "DRA EIRA JUAREZ  ",
+    "cantidad": 4,
+    "ids": [
+      14440,
+      16951,
+      17467,
+      17468
+    ]
+  },
+  {
+    "grupo": 6104,
+    "nombre_ejemplo": "JUAN MANUEL MARTÍN BUFAJER",
+    "cantidad": 4,
+    "ids": [
+      15874,
+      16446,
+      16780,
+      17655
+    ]
+  },
+  {
+    "grupo": 5,
+    "nombre_ejemplo": "AARON PIMENTEL MORALES",
+    "cantidad": 3,
+    "ids": [
+      5,
+      17611,
+      19910
+    ]
+  },
+  {
+    "grupo": 35,
+    "nombre_ejemplo": "JESUS GALEAZZI MINUTTI",
+    "cantidad": 3,
+    "ids": [
+      43,
+      4660,
+      10330
+    ]
+  },
+  {
+    "grupo": 38,
+    "nombre_ejemplo": "DEBORA SOCORRO MORALES VILLAGRAN",
+    "cantidad": 3,
+    "ids": [
+      47,
+      2545,
+      12015
+    ]
+  },
+  {
+    "grupo": 67,
+    "nombre_ejemplo": "JAIME MANUEL JUSTO JANEIRO",
+    "cantidad": 3,
+    "ids": [
+      93,
+      9676,
+      9677
+    ]
+  },
+  {
+    "grupo": 158,
+    "nombre_ejemplo": "KARLA PAOLA LARA  GUERRERO",
+    "cantidad": 3,
+    "ids": [
+      233,
+      1244,
+      14850
+    ]
+  },
+  {
+    "grupo": 165,
+    "nombre_ejemplo": "LUZ MARIA  GRACIDA MARTINEZ",
+    "cantidad": 3,
+    "ids": [
+      252,
+      8097,
+      11986
+    ]
+  },
+  {
+    "grupo": 174,
+    "nombre_ejemplo": "EDITH MARROQUIN LOPEZ",
+    "cantidad": 3,
+    "ids": [
+      280,
+      4434,
+      11677
+    ]
+  },
+  {
+    "grupo": 182,
+    "nombre_ejemplo": "JOSE MIGUEL GOMEZ RANGEL",
+    "cantidad": 3,
+    "ids": [
+      296,
+      4771,
+      10560
+    ]
+  },
+  {
+    "grupo": 192,
+    "nombre_ejemplo": "JOAQUIN HERNANDEZ SANCHEZ",
+    "cantidad": 3,
+    "ids": [
+      314,
+      18493,
+      19261
+    ]
+  },
+  {
+    "grupo": 193,
+    "nombre_ejemplo": "JOSE MIGUEL ANGEL TORRES SANTANA",
+    "cantidad": 3,
+    "ids": [
+      315,
+      642,
+      10115
+    ]
+  },
+  {
+    "grupo": 215,
+    "nombre_ejemplo": "JUAN RAMON BARREDA ORTEGA",
+    "cantidad": 3,
+    "ids": [
+      364,
+      5713,
+      7684
+    ]
+  },
+  {
+    "grupo": 223,
+    "nombre_ejemplo": "LUIS JIMENEZ JUAREZ",
+    "cantidad": 3,
+    "ids": [
+      380,
+      5203,
+      8079
+    ]
+  },
+  {
+    "grupo": 228,
+    "nombre_ejemplo": "HUGO PEREZ LORENZANA",
+    "cantidad": 3,
+    "ids": [
+      390,
+      5153,
+      14085
+    ]
+  },
+  {
+    "grupo": 230,
+    "nombre_ejemplo": "ANDRES MARTINEZ PEREZ",
+    "cantidad": 3,
+    "ids": [
+      402,
+      9004,
+      15788
+    ]
+  },
+  {
+    "grupo": 237,
+    "nombre_ejemplo": "RICARDO JOSE ALVEAR MORALES",
+    "cantidad": 3,
+    "ids": [
+      412,
+      2601,
+      3019
+    ]
+  },
+  {
+    "grupo": 249,
+    "nombre_ejemplo": "RIGOBERTO LOPEZ ZAMORA",
+    "cantidad": 3,
+    "ids": [
+      435,
+      7525,
+      12721
+    ]
+  },
+  {
+    "grupo": 252,
+    "nombre_ejemplo": "ALEJANDRO LIRA CERDA",
+    "cantidad": 3,
+    "ids": [
+      442,
+      8950,
+      10669
+    ]
+  },
+  {
+    "grupo": 265,
+    "nombre_ejemplo": "GUILLERMO RUIZ DELGADO",
+    "cantidad": 3,
+    "ids": [
+      474,
+      12319,
+      12320
+    ]
+  },
+  {
+    "grupo": 279,
+    "nombre_ejemplo": "JOSE MANUEL MARAÑON BARRANCO",
+    "cantidad": 3,
+    "ids": [
+      510,
+      1066,
+      9496
+    ]
+  },
+  {
+    "grupo": 287,
+    "nombre_ejemplo": "FELIPE FERNANDEZ LOPEZ",
+    "cantidad": 3,
+    "ids": [
+      526,
+      2923,
+      10891
+    ]
+  },
+  {
+    "grupo": 302,
+    "nombre_ejemplo": "BERNARDO JOSE ORTIZ Y CASO",
+    "cantidad": 3,
+    "ids": [
+      571,
+      6330,
+      6647
+    ]
+  },
+  {
+    "grupo": 310,
+    "nombre_ejemplo": "MARIO ALBERTO GONZALEZ PALAFOX",
+    "cantidad": 3,
+    "ids": [
+      592,
+      13807,
+      15694
+    ]
+  },
+  {
+    "grupo": 355,
+    "nombre_ejemplo": "FERNANDO ALVAREZ LARA",
+    "cantidad": 3,
+    "ids": [
+      707,
+      844,
+      7082
+    ]
+  },
+  {
+    "grupo": 369,
+    "nombre_ejemplo": "JESUS ARTURO HERNANDEZ GUERRERO",
+    "cantidad": 3,
+    "ids": [
+      744,
+      17488,
+      18430
+    ]
+  },
+  {
+    "grupo": 382,
+    "nombre_ejemplo": "JESUS ZARCCO COSGALLA",
+    "cantidad": 3,
+    "ids": [
+      784,
+      4716,
+      5535
+    ]
+  },
+  {
+    "grupo": 406,
+    "nombre_ejemplo": "ALDO MALDONADO SALGADO",
+    "cantidad": 3,
+    "ids": [
+      881,
+      1984,
+      2793
+    ]
+  },
+  {
+    "grupo": 418,
+    "nombre_ejemplo": "EDUARDO AQUINO LEON",
+    "cantidad": 3,
+    "ids": [
+      911,
+      8894,
+      11389
+    ]
+  },
+  {
+    "grupo": 464,
+    "nombre_ejemplo": "FRANCISCO RAMIREZ CISNEROS",
+    "cantidad": 3,
+    "ids": [
+      1042,
+      4600,
+      10522
+    ]
+  },
+  {
+    "grupo": 473,
+    "nombre_ejemplo": "UENDY PEREZ LOZANO",
+    "cantidad": 3,
+    "ids": [
+      1064,
+      1656,
+      19940
+    ]
+  },
+  {
+    "grupo": 488,
+    "nombre_ejemplo": "JUAN RODRIGUEZ ANGULO",
+    "cantidad": 3,
+    "ids": [
+      1110,
+      6904,
+      6905
+    ]
+  },
+  {
+    "grupo": 530,
+    "nombre_ejemplo": "JOSE ANTONIO PAULIN ANDO",
+    "cantidad": 3,
+    "ids": [
+      1242,
+      6514,
+      7779
+    ]
+  },
+  {
+    "grupo": 534,
+    "nombre_ejemplo": "FRANCO ANZURES ORTIZ",
+    "cantidad": 3,
+    "ids": [
+      1252,
+      4976,
+      7405
+    ]
+  },
+  {
+    "grupo": 560,
+    "nombre_ejemplo": "EDUARDO ALONSO ARENAS",
+    "cantidad": 3,
+    "ids": [
+      1327,
+      15517,
+      15580
+    ]
+  },
+  {
+    "grupo": 607,
+    "nombre_ejemplo": "LUIS DANIEL PICHARDO PIMENTEL",
+    "cantidad": 3,
+    "ids": [
+      1465,
+      4093,
+      9012
+    ]
+  },
+  {
+    "grupo": 664,
+    "nombre_ejemplo": "EDUARDO FREYRE PULIDO",
+    "cantidad": 3,
+    "ids": [
+      1658,
+      9760,
+      14077
+    ]
+  },
+  {
+    "grupo": 690,
+    "nombre_ejemplo": "CARLOS ALBERTO CORTES GARCIA",
+    "cantidad": 3,
+    "ids": [
+      1724,
+      14975,
+      15136
+    ]
+  },
+  {
+    "grupo": 726,
+    "nombre_ejemplo": "MAURICIO MONTERO LUNA",
+    "cantidad": 3,
+    "ids": [
+      1820,
+      6376,
+      6377
+    ]
+  },
+  {
+    "grupo": 735,
+    "nombre_ejemplo": "IKSOLDER MOSQUERA ALDANA",
+    "cantidad": 3,
+    "ids": [
+      1841,
+      17761,
+      18797
+    ]
+  },
+  {
+    "grupo": 739,
+    "nombre_ejemplo": "ARMANDO FLORES BARRERA",
+    "cantidad": 3,
+    "ids": [
+      1851,
+      10308,
+      10805
+    ]
+  },
+  {
+    "grupo": 747,
+    "nombre_ejemplo": "JUAN DE DIOS  QUIROZ  AVALOS",
+    "cantidad": 3,
+    "ids": [
+      1861,
+      7765,
+      8929
+    ]
+  },
+  {
+    "grupo": 761,
+    "nombre_ejemplo": "CARLOS CASTILLO ",
+    "cantidad": 3,
+    "ids": [
+      1893,
+      6418,
+      14460
+    ]
+  },
+  {
+    "grupo": 762,
+    "nombre_ejemplo": "MARIANA GOMEZ PONCE",
+    "cantidad": 3,
+    "ids": [
+      1897,
+      7388,
+      17572
+    ]
+  },
+  {
+    "grupo": 791,
+    "nombre_ejemplo": "CESAR RAUL AZCARRAGA DE LARA",
+    "cantidad": 3,
+    "ids": [
+      1975,
+      18004,
+      18111
+    ]
+  },
+  {
+    "grupo": 807,
+    "nombre_ejemplo": "ANTONIO LUIS LOPEZ",
+    "cantidad": 3,
+    "ids": [
+      2022,
+      4699,
+      5318
+    ]
+  },
+  {
+    "grupo": 813,
+    "nombre_ejemplo": "RAUL AVILA  MERINO",
+    "cantidad": 3,
+    "ids": [
+      2042,
+      4395,
+      5377
+    ]
+  },
+  {
+    "grupo": 839,
+    "nombre_ejemplo": "JAVIER RUBALCABA PRIEGO",
+    "cantidad": 3,
+    "ids": [
+      2104,
+      12512,
+      13152
+    ]
+  },
+  {
+    "grupo": 846,
+    "nombre_ejemplo": "GUILLERMINA RAMIREZ OROZCO",
+    "cantidad": 3,
+    "ids": [
+      2128,
+      11252,
+      14256
+    ]
+  },
+  {
+    "grupo": 851,
+    "nombre_ejemplo": "RUTILIO FLORES DIAZ",
+    "cantidad": 3,
+    "ids": [
+      2135,
+      14908,
+      18671
+    ]
+  },
+  {
+    "grupo": 882,
+    "nombre_ejemplo": "LUIS C. FERNANDEZ ALVARAN",
+    "cantidad": 3,
+    "ids": [
+      2201,
+      8773,
+      13701
+    ]
+  },
+  {
+    "grupo": 908,
+    "nombre_ejemplo": "CRISTIAN RIVERA REYES",
+    "cantidad": 3,
+    "ids": [
+      2261,
+      10878,
+      11457
+    ]
+  },
+  {
+    "grupo": 910,
+    "nombre_ejemplo": "FERNANDO BENITEZ GARCIA ARMORA",
+    "cantidad": 3,
+    "ids": [
+      2264,
+      12416,
+      13843
+    ]
+  },
+  {
+    "grupo": 953,
+    "nombre_ejemplo": "JUAN CARLOS  VAZQUEZ BARRERA",
+    "cantidad": 3,
+    "ids": [
+      2358,
+      4615,
+      4697
+    ]
+  },
+  {
+    "grupo": 968,
+    "nombre_ejemplo": "ENRIQUE GIRON ARCHUNDIA",
+    "cantidad": 3,
+    "ids": [
+      2394,
+      4450,
+      12565
+    ]
+  },
+  {
+    "grupo": 980,
+    "nombre_ejemplo": "NATHALIA PEREZ MARTINEZ",
+    "cantidad": 3,
+    "ids": [
+      2425,
+      2895,
+      9376
+    ]
+  },
+  {
+    "grupo": 987,
+    "nombre_ejemplo": "FRANTZ ALEXIS ROSSAINZ",
+    "cantidad": 3,
+    "ids": [
+      2439,
+      6451,
+      19971
+    ]
+  },
+  {
+    "grupo": 993,
+    "nombre_ejemplo": "EDGAR  GRAGEDA FLORES",
+    "cantidad": 3,
+    "ids": [
+      2465,
+      4015,
+      19811
+    ]
+  },
+  {
+    "grupo": 998,
+    "nombre_ejemplo": "JOSE LUIS HERNANDEZ GARCIA",
+    "cantidad": 3,
+    "ids": [
+      2476,
+      2701,
+      4252
+    ]
+  },
+  {
+    "grupo": 1039,
+    "nombre_ejemplo": "JOSE LUIS DE LA CONCHA ",
+    "cantidad": 3,
+    "ids": [
+      2594,
+      17720,
+      19093
+    ]
+  },
+  {
+    "grupo": 1080,
+    "nombre_ejemplo": "FIDEL QUIROZ DOMINGUEZ",
+    "cantidad": 3,
+    "ids": [
+      2702,
+      8641,
+      18889
+    ]
+  },
+  {
+    "grupo": 1109,
+    "nombre_ejemplo": "LOURDES E. JUANLIEN  ",
+    "cantidad": 3,
+    "ids": [
+      2772,
+      15300,
+      15758
+    ]
+  },
+  {
+    "grupo": 1124,
+    "nombre_ejemplo": "BRENDA TELLEZ JAINZ",
+    "cantidad": 3,
+    "ids": [
+      2807,
+      12989,
+      12990
+    ]
+  },
+  {
+    "grupo": 1144,
+    "nombre_ejemplo": "SALVADOR FRANCISCO TORRES GOMEZ",
+    "cantidad": 3,
+    "ids": [
+      2864,
+      16200,
+      16620
+    ]
+  },
+  {
+    "grupo": 1150,
+    "nombre_ejemplo": "FRANCISCO ZAMORA SARABIA",
+    "cantidad": 3,
+    "ids": [
+      2883,
+      9987,
+      14687
+    ]
+  },
+  {
+    "grupo": 1156,
+    "nombre_ejemplo": "DRA GABRIELA ZAMORA ORTIZ",
+    "cantidad": 3,
+    "ids": [
+      2911,
+      11481,
+      18341
+    ]
+  },
+  {
+    "grupo": 1200,
+    "nombre_ejemplo": "ERICK ISRAEL SANDOVAL MENDOZA",
+    "cantidad": 3,
+    "ids": [
+      3029,
+      4405,
+      16820
+    ]
+  },
+  {
+    "grupo": 1238,
+    "nombre_ejemplo": "ALMA DELIA GONZALEZ PEREZ",
+    "cantidad": 3,
+    "ids": [
+      3124,
+      3426,
+      5838
+    ]
+  },
+  {
+    "grupo": 1264,
+    "nombre_ejemplo": "FRANCISCO GUERRERO PESQUEIRA",
+    "cantidad": 3,
+    "ids": [
+      3199,
+      7056,
+      7407
+    ]
+  },
+  {
+    "grupo": 1271,
+    "nombre_ejemplo": "RAQUEL  NAVARRO ALVARADO",
+    "cantidad": 3,
+    "ids": [
+      3220,
+      3953,
+      11792
+    ]
+  },
+  {
+    "grupo": 1283,
+    "nombre_ejemplo": "JESUS FALFAN MORENO",
+    "cantidad": 3,
+    "ids": [
+      3242,
+      14112,
+      15543
+    ]
+  },
+  {
+    "grupo": 1332,
+    "nombre_ejemplo": "MARIO SIERRA PINEDA",
+    "cantidad": 3,
+    "ids": [
+      3364,
+      15596,
+      15597
+    ]
+  },
+  {
+    "grupo": 1390,
+    "nombre_ejemplo": "ERANDENI ITZEL FERNANDEZ SILVA",
+    "cantidad": 3,
+    "ids": [
+      3490,
+      10476,
+      11181
+    ]
+  },
+  {
+    "grupo": 1405,
+    "nombre_ejemplo": "ANA  CRISTINA ARTEAGA",
+    "cantidad": 3,
+    "ids": [
+      3514,
+      3814,
+      13697
+    ]
+  },
+  {
+    "grupo": 1406,
+    "nombre_ejemplo": "JOSE DE JESUS  DEL REAL DE ALBA",
+    "cantidad": 3,
+    "ids": [
+      3515,
+      4980,
+      13567
+    ]
+  },
+  {
+    "grupo": 1435,
+    "nombre_ejemplo": "JUAN PABLO PANTOJA ",
+    "cantidad": 3,
+    "ids": [
+      3573,
+      3574,
+      9512
+    ]
+  },
+  {
+    "grupo": 1436,
+    "nombre_ejemplo": "MYRNA GLORIA CANDELARIA HERNANDEZ ",
+    "cantidad": 3,
+    "ids": [
+      3575,
+      12180,
+      13998
+    ]
+  },
+  {
+    "grupo": 1437,
+    "nombre_ejemplo": "FRANCISCO JAVIER GOMEZ P. REA",
+    "cantidad": 3,
+    "ids": [
+      3576,
+      3711,
+      12248
+    ]
+  },
+  {
+    "grupo": 1516,
+    "nombre_ejemplo": "ALEJANDRA MARTINEZ ",
+    "cantidad": 3,
+    "ids": [
+      3716,
+      4456,
+      5176
+    ]
+  },
+  {
+    "grupo": 1583,
+    "nombre_ejemplo": "LUZ MARIA GRACIDA",
+    "cantidad": 3,
+    "ids": [
+      3808,
+      7207,
+      13536
+    ]
+  },
+  {
+    "grupo": 1657,
+    "nombre_ejemplo": "ROGELIO CASTILLO CUNA",
+    "cantidad": 3,
+    "ids": [
+      3898,
+      3927,
+      15476
+    ]
+  },
+  {
+    "grupo": 1759,
+    "nombre_ejemplo": "JOSE DAVID RODRIGUEZ",
+    "cantidad": 3,
+    "ids": [
+      4024,
+      4038,
+      10807
+    ]
+  },
+  {
+    "grupo": 1784,
+    "nombre_ejemplo": "JAVIER GOMEZ PEDROSO",
+    "cantidad": 3,
+    "ids": [
+      4060,
+      5014,
+      8889
+    ]
+  },
+  {
+    "grupo": 1808,
+    "nombre_ejemplo": "VIRIDIANA PICHON CABRERA",
+    "cantidad": 3,
+    "ids": [
+      4091,
+      10252,
+      14067
+    ]
+  },
+  {
+    "grupo": 1830,
+    "nombre_ejemplo": "MARCO ANTONIO FERNANDEZ CORZ",
+    "cantidad": 3,
+    "ids": [
+      4115,
+      4362,
+      11026
+    ]
+  },
+  {
+    "grupo": 1875,
+    "nombre_ejemplo": "FRANCISCO JAVIER ANTON MENDEZ",
+    "cantidad": 3,
+    "ids": [
+      4166,
+      4407,
+      9443
+    ]
+  },
+  {
+    "grupo": 1909,
+    "nombre_ejemplo": "FRANCISCO RENE ESCAMILLA",
+    "cantidad": 3,
+    "ids": [
+      4205,
+      6967,
+      8928
+    ]
+  },
+  {
+    "grupo": 1911,
+    "nombre_ejemplo": "DR. JAVIER CERRO SERAFIO",
+    "cantidad": 3,
+    "ids": [
+      4207,
+      14818,
+      14819
+    ]
+  },
+  {
+    "grupo": 1978,
+    "nombre_ejemplo": "MARTIN VEGA .",
+    "cantidad": 3,
+    "ids": [
+      4280,
+      7481,
+      8436
+    ]
+  },
+  {
+    "grupo": 2001,
+    "nombre_ejemplo": "Paulina Gómez Cisneros  ",
+    "cantidad": 3,
+    "ids": [
+      4306,
+      11069,
+      11259
+    ]
+  },
+  {
+    "grupo": 2002,
+    "nombre_ejemplo": "MARIA FERNANDA GONZALEZ RAMIREZ",
+    "cantidad": 3,
+    "ids": [
+      4307,
+      18574,
+      18575
+    ]
+  },
+  {
+    "grupo": 2008,
+    "nombre_ejemplo": "JOSUE RUIZ HERNANDEZ  ",
+    "cantidad": 3,
+    "ids": [
+      4314,
+      10052,
+      11300
+    ]
+  },
+  {
+    "grupo": 2014,
+    "nombre_ejemplo": "DR GUSTAVO MIRANDA SOLANA  ",
+    "cantidad": 3,
+    "ids": [
+      4320,
+      8055,
+      10097
+    ]
+  },
+  {
+    "grupo": 2017,
+    "nombre_ejemplo": "Gerardo Toledo Reyes  ",
+    "cantidad": 3,
+    "ids": [
+      4324,
+      4329,
+      4837
+    ]
+  },
+  {
+    "grupo": 2024,
+    "nombre_ejemplo": "JUAN CARLOS ALBERTO MARIN CORTE  ",
+    "cantidad": 3,
+    "ids": [
+      4333,
+      5212,
+      9448
+    ]
+  },
+  {
+    "grupo": 2061,
+    "nombre_ejemplo": "SALVADOR CORREU .",
+    "cantidad": 3,
+    "ids": [
+      4387,
+      4662,
+      5810
+    ]
+  },
+  {
+    "grupo": 2072,
+    "nombre_ejemplo": "ARMANDO CASTILLO .",
+    "cantidad": 3,
+    "ids": [
+      4402,
+      5444,
+      13168
+    ]
+  },
+  {
+    "grupo": 2097,
+    "nombre_ejemplo": "SALVADOR MACIAS DIAZ",
+    "cantidad": 3,
+    "ids": [
+      4433,
+      16605,
+      19554
+    ]
+  },
+  {
+    "grupo": 2144,
+    "nombre_ejemplo": "Dra. Lizbeth Aviles Posadas  ",
+    "cantidad": 3,
+    "ids": [
+      4500,
+      6560,
+      6561
+    ]
+  },
+  {
+    "grupo": 2156,
+    "nombre_ejemplo": "MONICA DOMIGUEZ CID",
+    "cantidad": 3,
+    "ids": [
+      4514,
+      4708,
+      8784
+    ]
+  },
+  {
+    "grupo": 2158,
+    "nombre_ejemplo": "JESUS GALEAZZI .",
+    "cantidad": 3,
+    "ids": [
+      4516,
+      10654,
+      12793
+    ]
+  },
+  {
+    "grupo": 2174,
+    "nombre_ejemplo": "Dr. Miguel Diaz  ",
+    "cantidad": 3,
+    "ids": [
+      4537,
+      5136,
+      5137
+    ]
+  },
+  {
+    "grupo": 2211,
+    "nombre_ejemplo": "FRANCISCO CALVA ALDAMA",
+    "cantidad": 3,
+    "ids": [
+      4585,
+      5126,
+      5954
+    ]
+  },
+  {
+    "grupo": 2220,
+    "nombre_ejemplo": "JAIME CISNEROS ",
+    "cantidad": 3,
+    "ids": [
+      4598,
+      9002,
+      13675
+    ]
+  },
+  {
+    "grupo": 2271,
+    "nombre_ejemplo": "ANA MARIA GUTIERREZ JUAREZ",
+    "cantidad": 3,
+    "ids": [
+      4689,
+      15353,
+      17429
+    ]
+  },
+  {
+    "grupo": 2273,
+    "nombre_ejemplo": "RAUL LOPEZ INFANTE",
+    "cantidad": 3,
+    "ids": [
+      4693,
+      11797,
+      13373
+    ]
+  },
+  {
+    "grupo": 2433,
+    "nombre_ejemplo": "AIDE MANNY Z.",
+    "cantidad": 3,
+    "ids": [
+      5066,
+      16599,
+      18462
+    ]
+  },
+  {
+    "grupo": 2480,
+    "nombre_ejemplo": "Dr. Heliberto Reyes  ",
+    "cantidad": 3,
+    "ids": [
+      5218,
+      14344,
+      14345
+    ]
+  },
+  {
+    "grupo": 2506,
+    "nombre_ejemplo": "dra. Fabiola Sánchez Castillo  ",
+    "cantidad": 3,
+    "ids": [
+      5309,
+      7166,
+      10573
+    ]
+  },
+  {
+    "grupo": 2520,
+    "nombre_ejemplo": "Luis Miguel Sanchez ",
+    "cantidad": 3,
+    "ids": [
+      5344,
+      5345,
+      8252
+    ]
+  },
+  {
+    "grupo": 2572,
+    "nombre_ejemplo": "CARLOS SALINAS VIQUEZ",
+    "cantidad": 3,
+    "ids": [
+      5586,
+      5947,
+      18233
+    ]
+  },
+  {
+    "grupo": 2600,
+    "nombre_ejemplo": "Juan Carlos  bueno  ",
+    "cantidad": 3,
+    "ids": [
+      5663,
+      6956,
+      10173
+    ]
+  },
+  {
+    "grupo": 2619,
+    "nombre_ejemplo": "ANA DANIELA RUIZ NAVA  ",
+    "cantidad": 3,
+    "ids": [
+      5724,
+      7543,
+      10608
+    ]
+  },
+  {
+    "grupo": 2644,
+    "nombre_ejemplo": "Antonio Velazco Barcena  ",
+    "cantidad": 3,
+    "ids": [
+      5841,
+      9153,
+      13440
+    ]
+  },
+  {
+    "grupo": 2775,
+    "nombre_ejemplo": "Maria Esther Ramírez Hurtado  ",
+    "cantidad": 3,
+    "ids": [
+      6413,
+      6414,
+      6707
+    ]
+  },
+  {
+    "grupo": 2796,
+    "nombre_ejemplo": "LUZ MARIA ARROYO ZORILLA  ",
+    "cantidad": 3,
+    "ids": [
+      6499,
+      9410,
+      9412
+    ]
+  },
+  {
+    "grupo": 2837,
+    "nombre_ejemplo": "Adriana  ",
+    "cantidad": 3,
+    "ids": [
+      6675,
+      11779,
+      14212
+    ]
+  },
+  {
+    "grupo": 2850,
+    "nombre_ejemplo": "RICARDO BALAZA LOPEZ",
+    "cantidad": 3,
+    "ids": [
+      6714,
+      17034,
+      19997
+    ]
+  },
+  {
+    "grupo": 2852,
+    "nombre_ejemplo": "Enrique  ",
+    "cantidad": 3,
+    "ids": [
+      6719,
+      10783,
+      13233
+    ]
+  },
+  {
+    "grupo": 2855,
+    "nombre_ejemplo": "Arturo Valdez  ",
+    "cantidad": 3,
+    "ids": [
+      6723,
+      6724,
+      11829
+    ]
+  },
+  {
+    "grupo": 2860,
+    "nombre_ejemplo": "MARTHA ELISA PIÑA BARBA",
+    "cantidad": 3,
+    "ids": [
+      6739,
+      7055,
+      7477
+    ]
+  },
+  {
+    "grupo": 2878,
+    "nombre_ejemplo": "Michel Brenen  ",
+    "cantidad": 3,
+    "ids": [
+      6816,
+      7194,
+      7195
+    ]
+  },
+  {
+    "grupo": 2906,
+    "nombre_ejemplo": "DR. CARLOS GRAJALES SAMBRANO  ",
+    "cantidad": 3,
+    "ids": [
+      6916,
+      6917,
+      16679
+    ]
+  },
+  {
+    "grupo": 2949,
+    "nombre_ejemplo": "DR. BUENO  ",
+    "cantidad": 3,
+    "ids": [
+      7069,
+      9797,
+      12676
+    ]
+  },
+  {
+    "grupo": 2955,
+    "nombre_ejemplo": "Germán Gonzalez  ",
+    "cantidad": 3,
+    "ids": [
+      7086,
+      10463,
+      12009
+    ]
+  },
+  {
+    "grupo": 2961,
+    "nombre_ejemplo": "EDUARDO ESPINOLA  ",
+    "cantidad": 3,
+    "ids": [
+      7093,
+      10127,
+      10397
+    ]
+  },
+  {
+    "grupo": 2965,
+    "nombre_ejemplo": "Jesús  ",
+    "cantidad": 3,
+    "ids": [
+      7102,
+      7103,
+      11775
+    ]
+  },
+  {
+    "grupo": 2981,
+    "nombre_ejemplo": "OSCAR X. HERNANDEZ RODRIGUEZ",
+    "cantidad": 3,
+    "ids": [
+      7167,
+      10034,
+      14057
+    ]
+  },
+  {
+    "grupo": 2991,
+    "nombre_ejemplo": "Hadji Reinhard Pagés San Martín  ",
+    "cantidad": 3,
+    "ids": [
+      7208,
+      7732,
+      11370
+    ]
+  },
+  {
+    "grupo": 2994,
+    "nombre_ejemplo": "Miguel Gali Chumacero  ",
+    "cantidad": 3,
+    "ids": [
+      7222,
+      8824,
+      8850
+    ]
+  },
+  {
+    "grupo": 3005,
+    "nombre_ejemplo": "Bernardo  ",
+    "cantidad": 3,
+    "ids": [
+      7278,
+      9518,
+      11092
+    ]
+  },
+  {
+    "grupo": 3083,
+    "nombre_ejemplo": "Dr. Gustavo Jurado Gordillo  ",
+    "cantidad": 3,
+    "ids": [
+      7585,
+      7586,
+      10862
+    ]
+  },
+  {
+    "grupo": 3116,
+    "nombre_ejemplo": "Javier Nicolas Luna Jimenez  ",
+    "cantidad": 3,
+    "ids": [
+      7725,
+      12768,
+      12769
+    ]
+  },
+  {
+    "grupo": 3164,
+    "nombre_ejemplo": "XOCHIQUETZATL JIMENEZ LOPEZ",
+    "cantidad": 3,
+    "ids": [
+      7933,
+      11371,
+      13815
+    ]
+  },
+  {
+    "grupo": 3266,
+    "nombre_ejemplo": "DANTE OROPEZA CANTO",
+    "cantidad": 3,
+    "ids": [
+      8310,
+      9389,
+      17560
+    ]
+  },
+  {
+    "grupo": 3277,
+    "nombre_ejemplo": "Dr. FRANCISCO RAMIREZ  ",
+    "cantidad": 3,
+    "ids": [
+      8353,
+      10631,
+      10788
+    ]
+  },
+  {
+    "grupo": 3357,
+    "nombre_ejemplo": "VICTOR SERERO HERNANDEZ VALDES",
+    "cantidad": 3,
+    "ids": [
+      8575,
+      8576,
+      14044
+    ]
+  },
+  {
+    "grupo": 3361,
+    "nombre_ejemplo": "Jorge Sordo  ",
+    "cantidad": 3,
+    "ids": [
+      8600,
+      8601,
+      12776
+    ]
+  },
+  {
+    "grupo": 3407,
+    "nombre_ejemplo": "Dr.  Justo Janeiro  ",
+    "cantidad": 3,
+    "ids": [
+      8745,
+      8779,
+      9713
+    ]
+  },
+  {
+    "grupo": 3419,
+    "nombre_ejemplo": "Alejandro Rossano García  ",
+    "cantidad": 3,
+    "ids": [
+      8795,
+      10195,
+      14616
+    ]
+  },
+  {
+    "grupo": 3496,
+    "nombre_ejemplo": "Andrey Ramirez Gonzalez  ",
+    "cantidad": 3,
+    "ids": [
+      9083,
+      9084,
+      19131
+    ]
+  },
+  {
+    "grupo": 3508,
+    "nombre_ejemplo": "Francisco Gonzales Miranda  ",
+    "cantidad": 3,
+    "ids": [
+      9113,
+      12101,
+      18737
+    ]
+  },
+  {
+    "grupo": 3533,
+    "nombre_ejemplo": "José Sifuentes Osornio  ",
+    "cantidad": 3,
+    "ids": [
+      9245,
+      9246,
+      11985
+    ]
+  },
+  {
+    "grupo": 3586,
+    "nombre_ejemplo": "GUILLERMO MOLINA VIDAL",
+    "cantidad": 3,
+    "ids": [
+      9449,
+      16288,
+      18433
+    ]
+  },
+  {
+    "grupo": 3637,
+    "nombre_ejemplo": "ANTONIO BRUGADA YAÑEZ",
+    "cantidad": 3,
+    "ids": [
+      9611,
+      10147,
+      10148
+    ]
+  },
+  {
+    "grupo": 3678,
+    "nombre_ejemplo": "JUAN JOSE FONSECA MATA",
+    "cantidad": 3,
+    "ids": [
+      9724,
+      9725,
+      10134
+    ]
+  },
+  {
+    "grupo": 3697,
+    "nombre_ejemplo": "LNCA. DANIELA GRIMALDI ESPINOSA",
+    "cantidad": 3,
+    "ids": [
+      9768,
+      10816,
+      10942
+    ]
+  },
+  {
+    "grupo": 3726,
+    "nombre_ejemplo": "OSE ANTONIO FERNANDEZ GARRIDO",
+    "cantidad": 3,
+    "ids": [
+      9844,
+      9845,
+      16665
+    ]
+  },
+  {
+    "grupo": 3770,
+    "nombre_ejemplo": "ENRIQUE PARRA GARCIA",
+    "cantidad": 3,
+    "ids": [
+      10002,
+      10003,
+      14092
+    ]
+  },
+  {
+    "grupo": 3785,
+    "nombre_ejemplo": "Fabiola Rossano  ",
+    "cantidad": 3,
+    "ids": [
+      10045,
+      11566,
+      15600
+    ]
+  },
+  {
+    "grupo": 3825,
+    "nombre_ejemplo": "LUIS A. HERNANDEZ LOPEZ",
+    "cantidad": 3,
+    "ids": [
+      10129,
+      12627,
+      12628
+    ]
+  },
+  {
+    "grupo": 3938,
+    "nombre_ejemplo": "ROXANA VILLEGAS MONTAÑO",
+    "cantidad": 3,
+    "ids": [
+      10616,
+      10617,
+      11290
+    ]
+  },
+  {
+    "grupo": 3988,
+    "nombre_ejemplo": "NORMA ELEANE BASURTO ACEVEDO",
+    "cantidad": 3,
+    "ids": [
+      10785,
+      11367,
+      14333
+    ]
+  },
+  {
+    "grupo": 4030,
+    "nombre_ejemplo": "Gabriel María de Uriarte Quiroz  ",
+    "cantidad": 3,
+    "ids": [
+      10912,
+      11956,
+      11967
+    ]
+  },
+  {
+    "grupo": 4085,
+    "nombre_ejemplo": "DANIEL ALBERTO VARGAS VELAZQUEZ",
+    "cantidad": 3,
+    "ids": [
+      11124,
+      13423,
+      14194
+    ]
+  },
+  {
+    "grupo": 4087,
+    "nombre_ejemplo": "GERARDO GIL LOAIZA",
+    "cantidad": 3,
+    "ids": [
+      11129,
+      13005,
+      13054
+    ]
+  },
+  {
+    "grupo": 4100,
+    "nombre_ejemplo": "Dra. Cecilia Aguilar Domínguez  ",
+    "cantidad": 3,
+    "ids": [
+      11182,
+      13533,
+      19589
+    ]
+  },
+  {
+    "grupo": 4146,
+    "nombre_ejemplo": "Dr. José luis madrigal  ",
+    "cantidad": 3,
+    "ids": [
+      11349,
+      12091,
+      13240
+    ]
+  },
+  {
+    "grupo": 4180,
+    "nombre_ejemplo": "MARTHA GUADALUPE VERGARA VARGAS",
+    "cantidad": 3,
+    "ids": [
+      11509,
+      13971,
+      16849
+    ]
+  },
+  {
+    "grupo": 4263,
+    "nombre_ejemplo": "Alfonso Carvajal  ",
+    "cantidad": 3,
+    "ids": [
+      11826,
+      13130,
+      16440
+    ]
+  },
+  {
+    "grupo": 4273,
+    "nombre_ejemplo": "LEVY ARIAS CORTES  ",
+    "cantidad": 3,
+    "ids": [
+      11847,
+      15702,
+      15709
+    ]
+  },
+  {
+    "grupo": 4313,
+    "nombre_ejemplo": "Paulina Garrido  ",
+    "cantidad": 3,
+    "ids": [
+      11992,
+      12008,
+      12050
+    ]
+  },
+  {
+    "grupo": 4335,
+    "nombre_ejemplo": "DR. JORGE LUIS VEGA CUEVAS",
+    "cantidad": 3,
+    "ids": [
+      12070,
+      16589,
+      17024
+    ]
+  },
+  {
+    "grupo": 4477,
+    "nombre_ejemplo": "ARON PIMENTEL ,",
+    "cantidad": 3,
+    "ids": [
+      12396,
+      17904,
+      18428
+    ]
+  },
+  {
+    "grupo": 4548,
+    "nombre_ejemplo": "Enrique Hernández Sánchez  ",
+    "cantidad": 3,
+    "ids": [
+      12672,
+      15329,
+      15341
+    ]
+  },
+  {
+    "grupo": 4550,
+    "nombre_ejemplo": "Sergio Avendaño Meza  ",
+    "cantidad": 3,
+    "ids": [
+      12681,
+      12684,
+      12688
+    ]
+  },
+  {
+    "grupo": 4771,
+    "nombre_ejemplo": "SANTIAGO PAULINO RAMIREZ DIAZ",
+    "cantidad": 3,
+    "ids": [
+      13451,
+      14079,
+      16480
+    ]
+  },
+  {
+    "grupo": 4805,
+    "nombre_ejemplo": "MIGUEL ANGEL FUENTES VALENCIA",
+    "cantidad": 3,
+    "ids": [
+      13540,
+      13723,
+      19676
+    ]
+  },
+  {
+    "grupo": 4825,
+    "nombre_ejemplo": "JOSÉ A. RODRÍGUEZ CONTRERAS",
+    "cantidad": 3,
+    "ids": [
+      13589,
+      14202,
+      16593
+    ]
+  },
+  {
+    "grupo": 4925,
+    "nombre_ejemplo": "JORGE ANSELMO VALDIVIA LÓPEZ",
+    "cantidad": 3,
+    "ids": [
+      13801,
+      14076,
+      16744
+    ]
+  },
+  {
+    "grupo": 4969,
+    "nombre_ejemplo": "DANIEL OREA .",
+    "cantidad": 3,
+    "ids": [
+      13874,
+      14225,
+      14226
+    ]
+  },
+  {
+    "grupo": 4979,
+    "nombre_ejemplo": "JOSE R. CARRILLO MONROY",
+    "cantidad": 3,
+    "ids": [
+      13885,
+      16008,
+      19308
+    ]
+  },
+  {
+    "grupo": 5015,
+    "nombre_ejemplo": "CATHERINE ANDREA GONZALEZ MIRANDA",
+    "cantidad": 3,
+    "ids": [
+      13938,
+      15324,
+      15408
+    ]
+  },
+  {
+    "grupo": 5221,
+    "nombre_ejemplo": "ULISES JESÚS CHÁVEZ VILLANUEVA",
+    "cantidad": 3,
+    "ids": [
+      14315,
+      15700,
+      18645
+    ]
+  },
+  {
+    "grupo": 5248,
+    "nombre_ejemplo": "Erika Zaragoza Rojas  ",
+    "cantidad": 3,
+    "ids": [
+      14396,
+      15861,
+      18377
+    ]
+  },
+  {
+    "grupo": 5257,
+    "nombre_ejemplo": "Luz Abigail Limón Martínez  ",
+    "cantidad": 3,
+    "ids": [
+      14418,
+      14506,
+      14507
+    ]
+  },
+  {
+    "grupo": 5258,
+    "nombre_ejemplo": "EMMANUEL RENDON OLIVA",
+    "cantidad": 3,
+    "ids": [
+      14419,
+      14623,
+      17547
+    ]
+  },
+  {
+    "grupo": 5306,
+    "nombre_ejemplo": "DR. OMAR MICHEL SOLORZANO PINEDA",
+    "cantidad": 3,
+    "ids": [
+      14503,
+      16304,
+      16934
+    ]
+  },
+  {
+    "grupo": 5365,
+    "nombre_ejemplo": "DRA MARIA DE LOS ANGELES TEXIS GUZMAN  ",
+    "cantidad": 3,
+    "ids": [
+      14633,
+      14638,
+      14683
+    ]
+  },
+  {
+    "grupo": 5370,
+    "nombre_ejemplo": "DR. JOSÉ RICARDO JOEL ESQUIVEL CORTÉS",
+    "cantidad": 3,
+    "ids": [
+      14641,
+      15712,
+      18789
+    ]
+  },
+  {
+    "grupo": 5391,
+    "nombre_ejemplo": "Dr. Justo  ",
+    "cantidad": 3,
+    "ids": [
+      14694,
+      14699,
+      14701
+    ]
+  },
+  {
+    "grupo": 5393,
+    "nombre_ejemplo": "Dr. Francisco Javier Porquillo  ",
+    "cantidad": 3,
+    "ids": [
+      14700,
+      16488,
+      17551
+    ]
+  },
+  {
+    "grupo": 5640,
+    "nombre_ejemplo": "RODRIGO FORTUNATO FERNÁNDEZ PELLÓN",
+    "cantidad": 3,
+    "ids": [
+      15149,
+      15537,
+      16853
+    ]
+  },
+  {
+    "grupo": 5710,
+    "nombre_ejemplo": "DRA. BIANCA ALANIS RIVERA",
+    "cantidad": 3,
+    "ids": [
+      15271,
+      17575,
+      18864
+    ]
+  },
+  {
+    "grupo": 5777,
+    "nombre_ejemplo": "GERARDO AKRAM DARWICH DEL MORAL",
+    "cantidad": 3,
+    "ids": [
+      15374,
+      15402,
+      15640
+    ]
+  },
+  {
+    "grupo": 5784,
+    "nombre_ejemplo": "JEANNELLE GÓMEZ RODRÍGUEZ",
+    "cantidad": 3,
+    "ids": [
+      15384,
+      15845,
+      16323
+    ]
+  },
+  {
+    "grupo": 5981,
+    "nombre_ejemplo": "DRA. FLOR GISELA MORENO FLORES",
+    "cantidad": 3,
+    "ids": [
+      15690,
+      15898,
+      15900
+    ]
+  },
+  {
+    "grupo": 6099,
+    "nombre_ejemplo": "GUILLERMO ENRIQUE HERNANDEZ RODRIGUEZ",
+    "cantidad": 3,
+    "ids": [
+      15865,
+      18586,
+      18592
+    ]
+  },
+  {
+    "grupo": 6264,
+    "nombre_ejemplo": "AIDE IRASEMA MANNY ZITLE",
+    "cantidad": 3,
+    "ids": [
+      16083,
+      17670,
+      17799
+    ]
+  },
+  {
+    "grupo": 6292,
+    "nombre_ejemplo": "DR, ARENA ARIAS  ",
+    "cantidad": 3,
+    "ids": [
+      16123,
+      18135,
+      18306
+    ]
+  },
+  {
+    "grupo": 6406,
+    "nombre_ejemplo": "Beatriz Hernández  ",
+    "cantidad": 3,
+    "ids": [
+      16276,
+      19586,
+      19921
+    ]
+  },
+  {
+    "grupo": 6450,
+    "nombre_ejemplo": "DR. MIGUEL ANGEL GONZALEZ RODRIGUEZ",
+    "cantidad": 3,
+    "ids": [
+      16338,
+      16702,
+      17003
+    ]
+  },
+  {
+    "grupo": 6459,
+    "nombre_ejemplo": "FRANCISCO SAID CERRILLO GUTIERREZ",
+    "cantidad": 3,
+    "ids": [
+      16350,
+      16971,
+      18615
+    ]
+  },
+  {
+    "grupo": 6875,
+    "nombre_ejemplo": "MANUEL DUFFO VILLEGAS",
+    "cantidad": 3,
+    "ids": [
+      16958,
+      16984,
+      17313
+    ]
+  },
+  {
+    "grupo": 6877,
+    "nombre_ejemplo": "JESUS ISSAC CUATLAPANTZI TUXPAN",
+    "cantidad": 3,
+    "ids": [
+      16964,
+      18793,
+      19155
+    ]
+  },
+  {
+    "grupo": 6992,
+    "nombre_ejemplo": "ERNESTO CATELLANOS FLORES",
+    "cantidad": 3,
+    "ids": [
+      17173,
+      17545,
+      18326
+    ]
+  },
+  {
+    "grupo": 7346,
+    "nombre_ejemplo": "MARCO POLO BALLINA  ",
+    "cantidad": 3,
+    "ids": [
+      17797,
+      19258,
+      19480
+    ]
+  },
+  {
+    "grupo": 7481,
+    "nombre_ejemplo": "Adriana López Mortera",
+    "cantidad": 3,
+    "ids": [
+      18051,
+      18595,
+      19360
+    ]
+  },
+  {
+    "grupo": 7513,
+    "nombre_ejemplo": "URIEL MORA ROMERO  ",
+    "cantidad": 3,
+    "ids": [
+      18120,
+      18159,
+      18270
+    ]
+  },
+  {
+    "grupo": 8198,
+    "nombre_ejemplo": "IVAN GALICIA MARTINI  ",
+    "cantidad": 3,
+    "ids": [
+      19617,
+      19618,
+      19619
+    ]
+  },
+  {
+    "grupo": 8,
+    "nombre_ejemplo": "SANTIAGO SAMUEL VARGAS BELLO",
+    "cantidad": 2,
+    "ids": [
+      9,
+      4051
+    ]
+  },
+  {
+    "grupo": 15,
+    "nombre_ejemplo": "JOSE ALEJANDRO MAULEON MONTERO",
+    "cantidad": 2,
+    "ids": [
+      17,
+      1563
+    ]
+  },
+  {
+    "grupo": 19,
+    "nombre_ejemplo": "AURORA SERAPIO PEREZ",
+    "cantidad": 2,
+    "ids": [
+      24,
+      5890
+    ]
+  },
+  {
+    "grupo": 32,
+    "nombre_ejemplo": "MARCO GERARDO GONZALEZ ANAYA",
+    "cantidad": 2,
+    "ids": [
+      39,
+      1574
+    ]
+  },
+  {
+    "grupo": 33,
+    "nombre_ejemplo": "MARIO BRETON REYES",
+    "cantidad": 2,
+    "ids": [
+      40,
+      19941
+    ]
+  },
+  {
+    "grupo": 36,
+    "nombre_ejemplo": "JOSE GERARDO EGUIBAR COETO",
+    "cantidad": 2,
+    "ids": [
+      44,
+      10996
+    ]
+  },
+  {
+    "grupo": 41,
+    "nombre_ejemplo": "GUILLERMO RUIZ ARGUELLES",
+    "cantidad": 2,
+    "ids": [
+      52,
+      2331
+    ]
+  },
+  {
+    "grupo": 43,
+    "nombre_ejemplo": "LISBETH  JAIMES LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      55,
+      10568
+    ]
+  },
+  {
+    "grupo": 44,
+    "nombre_ejemplo": "MIGUEL ANGEL GARCIA MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      56,
+      3132
+    ]
+  },
+  {
+    "grupo": 45,
+    "nombre_ejemplo": "ROBERTO SALINAS GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      59,
+      3340
+    ]
+  },
+  {
+    "grupo": 57,
+    "nombre_ejemplo": "FERNANDO CARVAJAL ARMORA",
+    "cantidad": 2,
+    "ids": [
+      77,
+      5149
+    ]
+  },
+  {
+    "grupo": 60,
+    "nombre_ejemplo": "DAVID MAZZA OLMOS",
+    "cantidad": 2,
+    "ids": [
+      81,
+      8614
+    ]
+  },
+  {
+    "grupo": 64,
+    "nombre_ejemplo": "MA. CRISTINA DIAZ ROMERO",
+    "cantidad": 2,
+    "ids": [
+      89,
+      583
+    ]
+  },
+  {
+    "grupo": 65,
+    "nombre_ejemplo": "GERARDO A. MEDINA VEGA",
+    "cantidad": 2,
+    "ids": [
+      90,
+      7158
+    ]
+  },
+  {
+    "grupo": 69,
+    "nombre_ejemplo": "LEONOR RIVERA DAVILA",
+    "cantidad": 2,
+    "ids": [
+      95,
+      9947
+    ]
+  },
+  {
+    "grupo": 70,
+    "nombre_ejemplo": "ALEJANDRO VALLEJO MASS",
+    "cantidad": 2,
+    "ids": [
+      96,
+      7666
+    ]
+  },
+  {
+    "grupo": 72,
+    "nombre_ejemplo": "JOSE ANTONIO SANCHEZ GALINDO",
+    "cantidad": 2,
+    "ids": [
+      98,
+      16658
+    ]
+  },
+  {
+    "grupo": 85,
+    "nombre_ejemplo": "MARCO ANTONIO ESCAMILLA MARQUEZ",
+    "cantidad": 2,
+    "ids": [
+      115,
+      11767
+    ]
+  },
+  {
+    "grupo": 86,
+    "nombre_ejemplo": "CARLOS NAVARRO MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      116,
+      9995
+    ]
+  },
+  {
+    "grupo": 92,
+    "nombre_ejemplo": "CARLOS MANUEL LOPEZ ALVAREZ",
+    "cantidad": 2,
+    "ids": [
+      125,
+      17218
+    ]
+  },
+  {
+    "grupo": 101,
+    "nombre_ejemplo": "LUIS GERARDO SANCHEZ BRITO",
+    "cantidad": 2,
+    "ids": [
+      135,
+      400
+    ]
+  },
+  {
+    "grupo": 106,
+    "nombre_ejemplo": "AVRIL RENEE GARCIA DOMINGUEZ",
+    "cantidad": 2,
+    "ids": [
+      143,
+      17309
+    ]
+  },
+  {
+    "grupo": 111,
+    "nombre_ejemplo": "JOSE MARIO ULISES PEREZ TORIZ",
+    "cantidad": 2,
+    "ids": [
+      151,
+      13908
+    ]
+  },
+  {
+    "grupo": 112,
+    "nombre_ejemplo": "ALBERTO DIAZ ANAYA",
+    "cantidad": 2,
+    "ids": [
+      152,
+      360
+    ]
+  },
+  {
+    "grupo": 115,
+    "nombre_ejemplo": "GERMAN SANTILLANA ARCE",
+    "cantidad": 2,
+    "ids": [
+      156,
+      13632
+    ]
+  },
+  {
+    "grupo": 116,
+    "nombre_ejemplo": "ABEL  ROJAS MORALES",
+    "cantidad": 2,
+    "ids": [
+      158,
+      4285
+    ]
+  },
+  {
+    "grupo": 118,
+    "nombre_ejemplo": "SALVADOR H. MARTINEZ MIRALDA",
+    "cantidad": 2,
+    "ids": [
+      162,
+      2356
+    ]
+  },
+  {
+    "grupo": 123,
+    "nombre_ejemplo": "ALEJANDRO GONZALEZ MENDOZA",
+    "cantidad": 2,
+    "ids": [
+      168,
+      7241
+    ]
+  },
+  {
+    "grupo": 124,
+    "nombre_ejemplo": "CARLOS ARANDA FLORES",
+    "cantidad": 2,
+    "ids": [
+      170,
+      16054
+    ]
+  },
+  {
+    "grupo": 128,
+    "nombre_ejemplo": "ROBERTO  GONZALEZ OSORIO",
+    "cantidad": 2,
+    "ids": [
+      179,
+      9547
+    ]
+  },
+  {
+    "grupo": 134,
+    "nombre_ejemplo": "SERGIO JULIAN GARCIA",
+    "cantidad": 2,
+    "ids": [
+      188,
+      511
+    ]
+  },
+  {
+    "grupo": 141,
+    "nombre_ejemplo": "JOSE MIGUEL GONZALEZ MORENO",
+    "cantidad": 2,
+    "ids": [
+      200,
+      4916
+    ]
+  },
+  {
+    "grupo": 146,
+    "nombre_ejemplo": "HECTOR PEÑA CARRILLO",
+    "cantidad": 2,
+    "ids": [
+      205,
+      16185
+    ]
+  },
+  {
+    "grupo": 151,
+    "nombre_ejemplo": "JAVIER ROMERO ARROYO",
+    "cantidad": 2,
+    "ids": [
+      212,
+      16606
+    ]
+  },
+  {
+    "grupo": 153,
+    "nombre_ejemplo": "JORGE MIGUEL GARCIA SALAZAR",
+    "cantidad": 2,
+    "ids": [
+      215,
+      3341
+    ]
+  },
+  {
+    "grupo": 157,
+    "nombre_ejemplo": "IVÁN ROMARICO GONZÁLEZ ESPINOZA",
+    "cantidad": 2,
+    "ids": [
+      226,
+      19817
+    ]
+  },
+  {
+    "grupo": 162,
+    "nombre_ejemplo": "MANUEL AGUILAR RIEGO",
+    "cantidad": 2,
+    "ids": [
+      246,
+      334
+    ]
+  },
+  {
+    "grupo": 170,
+    "nombre_ejemplo": "AMANCIO GATICA PEREZ",
+    "cantidad": 2,
+    "ids": [
+      265,
+      7971
+    ]
+  },
+  {
+    "grupo": 171,
+    "nombre_ejemplo": "SALVADOR LIMA JIMENEZ",
+    "cantidad": 2,
+    "ids": [
+      269,
+      19987
+    ]
+  },
+  {
+    "grupo": 188,
+    "nombre_ejemplo": "GLORIA  KARINA OLMOS SOSA",
+    "cantidad": 2,
+    "ids": [
+      309,
+      1673
+    ]
+  },
+  {
+    "grupo": 189,
+    "nombre_ejemplo": "VICTOR HUGO HERNANDEZ ",
+    "cantidad": 2,
+    "ids": [
+      310,
+      4288
+    ]
+  },
+  {
+    "grupo": 196,
+    "nombre_ejemplo": "JOSE MANUEL FERNANDEZ RIVERO",
+    "cantidad": 2,
+    "ids": [
+      321,
+      18583
+    ]
+  },
+  {
+    "grupo": 222,
+    "nombre_ejemplo": "AARON ZARAIN RODRÍGUEZ",
+    "cantidad": 2,
+    "ids": [
+      379,
+      6988
+    ]
+  },
+  {
+    "grupo": 227,
+    "nombre_ejemplo": "ARTURO MARTINEZ MORALES",
+    "cantidad": 2,
+    "ids": [
+      389,
+      3971
+    ]
+  },
+  {
+    "grupo": 232,
+    "nombre_ejemplo": "JOSE LUIS GALVEZ ROMERO",
+    "cantidad": 2,
+    "ids": [
+      405,
+      6207
+    ]
+  },
+  {
+    "grupo": 233,
+    "nombre_ejemplo": "IVO HUMBERTO PINEDA SOMODEVILLA",
+    "cantidad": 2,
+    "ids": [
+      406,
+      17424
+    ]
+  },
+  {
+    "grupo": 235,
+    "nombre_ejemplo": "ROSA MA. CARRASCO FERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      410,
+      560
+    ]
+  },
+  {
+    "grupo": 236,
+    "nombre_ejemplo": "CARLOS MENDEZ SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      411,
+      4754
+    ]
+  },
+  {
+    "grupo": 241,
+    "nombre_ejemplo": "EULALIO MORALES PALACIOS",
+    "cantidad": 2,
+    "ids": [
+      416,
+      7703
+    ]
+  },
+  {
+    "grupo": 250,
+    "nombre_ejemplo": "JOSE ARTURO RIVAS JUAREZ",
+    "cantidad": 2,
+    "ids": [
+      438,
+      2903
+    ]
+  },
+  {
+    "grupo": 251,
+    "nombre_ejemplo": "JESUS WALLISER DUARTE",
+    "cantidad": 2,
+    "ids": [
+      441,
+      15186
+    ]
+  },
+  {
+    "grupo": 257,
+    "nombre_ejemplo": "RAUL RAMIREZ MENDOZA",
+    "cantidad": 2,
+    "ids": [
+      452,
+      16183
+    ]
+  },
+  {
+    "grupo": 270,
+    "nombre_ejemplo": "VICTOR HUGO GARCIA Y GARCIA",
+    "cantidad": 2,
+    "ids": [
+      487,
+      6728
+    ]
+  },
+  {
+    "grupo": 271,
+    "nombre_ejemplo": "TERESA QUIROZ MADRID",
+    "cantidad": 2,
+    "ids": [
+      488,
+      19173
+    ]
+  },
+  {
+    "grupo": 275,
+    "nombre_ejemplo": "CONSUELO ALAVEZ JAIMES",
+    "cantidad": 2,
+    "ids": [
+      494,
+      13946
+    ]
+  },
+  {
+    "grupo": 278,
+    "nombre_ejemplo": "JESUS DANIEL ANDRADE PLATAS",
+    "cantidad": 2,
+    "ids": [
+      503,
+      2610
+    ]
+  },
+  {
+    "grupo": 281,
+    "nombre_ejemplo": "MIGUEL ANGEL MENDEZ BELLO",
+    "cantidad": 2,
+    "ids": [
+      514,
+      932
+    ]
+  },
+  {
+    "grupo": 282,
+    "nombre_ejemplo": "ALONSO SALMON .",
+    "cantidad": 2,
+    "ids": [
+      515,
+      2258
+    ]
+  },
+  {
+    "grupo": 285,
+    "nombre_ejemplo": "JUAN CARLOS PEREZ GARCIA",
+    "cantidad": 2,
+    "ids": [
+      523,
+      18677
+    ]
+  },
+  {
+    "grupo": 289,
+    "nombre_ejemplo": "MARINA LOPEZ VAZQUEZ",
+    "cantidad": 2,
+    "ids": [
+      531,
+      982
+    ]
+  },
+  {
+    "grupo": 297,
+    "nombre_ejemplo": "FERNANDO RUIZ VALERIANO",
+    "cantidad": 2,
+    "ids": [
+      552,
+      12967
+    ]
+  },
+  {
+    "grupo": 322,
+    "nombre_ejemplo": "MANUEL RODRIGUEZ ",
+    "cantidad": 2,
+    "ids": [
+      623,
+      11067
+    ]
+  },
+  {
+    "grupo": 331,
+    "nombre_ejemplo": "ALEJANDRO MORALES LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      638,
+      767
+    ]
+  },
+  {
+    "grupo": 342,
+    "nombre_ejemplo": "MONICA BALBINA ROMERO CRUZ",
+    "cantidad": 2,
+    "ids": [
+      664,
+      1726
+    ]
+  },
+  {
+    "grupo": 345,
+    "nombre_ejemplo": "ANA LUISA CANALES ALONSO",
+    "cantidad": 2,
+    "ids": [
+      673,
+      6579
+    ]
+  },
+  {
+    "grupo": 359,
+    "nombre_ejemplo": "AARON  TORRES GARCIA",
+    "cantidad": 2,
+    "ids": [
+      719,
+      18580
+    ]
+  },
+  {
+    "grupo": 361,
+    "nombre_ejemplo": "FERNANDO NAVARRO TOVAR",
+    "cantidad": 2,
+    "ids": [
+      721,
+      16989
+    ]
+  },
+  {
+    "grupo": 362,
+    "nombre_ejemplo": "RUTH MARY OLAVE MANCHOLA",
+    "cantidad": 2,
+    "ids": [
+      728,
+      17861
+    ]
+  },
+  {
+    "grupo": 364,
+    "nombre_ejemplo": "YESSENIA RAMIREZ PONCE",
+    "cantidad": 2,
+    "ids": [
+      731,
+      2267
+    ]
+  },
+  {
+    "grupo": 366,
+    "nombre_ejemplo": "WILFRIDO HERRERA OLIVARES",
+    "cantidad": 2,
+    "ids": [
+      739,
+      13951
+    ]
+  },
+  {
+    "grupo": 371,
+    "nombre_ejemplo": "JESUS SANTIAGO CABRERA",
+    "cantidad": 2,
+    "ids": [
+      751,
+      10035
+    ]
+  },
+  {
+    "grupo": 375,
+    "nombre_ejemplo": "FELIX M. GUZMAN PAZ",
+    "cantidad": 2,
+    "ids": [
+      759,
+      17940
+    ]
+  },
+  {
+    "grupo": 384,
+    "nombre_ejemplo": "CARLOS ADOLFO MIJANGOS PATIÑO",
+    "cantidad": 2,
+    "ids": [
+      791,
+      4358
+    ]
+  },
+  {
+    "grupo": 390,
+    "nombre_ejemplo": "JORGE SORDO YUNES",
+    "cantidad": 2,
+    "ids": [
+      804,
+      9347
+    ]
+  },
+  {
+    "grupo": 414,
+    "nombre_ejemplo": "CLAUDIA RODRIGUEZ ",
+    "cantidad": 2,
+    "ids": [
+      902,
+      11514
+    ]
+  },
+  {
+    "grupo": 420,
+    "nombre_ejemplo": "ARMANDO SIGALA CERVANTES",
+    "cantidad": 2,
+    "ids": [
+      918,
+      8875
+    ]
+  },
+  {
+    "grupo": 423,
+    "nombre_ejemplo": "MIGUEL  BRISEÑO GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      928,
+      4327
+    ]
+  },
+  {
+    "grupo": 431,
+    "nombre_ejemplo": "MIGUEL DE JESUS GALI CHUMACERO",
+    "cantidad": 2,
+    "ids": [
+      958,
+      6450
+    ]
+  },
+  {
+    "grupo": 433,
+    "nombre_ejemplo": "NOHEMI ALEJANDRE BLANCO",
+    "cantidad": 2,
+    "ids": [
+      967,
+      9521
+    ]
+  },
+  {
+    "grupo": 434,
+    "nombre_ejemplo": "TRINIDAD MORALES MORALES",
+    "cantidad": 2,
+    "ids": [
+      968,
+      6508
+    ]
+  },
+  {
+    "grupo": 444,
+    "nombre_ejemplo": "OTHON GUTIERREZ ZAMORA Y DIAZ",
+    "cantidad": 2,
+    "ids": [
+      990,
+      12959
+    ]
+  },
+  {
+    "grupo": 446,
+    "nombre_ejemplo": "JOSE ANTONIO WALLS SALAVERRY",
+    "cantidad": 2,
+    "ids": [
+      996,
+      17402
+    ]
+  },
+  {
+    "grupo": 452,
+    "nombre_ejemplo": "GUSTAVO ERNESTO THEUREL VICENT",
+    "cantidad": 2,
+    "ids": [
+      1006,
+      17033
+    ]
+  },
+  {
+    "grupo": 461,
+    "nombre_ejemplo": "OSCAR REYES ARIAS",
+    "cantidad": 2,
+    "ids": [
+      1034,
+      12222
+    ]
+  },
+  {
+    "grupo": 474,
+    "nombre_ejemplo": "CARLOS A. SILVA XILOTL",
+    "cantidad": 2,
+    "ids": [
+      1065,
+      5606
+    ]
+  },
+  {
+    "grupo": 476,
+    "nombre_ejemplo": "GUILLERMO CASTELLANOS BARROSO",
+    "cantidad": 2,
+    "ids": [
+      1068,
+      11994
+    ]
+  },
+  {
+    "grupo": 486,
+    "nombre_ejemplo": "ZULEYKA MUNIVE MENDIVIL",
+    "cantidad": 2,
+    "ids": [
+      1108,
+      18085
+    ]
+  },
+  {
+    "grupo": 491,
+    "nombre_ejemplo": "IGNACIO SANCHEZ PALACIOS",
+    "cantidad": 2,
+    "ids": [
+      1123,
+      19154
+    ]
+  },
+  {
+    "grupo": 494,
+    "nombre_ejemplo": "LEONARDO VERDUZCO RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      1136,
+      10671
+    ]
+  },
+  {
+    "grupo": 502,
+    "nombre_ejemplo": "JAIME  FLORES VILLA",
+    "cantidad": 2,
+    "ids": [
+      1173,
+      3824
+    ]
+  },
+  {
+    "grupo": 503,
+    "nombre_ejemplo": "HUGO BERNARDO SANCHEZ TOVAR",
+    "cantidad": 2,
+    "ids": [
+      1174,
+      1839
+    ]
+  },
+  {
+    "grupo": 507,
+    "nombre_ejemplo": "ALFREDO VELAZQUEZ MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      1180,
+      2676
+    ]
+  },
+  {
+    "grupo": 510,
+    "nombre_ejemplo": "OMAR HERNANDEZ ",
+    "cantidad": 2,
+    "ids": [
+      1189,
+      2327
+    ]
+  },
+  {
+    "grupo": 511,
+    "nombre_ejemplo": "JUAN JOSE VAZQUEZ DE LA GARZA",
+    "cantidad": 2,
+    "ids": [
+      1190,
+      9994
+    ]
+  },
+  {
+    "grupo": 513,
+    "nombre_ejemplo": "FABIAN BARTOLOME RIVERA SILVA",
+    "cantidad": 2,
+    "ids": [
+      1198,
+      1306
+    ]
+  },
+  {
+    "grupo": 525,
+    "nombre_ejemplo": "ALEJANDRO COVARRUBIAS ESPINOSA",
+    "cantidad": 2,
+    "ids": [
+      1229,
+      9195
+    ]
+  },
+  {
+    "grupo": 527,
+    "nombre_ejemplo": "ANTONIA CORTES MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      1235,
+      3821
+    ]
+  },
+  {
+    "grupo": 536,
+    "nombre_ejemplo": "OSWALDO CHAVEZ ACEVEDO",
+    "cantidad": 2,
+    "ids": [
+      1254,
+      12945
+    ]
+  },
+  {
+    "grupo": 540,
+    "nombre_ejemplo": "JORGE PEÑA CALLEJA",
+    "cantidad": 2,
+    "ids": [
+      1263,
+      18990
+    ]
+  },
+  {
+    "grupo": 556,
+    "nombre_ejemplo": "EDUARDO SANCHEZ CARRILLO",
+    "cantidad": 2,
+    "ids": [
+      1309,
+      9520
+    ]
+  },
+  {
+    "grupo": 564,
+    "nombre_ejemplo": "JAIME FLORES MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      1333,
+      4058
+    ]
+  },
+  {
+    "grupo": 572,
+    "nombre_ejemplo": "GUILLERMO S. HEBERT NUÑEZ",
+    "cantidad": 2,
+    "ids": [
+      1358,
+      4765
+    ]
+  },
+  {
+    "grupo": 573,
+    "nombre_ejemplo": "HUGO CABRERA GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      1359,
+      7667
+    ]
+  },
+  {
+    "grupo": 574,
+    "nombre_ejemplo": "EDGAR TEOLOTITLA ROSALES",
+    "cantidad": 2,
+    "ids": [
+      1360,
+      2871
+    ]
+  },
+  {
+    "grupo": 581,
+    "nombre_ejemplo": "CAROLINA HERNANDEZ DAVY",
+    "cantidad": 2,
+    "ids": [
+      1384,
+      12770
+    ]
+  },
+  {
+    "grupo": 583,
+    "nombre_ejemplo": "JOSE HERNANDEZ DAVY",
+    "cantidad": 2,
+    "ids": [
+      1389,
+      9808
+    ]
+  },
+  {
+    "grupo": 584,
+    "nombre_ejemplo": "JOSE ANTONIO HERNANDEZ MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      1390,
+      18857
+    ]
+  },
+  {
+    "grupo": 595,
+    "nombre_ejemplo": "MARIA EDDY LUCIA NIÑO ALMANZA",
+    "cantidad": 2,
+    "ids": [
+      1426,
+      8076
+    ]
+  },
+  {
+    "grupo": 597,
+    "nombre_ejemplo": "VICENTE DE PAUL TORRES",
+    "cantidad": 2,
+    "ids": [
+      1429,
+      1921
+    ]
+  },
+  {
+    "grupo": 603,
+    "nombre_ejemplo": "CARLOS MONSALVE FLORES",
+    "cantidad": 2,
+    "ids": [
+      1455,
+      13105
+    ]
+  },
+  {
+    "grupo": 615,
+    "nombre_ejemplo": "CLAUDIA PAZOS RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      1491,
+      2387
+    ]
+  },
+  {
+    "grupo": 616,
+    "nombre_ejemplo": "JESUS EDUARDO RIVERA QUINTERO",
+    "cantidad": 2,
+    "ids": [
+      1495,
+      8189
+    ]
+  },
+  {
+    "grupo": 617,
+    "nombre_ejemplo": "RAUL ISRAEL MORALES SILVA",
+    "cantidad": 2,
+    "ids": [
+      1498,
+      9467
+    ]
+  },
+  {
+    "grupo": 620,
+    "nombre_ejemplo": "SERGIO  SANCHEZ SOSA",
+    "cantidad": 2,
+    "ids": [
+      1504,
+      3970
+    ]
+  },
+  {
+    "grupo": 622,
+    "nombre_ejemplo": "DANIEL ANGEL MENDOZA POSADA",
+    "cantidad": 2,
+    "ids": [
+      1521,
+      3379
+    ]
+  },
+  {
+    "grupo": 631,
+    "nombre_ejemplo": "MOISES A. HERNANDEZ CASTILLO",
+    "cantidad": 2,
+    "ids": [
+      1546,
+      5482
+    ]
+  },
+  {
+    "grupo": 635,
+    "nombre_ejemplo": "JOSE FERNANDO ANACLETO RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      1557,
+      7129
+    ]
+  },
+  {
+    "grupo": 641,
+    "nombre_ejemplo": "LUIS MIGUEL CHAVEZ ESPINA",
+    "cantidad": 2,
+    "ids": [
+      1572,
+      18058
+    ]
+  },
+  {
+    "grupo": 645,
+    "nombre_ejemplo": "MARY CARMEN RODRIGUEZ ",
+    "cantidad": 2,
+    "ids": [
+      1591,
+      19775
+    ]
+  },
+  {
+    "grupo": 646,
+    "nombre_ejemplo": "JUAN CARLOS MARTINEZ MORALES",
+    "cantidad": 2,
+    "ids": [
+      1593,
+      5324
+    ]
+  },
+  {
+    "grupo": 647,
+    "nombre_ejemplo": "DULCE MARIA CASTRO COYOTL",
+    "cantidad": 2,
+    "ids": [
+      1596,
+      9343
+    ]
+  },
+  {
+    "grupo": 648,
+    "nombre_ejemplo": "EIRA I JUAREZ GUERRERO",
+    "cantidad": 2,
+    "ids": [
+      1603,
+      18099
+    ]
+  },
+  {
+    "grupo": 652,
+    "nombre_ejemplo": "EVERARDO CASTRO CAMACHO",
+    "cantidad": 2,
+    "ids": [
+      1612,
+      3371
+    ]
+  },
+  {
+    "grupo": 658,
+    "nombre_ejemplo": "IRENE APARICIO GUILLEN",
+    "cantidad": 2,
+    "ids": [
+      1637,
+      9437
+    ]
+  },
+  {
+    "grupo": 663,
+    "nombre_ejemplo": "RAQUEL  HERNADEZ RAMOS",
+    "cantidad": 2,
+    "ids": [
+      1657,
+      1749
+    ]
+  },
+  {
+    "grupo": 666,
+    "nombre_ejemplo": "GUSTAVO ADOLFO GUERRERO MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      1663,
+      11361
+    ]
+  },
+  {
+    "grupo": 670,
+    "nombre_ejemplo": "JOSE ENRIQUEZ MARIN",
+    "cantidad": 2,
+    "ids": [
+      1672,
+      16242
+    ]
+  },
+  {
+    "grupo": 673,
+    "nombre_ejemplo": "ALEJANDRO DE LA FUENTE CHACON",
+    "cantidad": 2,
+    "ids": [
+      1681,
+      7406
+    ]
+  },
+  {
+    "grupo": 677,
+    "nombre_ejemplo": "JOSE GUILLERM VAZQUEZ PACHECO",
+    "cantidad": 2,
+    "ids": [
+      1691,
+      6540
+    ]
+  },
+  {
+    "grupo": 681,
+    "nombre_ejemplo": "ALVARO ABASCAL ARIAS",
+    "cantidad": 2,
+    "ids": [
+      1702,
+      13789
+    ]
+  },
+  {
+    "grupo": 684,
+    "nombre_ejemplo": "ERNESTO GONZALEZ ORDUÑA",
+    "cantidad": 2,
+    "ids": [
+      1707,
+      6329
+    ]
+  },
+  {
+    "grupo": 687,
+    "nombre_ejemplo": "DAVID VAZQUEZ SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      1713,
+      7699
+    ]
+  },
+  {
+    "grupo": 700,
+    "nombre_ejemplo": "DIANA ISABEL MORAN MAESE",
+    "cantidad": 2,
+    "ids": [
+      1758,
+      12661
+    ]
+  },
+  {
+    "grupo": 719,
+    "nombre_ejemplo": "RICARDO ROBLES ORTIZ",
+    "cantidad": 2,
+    "ids": [
+      1791,
+      5918
+    ]
+  },
+  {
+    "grupo": 722,
+    "nombre_ejemplo": "HECTOR ROSAS HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      1802,
+      16263
+    ]
+  },
+  {
+    "grupo": 724,
+    "nombre_ejemplo": "MARCO ANTONIO MACIP MEZA",
+    "cantidad": 2,
+    "ids": [
+      1808,
+      17608
+    ]
+  },
+  {
+    "grupo": 730,
+    "nombre_ejemplo": "MARIA TRINIDAD SOLORZANO  NAMBO",
+    "cantidad": 2,
+    "ids": [
+      1833,
+      19723
+    ]
+  },
+  {
+    "grupo": 736,
+    "nombre_ejemplo": "ALEJO GUTIERREZ ",
+    "cantidad": 2,
+    "ids": [
+      1843,
+      19388
+    ]
+  },
+  {
+    "grupo": 743,
+    "nombre_ejemplo": "PABLO GERARDO LIMA RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      1857,
+      18034
+    ]
+  },
+  {
+    "grupo": 746,
+    "nombre_ejemplo": "MONICA HEREDIA MONTALVO",
+    "cantidad": 2,
+    "ids": [
+      1860,
+      2415
+    ]
+  },
+  {
+    "grupo": 750,
+    "nombre_ejemplo": "JOSE IGNACIO MADRID  REYES",
+    "cantidad": 2,
+    "ids": [
+      1867,
+      5148
+    ]
+  },
+  {
+    "grupo": 752,
+    "nombre_ejemplo": "VALENTIN TORRE GARCIA",
+    "cantidad": 2,
+    "ids": [
+      1874,
+      5981
+    ]
+  },
+  {
+    "grupo": 754,
+    "nombre_ejemplo": "LUIS ANGEL VERGARA GAMEZ",
+    "cantidad": 2,
+    "ids": [
+      1877,
+      4188
+    ]
+  },
+  {
+    "grupo": 755,
+    "nombre_ejemplo": "RAFAEL VALERIO VAZQUEZ",
+    "cantidad": 2,
+    "ids": [
+      1881,
+      2417
+    ]
+  },
+  {
+    "grupo": 756,
+    "nombre_ejemplo": "PORFIRIO ROBLES PEREZ",
+    "cantidad": 2,
+    "ids": [
+      1882,
+      12487
+    ]
+  },
+  {
+    "grupo": 769,
+    "nombre_ejemplo": "JOSE SALAZAR IBARGÜEN",
+    "cantidad": 2,
+    "ids": [
+      1914,
+      17874
+    ]
+  },
+  {
+    "grupo": 770,
+    "nombre_ejemplo": "CARLOS BRIONES LANDA",
+    "cantidad": 2,
+    "ids": [
+      1919,
+      12763
+    ]
+  },
+  {
+    "grupo": 773,
+    "nombre_ejemplo": "ALEJANDRO GODINEZ CARRILLO",
+    "cantidad": 2,
+    "ids": [
+      1923,
+      7669
+    ]
+  },
+  {
+    "grupo": 774,
+    "nombre_ejemplo": "LUCILA SORIANO HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      1926,
+      12796
+    ]
+  },
+  {
+    "grupo": 777,
+    "nombre_ejemplo": "JOSE A. CERON MORALES",
+    "cantidad": 2,
+    "ids": [
+      1930,
+      8774
+    ]
+  },
+  {
+    "grupo": 778,
+    "nombre_ejemplo": "GONZALO SARMIENTO PADILLA",
+    "cantidad": 2,
+    "ids": [
+      1936,
+      8360
+    ]
+  },
+  {
+    "grupo": 782,
+    "nombre_ejemplo": "GILBERTO HERRERA TENORIO",
+    "cantidad": 2,
+    "ids": [
+      1949,
+      3051
+    ]
+  },
+  {
+    "grupo": 793,
+    "nombre_ejemplo": "GUSTAVO THEUREL VICENT",
+    "cantidad": 2,
+    "ids": [
+      1980,
+      8136
+    ]
+  },
+  {
+    "grupo": 794,
+    "nombre_ejemplo": "ABRAHAM PALACIOS ALONSO",
+    "cantidad": 2,
+    "ids": [
+      1981,
+      12982
+    ]
+  },
+  {
+    "grupo": 803,
+    "nombre_ejemplo": "JORGE ALBERTO JIMENEZ LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      2012,
+      16639
+    ]
+  },
+  {
+    "grupo": 811,
+    "nombre_ejemplo": "JOSE ANTONIO MARTINEZ GARCIA",
+    "cantidad": 2,
+    "ids": [
+      2034,
+      13904
+    ]
+  },
+  {
+    "grupo": 818,
+    "nombre_ejemplo": "ARTURO HERNANDEZ JIMENEZ",
+    "cantidad": 2,
+    "ids": [
+      2055,
+      4931
+    ]
+  },
+  {
+    "grupo": 820,
+    "nombre_ejemplo": "JOSE CARLOS OLVERA SANTAMARINA",
+    "cantidad": 2,
+    "ids": [
+      2065,
+      14513
+    ]
+  },
+  {
+    "grupo": 832,
+    "nombre_ejemplo": "OBED ROJAS DURAN",
+    "cantidad": 2,
+    "ids": [
+      2084,
+      7108
+    ]
+  },
+  {
+    "grupo": 833,
+    "nombre_ejemplo": "DANIEL OLOARTE MERINOS",
+    "cantidad": 2,
+    "ids": [
+      2088,
+      9711
+    ]
+  },
+  {
+    "grupo": 838,
+    "nombre_ejemplo": "MOISES RIVERA RUIZ",
+    "cantidad": 2,
+    "ids": [
+      2098,
+      7399
+    ]
+  },
+  {
+    "grupo": 841,
+    "nombre_ejemplo": "LUIS RUBEN BARRAGAN GARATE",
+    "cantidad": 2,
+    "ids": [
+      2107,
+      6746
+    ]
+  },
+  {
+    "grupo": 848,
+    "nombre_ejemplo": "MARCIAL DEXFASSIUZ DIAZ",
+    "cantidad": 2,
+    "ids": [
+      2131,
+      10401
+    ]
+  },
+  {
+    "grupo": 850,
+    "nombre_ejemplo": "ROGELIO GONZALEZ ",
+    "cantidad": 2,
+    "ids": [
+      2133,
+      13285
+    ]
+  },
+  {
+    "grupo": 856,
+    "nombre_ejemplo": "ALEJANDRO RUIZ MONTAÑEZ",
+    "cantidad": 2,
+    "ids": [
+      2153,
+      2343
+    ]
+  },
+  {
+    "grupo": 861,
+    "nombre_ejemplo": "HUMBERTO ACOSTA SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      2161,
+      9574
+    ]
+  },
+  {
+    "grupo": 865,
+    "nombre_ejemplo": "ROBERTO  SEGOVIA  BLUMENKRON",
+    "cantidad": 2,
+    "ids": [
+      2171,
+      4159
+    ]
+  },
+  {
+    "grupo": 875,
+    "nombre_ejemplo": "CARLOS JAVIER GONZALES ALVAREZ",
+    "cantidad": 2,
+    "ids": [
+      2189,
+      7702
+    ]
+  },
+  {
+    "grupo": 876,
+    "nombre_ejemplo": "JOSE MARIA SOTO GARCIA",
+    "cantidad": 2,
+    "ids": [
+      2191,
+      6106
+    ]
+  },
+  {
+    "grupo": 885,
+    "nombre_ejemplo": "FELIX BERNARDO VELAZCO SOLIS",
+    "cantidad": 2,
+    "ids": [
+      2207,
+      4092
+    ]
+  },
+  {
+    "grupo": 892,
+    "nombre_ejemplo": "FRANCISCO RAMOS SALGADO",
+    "cantidad": 2,
+    "ids": [
+      2220,
+      2909
+    ]
+  },
+  {
+    "grupo": 896,
+    "nombre_ejemplo": "SERGIO BUSTAMANTE ESPINOZA",
+    "cantidad": 2,
+    "ids": [
+      2235,
+      13134
+    ]
+  },
+  {
+    "grupo": 906,
+    "nombre_ejemplo": "JOSE ANTONIO FLORES GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      2255,
+      10121
+    ]
+  },
+  {
+    "grupo": 907,
+    "nombre_ejemplo": "ARTURO VAZQUEZ MELLADO",
+    "cantidad": 2,
+    "ids": [
+      2257,
+      5266
+    ]
+  },
+  {
+    "grupo": 913,
+    "nombre_ejemplo": "MICHEL BOGETTI SALAZAR",
+    "cantidad": 2,
+    "ids": [
+      2273,
+      19585
+    ]
+  },
+  {
+    "grupo": 915,
+    "nombre_ejemplo": "SAMUEL VARGAS ",
+    "cantidad": 2,
+    "ids": [
+      2276,
+      9017
+    ]
+  },
+  {
+    "grupo": 917,
+    "nombre_ejemplo": "ALFONSO CAO ROMERO",
+    "cantidad": 2,
+    "ids": [
+      2279,
+      2897
+    ]
+  },
+  {
+    "grupo": 924,
+    "nombre_ejemplo": "SERGIO OMAR ESPER DIB",
+    "cantidad": 2,
+    "ids": [
+      2302,
+      3899
+    ]
+  },
+  {
+    "grupo": 933,
+    "nombre_ejemplo": "OCTAVIANO TOQUERO FRANCO",
+    "cantidad": 2,
+    "ids": [
+      2313,
+      2731
+    ]
+  },
+  {
+    "grupo": 934,
+    "nombre_ejemplo": "GUSTAVO ADOLFO ROBLES ORTEGA",
+    "cantidad": 2,
+    "ids": [
+      2317,
+      7736
+    ]
+  },
+  {
+    "grupo": 939,
+    "nombre_ejemplo": "MIGUEL ANGUEL DOMINGUEZ MENA",
+    "cantidad": 2,
+    "ids": [
+      2334,
+      2340
+    ]
+  },
+  {
+    "grupo": 961,
+    "nombre_ejemplo": "MARIO HERNANDEZ GUEVARA",
+    "cantidad": 2,
+    "ids": [
+      2374,
+      3932
+    ]
+  },
+  {
+    "grupo": 967,
+    "nombre_ejemplo": "MONICA ISABEL DOMINGUEZ CID",
+    "cantidad": 2,
+    "ids": [
+      2391,
+      9569
+    ]
+  },
+  {
+    "grupo": 971,
+    "nombre_ejemplo": "JAVIER GAYTAN MELICOFF",
+    "cantidad": 2,
+    "ids": [
+      2399,
+      17787
+    ]
+  },
+  {
+    "grupo": 973,
+    "nombre_ejemplo": "JORGE LUIS  GALVA  GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      2406,
+      3203
+    ]
+  },
+  {
+    "grupo": 974,
+    "nombre_ejemplo": "ARTURO VALDES CARRILLO",
+    "cantidad": 2,
+    "ids": [
+      2411,
+      14732
+    ]
+  },
+  {
+    "grupo": 975,
+    "nombre_ejemplo": "JUAN MANUEL CASTILLO MORALES",
+    "cantidad": 2,
+    "ids": [
+      2414,
+      2623
+    ]
+  },
+  {
+    "grupo": 978,
+    "nombre_ejemplo": "ERNESTO SALGADO ",
+    "cantidad": 2,
+    "ids": [
+      2420,
+      10773
+    ]
+  },
+  {
+    "grupo": 982,
+    "nombre_ejemplo": "ROBERTO VILLARAUZ ROSSETE",
+    "cantidad": 2,
+    "ids": [
+      2427,
+      18939
+    ]
+  },
+  {
+    "grupo": 988,
+    "nombre_ejemplo": "JOSE LUIS NAVARRO GARCIA",
+    "cantidad": 2,
+    "ids": [
+      2450,
+      15299
+    ]
+  },
+  {
+    "grupo": 989,
+    "nombre_ejemplo": "JOSE DAVID GOMEZ RANGEL",
+    "cantidad": 2,
+    "ids": [
+      2453,
+      5194
+    ]
+  },
+  {
+    "grupo": 991,
+    "nombre_ejemplo": "ANTONIO YOSBAND  BUZO GARCIDUEÑAS",
+    "cantidad": 2,
+    "ids": [
+      2458,
+      5389
+    ]
+  },
+  {
+    "grupo": 999,
+    "nombre_ejemplo": "ERNESTO CASTILLO ",
+    "cantidad": 2,
+    "ids": [
+      2479,
+      8931
+    ]
+  },
+  {
+    "grupo": 1012,
+    "nombre_ejemplo": "ORLANDO VAZQUEZ MARIN",
+    "cantidad": 2,
+    "ids": [
+      2516,
+      4913
+    ]
+  },
+  {
+    "grupo": 1015,
+    "nombre_ejemplo": "LEONARDO ROMANO TORRES",
+    "cantidad": 2,
+    "ids": [
+      2527,
+      9979
+    ]
+  },
+  {
+    "grupo": 1022,
+    "nombre_ejemplo": "ALBER ISRAEL ROJAS ZUÑIGA",
+    "cantidad": 2,
+    "ids": [
+      2539,
+      4167
+    ]
+  },
+  {
+    "grupo": 1023,
+    "nombre_ejemplo": "JUAN ALEJANDRO RAMIREZ GALINDO",
+    "cantidad": 2,
+    "ids": [
+      2546,
+      2888
+    ]
+  },
+  {
+    "grupo": 1026,
+    "nombre_ejemplo": "CARLOS ALBERTO LARRAGOITO RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      2561,
+      4361
+    ]
+  },
+  {
+    "grupo": 1027,
+    "nombre_ejemplo": "FRANCISCO DE ITA LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      2566,
+      10079
+    ]
+  },
+  {
+    "grupo": 1029,
+    "nombre_ejemplo": "EUGENIO GARCIA CANO",
+    "cantidad": 2,
+    "ids": [
+      2569,
+      2656
+    ]
+  },
+  {
+    "grupo": 1031,
+    "nombre_ejemplo": "LUZ MARIA GIL SANDOVAL",
+    "cantidad": 2,
+    "ids": [
+      2573,
+      4123
+    ]
+  },
+  {
+    "grupo": 1056,
+    "nombre_ejemplo": "ANDREA CASTRO SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      2646,
+      13377
+    ]
+  },
+  {
+    "grupo": 1058,
+    "nombre_ejemplo": "MARCO ANTONIO HERNANDEZ MONT",
+    "cantidad": 2,
+    "ids": [
+      2653,
+      4422
+    ]
+  },
+  {
+    "grupo": 1067,
+    "nombre_ejemplo": "OMAR ESPINOSA GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      2669,
+      7662
+    ]
+  },
+  {
+    "grupo": 1072,
+    "nombre_ejemplo": "ALEJANDRO SALAZAR MORALES",
+    "cantidad": 2,
+    "ids": [
+      2682,
+      18158
+    ]
+  },
+  {
+    "grupo": 1076,
+    "nombre_ejemplo": "JULIAN FLORES SAMPEDRO",
+    "cantidad": 2,
+    "ids": [
+      2696,
+      5522
+    ]
+  },
+  {
+    "grupo": 1078,
+    "nombre_ejemplo": "PEDRO FLORES TLALMIS",
+    "cantidad": 2,
+    "ids": [
+      2698,
+      9551
+    ]
+  },
+  {
+    "grupo": 1079,
+    "nombre_ejemplo": "LUZ ELENA SILVA GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      2700,
+      18639
+    ]
+  },
+  {
+    "grupo": 1085,
+    "nombre_ejemplo": "ROBERTO S. NAKID GARCIA",
+    "cantidad": 2,
+    "ids": [
+      2712,
+      4509
+    ]
+  },
+  {
+    "grupo": 1111,
+    "nombre_ejemplo": "PASCUAL MAURICIO HERNANDEZ ",
+    "cantidad": 2,
+    "ids": [
+      2778,
+      4357
+    ]
+  },
+  {
+    "grupo": 1114,
+    "nombre_ejemplo": "JON REMENTERIA SEMPE",
+    "cantidad": 2,
+    "ids": [
+      2791,
+      17648
+    ]
+  },
+  {
+    "grupo": 1115,
+    "nombre_ejemplo": "JESUS ALEJANDRO TERO HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      2792,
+      5150
+    ]
+  },
+  {
+    "grupo": 1118,
+    "nombre_ejemplo": "ANTONIO MARTINEZ ",
+    "cantidad": 2,
+    "ids": [
+      2798,
+      14327
+    ]
+  },
+  {
+    "grupo": 1121,
+    "nombre_ejemplo": "ARTURO RAMIREZ GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      2803,
+      13780
+    ]
+  },
+  {
+    "grupo": 1127,
+    "nombre_ejemplo": "JAVIER ANTHON ",
+    "cantidad": 2,
+    "ids": [
+      2817,
+      5597
+    ]
+  },
+  {
+    "grupo": 1130,
+    "nombre_ejemplo": "CECILIA AGUILAR ",
+    "cantidad": 2,
+    "ids": [
+      2828,
+      8022
+    ]
+  },
+  {
+    "grupo": 1137,
+    "nombre_ejemplo": "JUAN CARLOS MITZI ",
+    "cantidad": 2,
+    "ids": [
+      2846,
+      9249
+    ]
+  },
+  {
+    "grupo": 1138,
+    "nombre_ejemplo": "JUAN FERNANDO  VELAZQUEZ CERVANTES",
+    "cantidad": 2,
+    "ids": [
+      2854,
+      4690
+    ]
+  },
+  {
+    "grupo": 1146,
+    "nombre_ejemplo": "CHRISTIAN HERNANDEZ LEON",
+    "cantidad": 2,
+    "ids": [
+      2869,
+      10153
+    ]
+  },
+  {
+    "grupo": 1147,
+    "nombre_ejemplo": "VANESA TERAN CERQUEDA",
+    "cantidad": 2,
+    "ids": [
+      2876,
+      4467
+    ]
+  },
+  {
+    "grupo": 1148,
+    "nombre_ejemplo": "ERNESTO NIX RIEDEL CABALLERO",
+    "cantidad": 2,
+    "ids": [
+      2879,
+      18581
+    ]
+  },
+  {
+    "grupo": 1153,
+    "nombre_ejemplo": "ANDRES ALEJANDRO BRISEÑO HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      2893,
+      10006
+    ]
+  },
+  {
+    "grupo": 1163,
+    "nombre_ejemplo": "JORGE OLIVER VALDES PINEDA",
+    "cantidad": 2,
+    "ids": [
+      2934,
+      17349
+    ]
+  },
+  {
+    "grupo": 1173,
+    "nombre_ejemplo": "LEOPOLDO ENRIQUE CORREA MENDOZA",
+    "cantidad": 2,
+    "ids": [
+      2963,
+      12065
+    ]
+  },
+  {
+    "grupo": 1179,
+    "nombre_ejemplo": "JOSE AYALA  RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      2972,
+      4359
+    ]
+  },
+  {
+    "grupo": 1182,
+    "nombre_ejemplo": "ALEJANDRO BARROSO CHAVEZ",
+    "cantidad": 2,
+    "ids": [
+      2978,
+      16828
+    ]
+  },
+  {
+    "grupo": 1192,
+    "nombre_ejemplo": "ENRIQUE BARRAGAN SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      3001,
+      6164
+    ]
+  },
+  {
+    "grupo": 1197,
+    "nombre_ejemplo": "RODRIGO HERNANDEZ MORA",
+    "cantidad": 2,
+    "ids": [
+      3018,
+      19622
+    ]
+  },
+  {
+    "grupo": 1202,
+    "nombre_ejemplo": "VIRGILIO MARROQUIN JIMENEZ",
+    "cantidad": 2,
+    "ids": [
+      3035,
+      17296
+    ]
+  },
+  {
+    "grupo": 1209,
+    "nombre_ejemplo": "ALFONSO VILLASEÑOR HERRERO",
+    "cantidad": 2,
+    "ids": [
+      3048,
+      6843
+    ]
+  },
+  {
+    "grupo": 1213,
+    "nombre_ejemplo": "FATIMA AZERETH REYNOSO ZAZOSA",
+    "cantidad": 2,
+    "ids": [
+      3062,
+      9716
+    ]
+  },
+  {
+    "grupo": 1218,
+    "nombre_ejemplo": "ANDREA HUERTA MORENO",
+    "cantidad": 2,
+    "ids": [
+      3074,
+      12451
+    ]
+  },
+  {
+    "grupo": 1224,
+    "nombre_ejemplo": "MARY CARMEN JIMENEZ ",
+    "cantidad": 2,
+    "ids": [
+      3095,
+      5620
+    ]
+  },
+  {
+    "grupo": 1229,
+    "nombre_ejemplo": "JOSE LUIS PONCE  TAPIA",
+    "cantidad": 2,
+    "ids": [
+      3108,
+      4895
+    ]
+  },
+  {
+    "grupo": 1236,
+    "nombre_ejemplo": "GEOVANNI HERNANDEZ VEGA",
+    "cantidad": 2,
+    "ids": [
+      3121,
+      5889
+    ]
+  },
+  {
+    "grupo": 1241,
+    "nombre_ejemplo": "MARI CARMEN JIMENEZ ANDRADE",
+    "cantidad": 2,
+    "ids": [
+      3142,
+      9993
+    ]
+  },
+  {
+    "grupo": 1244,
+    "nombre_ejemplo": "SONIA  GORDILLO ESPIRITU",
+    "cantidad": 2,
+    "ids": [
+      3148,
+      18758
+    ]
+  },
+  {
+    "grupo": 1256,
+    "nombre_ejemplo": "PAULINO  ALFARO RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      3177,
+      16430
+    ]
+  },
+  {
+    "grupo": 1259,
+    "nombre_ejemplo": "HERNAN GUEVARA RIVERA",
+    "cantidad": 2,
+    "ids": [
+      3189,
+      14619
+    ]
+  },
+  {
+    "grupo": 1266,
+    "nombre_ejemplo": "DANIEL ERASMO MELENDEZ MENA",
+    "cantidad": 2,
+    "ids": [
+      3210,
+      19205
+    ]
+  },
+  {
+    "grupo": 1274,
+    "nombre_ejemplo": "ILICH SANDINO  RIOS   GARCIA",
+    "cantidad": 2,
+    "ids": [
+      3228,
+      3736
+    ]
+  },
+  {
+    "grupo": 1279,
+    "nombre_ejemplo": "KRISTAL MONTERO VILLA",
+    "cantidad": 2,
+    "ids": [
+      3236,
+      4376
+    ]
+  },
+  {
+    "grupo": 1291,
+    "nombre_ejemplo": "JUAN LUIS  DE LA ROSA JIMENEZ",
+    "cantidad": 2,
+    "ids": [
+      3264,
+      4366
+    ]
+  },
+  {
+    "grupo": 1303,
+    "nombre_ejemplo": "JESUS ANTONIO GARCIA CARVAJAL",
+    "cantidad": 2,
+    "ids": [
+      3291,
+      14403
+    ]
+  },
+  {
+    "grupo": 1308,
+    "nombre_ejemplo": "ENRIQUE  CISNEROS ALVEAR",
+    "cantidad": 2,
+    "ids": [
+      3302,
+      17328
+    ]
+  },
+  {
+    "grupo": 1311,
+    "nombre_ejemplo": "LISA ALEJANDRA REYES ZATARAIN",
+    "cantidad": 2,
+    "ids": [
+      3308,
+      17973
+    ]
+  },
+  {
+    "grupo": 1322,
+    "nombre_ejemplo": "VICTOR TOPETE ",
+    "cantidad": 2,
+    "ids": [
+      3335,
+      9400
+    ]
+  },
+  {
+    "grupo": 1337,
+    "nombre_ejemplo": "ARMANDO ALVAREZ GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      3387,
+      4796
+    ]
+  },
+  {
+    "grupo": 1340,
+    "nombre_ejemplo": "DAVID MORALES ROME",
+    "cantidad": 2,
+    "ids": [
+      3399,
+      18833
+    ]
+  },
+  {
+    "grupo": 1348,
+    "nombre_ejemplo": "HUGO IGNACIO ESCARCEGA PEREZ",
+    "cantidad": 2,
+    "ids": [
+      3428,
+      10031
+    ]
+  },
+  {
+    "grupo": 1351,
+    "nombre_ejemplo": "RANFERI GAONA ARREOLA",
+    "cantidad": 2,
+    "ids": [
+      3433,
+      3532
+    ]
+  },
+  {
+    "grupo": 1352,
+    "nombre_ejemplo": "ARACELI MATIAS OLVERA",
+    "cantidad": 2,
+    "ids": [
+      3434,
+      4636
+    ]
+  },
+  {
+    "grupo": 1354,
+    "nombre_ejemplo": "MANUEL EDUARDO UNDA  FRANCO",
+    "cantidad": 2,
+    "ids": [
+      3436,
+      12412
+    ]
+  },
+  {
+    "grupo": 1355,
+    "nombre_ejemplo": "ALFONSO FRANCO MORALES",
+    "cantidad": 2,
+    "ids": [
+      3437,
+      8329
+    ]
+  },
+  {
+    "grupo": 1364,
+    "nombre_ejemplo": "CESAR IGNACIO FIGUEROA CAL Y MAYOR",
+    "cantidad": 2,
+    "ids": [
+      3450,
+      4382
+    ]
+  },
+  {
+    "grupo": 1367,
+    "nombre_ejemplo": "DR. JUAN CARLOS SANCHEZ ROBLES",
+    "cantidad": 2,
+    "ids": [
+      3455,
+      16878
+    ]
+  },
+  {
+    "grupo": 1373,
+    "nombre_ejemplo": "DRA. GABRIELA NAHIM BARRÓN REYES",
+    "cantidad": 2,
+    "ids": [
+      3465,
+      11934
+    ]
+  },
+  {
+    "grupo": 1377,
+    "nombre_ejemplo": "JULIO CESAR MONDRAGON MENDOZA",
+    "cantidad": 2,
+    "ids": [
+      3470,
+      9123
+    ]
+  },
+  {
+    "grupo": 1378,
+    "nombre_ejemplo": "DR. JOSE CARLOS GUERRERO DORADO",
+    "cantidad": 2,
+    "ids": [
+      3472,
+      5607
+    ]
+  },
+  {
+    "grupo": 1381,
+    "nombre_ejemplo": "YASMIN MIRANDA AGUILAR",
+    "cantidad": 2,
+    "ids": [
+      3477,
+      16341
+    ]
+  },
+  {
+    "grupo": 1388,
+    "nombre_ejemplo": "JUAN JIMENEZ HUERTA",
+    "cantidad": 2,
+    "ids": [
+      3488,
+      15663
+    ]
+  },
+  {
+    "grupo": 1398,
+    "nombre_ejemplo": "RAUL VERA CAZARES",
+    "cantidad": 2,
+    "ids": [
+      3502,
+      17071
+    ]
+  },
+  {
+    "grupo": 1401,
+    "nombre_ejemplo": "LUISA VICTORIA FUENTES",
+    "cantidad": 2,
+    "ids": [
+      3508,
+      13664
+    ]
+  },
+  {
+    "grupo": 1416,
+    "nombre_ejemplo": "RAMIRO CABRERA CARRANCO",
+    "cantidad": 2,
+    "ids": [
+      3537,
+      4622
+    ]
+  },
+  {
+    "grupo": 1418,
+    "nombre_ejemplo": "ANDRES HERNANDEZ RAMÍREZ",
+    "cantidad": 2,
+    "ids": [
+      3540,
+      15795
+    ]
+  },
+  {
+    "grupo": 1419,
+    "nombre_ejemplo": "ALBA GONZALEZ GUERRA",
+    "cantidad": 2,
+    "ids": [
+      3542,
+      5471
+    ]
+  },
+  {
+    "grupo": 1420,
+    "nombre_ejemplo": "KARLA LETICIA RAMIREZ  VALENZUELA",
+    "cantidad": 2,
+    "ids": [
+      3543,
+      9869
+    ]
+  },
+  {
+    "grupo": 1422,
+    "nombre_ejemplo": "MIGUEL ANTONIO  AMBAS ARGÜELLES",
+    "cantidad": 2,
+    "ids": [
+      3545,
+      16550
+    ]
+  },
+  {
+    "grupo": 1429,
+    "nombre_ejemplo": "MARIO ROBERTO RODRIGUEZ BOSCH",
+    "cantidad": 2,
+    "ids": [
+      3564,
+      15834
+    ]
+  },
+  {
+    "grupo": 1431,
+    "nombre_ejemplo": "PATRICIO SANTILLAN D.",
+    "cantidad": 2,
+    "ids": [
+      3567,
+      8546
+    ]
+  },
+  {
+    "grupo": 1432,
+    "nombre_ejemplo": "ANTONIO ALFEIRAN RUIZ",
+    "cantidad": 2,
+    "ids": [
+      3569,
+      16474
+    ]
+  },
+  {
+    "grupo": 1433,
+    "nombre_ejemplo": "F. BOLAÑOS ",
+    "cantidad": 2,
+    "ids": [
+      3570,
+      4522
+    ]
+  },
+  {
+    "grupo": 1434,
+    "nombre_ejemplo": "ENRIQUE  RIVERO WEBER ",
+    "cantidad": 2,
+    "ids": [
+      3571,
+      4138
+    ]
+  },
+  {
+    "grupo": 1443,
+    "nombre_ejemplo": "RAFAEL ANDRACA DE GRANDE",
+    "cantidad": 2,
+    "ids": [
+      3584,
+      16704
+    ]
+  },
+  {
+    "grupo": 1448,
+    "nombre_ejemplo": "DAN GREEN RENNER",
+    "cantidad": 2,
+    "ids": [
+      3593,
+      3785
+    ]
+  },
+  {
+    "grupo": 1451,
+    "nombre_ejemplo": "VALEZKA BOLAÑOS MORALES",
+    "cantidad": 2,
+    "ids": [
+      3598,
+      3980
+    ]
+  },
+  {
+    "grupo": 1453,
+    "nombre_ejemplo": "ANA CRISTINA  SALAZAR MELCHOR",
+    "cantidad": 2,
+    "ids": [
+      3601,
+      11538
+    ]
+  },
+  {
+    "grupo": 1454,
+    "nombre_ejemplo": "ROGELIO MARTINEZ MACIAS",
+    "cantidad": 2,
+    "ids": [
+      3602,
+      15674
+    ]
+  },
+  {
+    "grupo": 1456,
+    "nombre_ejemplo": "JOEL SANCHEZ GARCIA",
+    "cantidad": 2,
+    "ids": [
+      3604,
+      4617
+    ]
+  },
+  {
+    "grupo": 1460,
+    "nombre_ejemplo": "GRACIANO EDGAR HERNANDEZ GOMEZ",
+    "cantidad": 2,
+    "ids": [
+      3608,
+      9827
+    ]
+  },
+  {
+    "grupo": 1463,
+    "nombre_ejemplo": "AGUSTIN DORANTES A.",
+    "cantidad": 2,
+    "ids": [
+      3615,
+      9362
+    ]
+  },
+  {
+    "grupo": 1465,
+    "nombre_ejemplo": "ENRIQUE JUAN DIAZ  GREENE",
+    "cantidad": 2,
+    "ids": [
+      3618,
+      4874
+    ]
+  },
+  {
+    "grupo": 1469,
+    "nombre_ejemplo": "OSCAR SUAREZ RIVERA",
+    "cantidad": 2,
+    "ids": [
+      3624,
+      4001
+    ]
+  },
+  {
+    "grupo": 1470,
+    "nombre_ejemplo": "FEDERICO ARMANDO CASTILLO GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      3628,
+      14245
+    ]
+  },
+  {
+    "grupo": 1473,
+    "nombre_ejemplo": "MARCOS CESAR GALLEGOS SOLORZANO",
+    "cantidad": 2,
+    "ids": [
+      3632,
+      16442
+    ]
+  },
+  {
+    "grupo": 1474,
+    "nombre_ejemplo": "JOSEPH XAVIER LOPEZ KARPOVITCH",
+    "cantidad": 2,
+    "ids": [
+      3634,
+      15161
+    ]
+  },
+  {
+    "grupo": 1483,
+    "nombre_ejemplo": "ENRIQUE COLONNA GARCIA",
+    "cantidad": 2,
+    "ids": [
+      3648,
+      14902
+    ]
+  },
+  {
+    "grupo": 1485,
+    "nombre_ejemplo": "VICTOR ALCOCER B.",
+    "cantidad": 2,
+    "ids": [
+      3651,
+      10005
+    ]
+  },
+  {
+    "grupo": 1498,
+    "nombre_ejemplo": "FRANCISCO BUSTAMANTE ROMERO",
+    "cantidad": 2,
+    "ids": [
+      3685,
+      5220
+    ]
+  },
+  {
+    "grupo": 1499,
+    "nombre_ejemplo": "MARTIN TELICH VIDAL",
+    "cantidad": 2,
+    "ids": [
+      3687,
+      8466
+    ]
+  },
+  {
+    "grupo": 1501,
+    "nombre_ejemplo": "MARIA TERESA BOURLON DE LOS RIOS",
+    "cantidad": 2,
+    "ids": [
+      3692,
+      16949
+    ]
+  },
+  {
+    "grupo": 1503,
+    "nombre_ejemplo": "EDUARDO  VILLANUEVA SAENZ",
+    "cantidad": 2,
+    "ids": [
+      3694,
+      4682
+    ]
+  },
+  {
+    "grupo": 1508,
+    "nombre_ejemplo": "ANTONIO MAFFUZ AZIZ",
+    "cantidad": 2,
+    "ids": [
+      3703,
+      6368
+    ]
+  },
+  {
+    "grupo": 1515,
+    "nombre_ejemplo": "TERESA DE JESUS AGUIRRE PEREZ",
+    "cantidad": 2,
+    "ids": [
+      3715,
+      17220
+    ]
+  },
+  {
+    "grupo": 1519,
+    "nombre_ejemplo": "GILBERTO MARCEL LOZANO D.",
+    "cantidad": 2,
+    "ids": [
+      3722,
+      18425
+    ]
+  },
+  {
+    "grupo": 1524,
+    "nombre_ejemplo": "ROCIO CARES QUINTO",
+    "cantidad": 2,
+    "ids": [
+      3737,
+      3739
+    ]
+  },
+  {
+    "grupo": 1527,
+    "nombre_ejemplo": "JORGE GARCIA VARGAS",
+    "cantidad": 2,
+    "ids": [
+      3744,
+      19557
+    ]
+  },
+  {
+    "grupo": 1530,
+    "nombre_ejemplo": "DR. MARTINEZ CEDILLO",
+    "cantidad": 2,
+    "ids": [
+      3748,
+      18803
+    ]
+  },
+  {
+    "grupo": 1531,
+    "nombre_ejemplo": "RAFAEL GARCIA ORDUÑA",
+    "cantidad": 2,
+    "ids": [
+      3749,
+      16661
+    ]
+  },
+  {
+    "grupo": 1532,
+    "nombre_ejemplo": "CARLOS GARCIA CRUZ",
+    "cantidad": 2,
+    "ids": [
+      3750,
+      3755
+    ]
+  },
+  {
+    "grupo": 1536,
+    "nombre_ejemplo": "FEDERICO| RODRIGUEZ WEBER",
+    "cantidad": 2,
+    "ids": [
+      3754,
+      3810
+    ]
+  },
+  {
+    "grupo": 1537,
+    "nombre_ejemplo": "PEDRO MORALES SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      3756,
+      5998
+    ]
+  },
+  {
+    "grupo": 1540,
+    "nombre_ejemplo": "EDUARDO ORDOÑEZ CAMPA",
+    "cantidad": 2,
+    "ids": [
+      3759,
+      3769
+    ]
+  },
+  {
+    "grupo": 1549,
+    "nombre_ejemplo": "DEBORAH MARIA MARTINEZ BAÑOS",
+    "cantidad": 2,
+    "ids": [
+      3770,
+      14132
+    ]
+  },
+  {
+    "grupo": 1551,
+    "nombre_ejemplo": "OMAR CORONEL .",
+    "cantidad": 2,
+    "ids": [
+      3772,
+      4400
+    ]
+  },
+  {
+    "grupo": 1566,
+    "nombre_ejemplo": "FERNANDO RIVERA TORRES",
+    "cantidad": 2,
+    "ids": [
+      3790,
+      12696
+    ]
+  },
+  {
+    "grupo": 1587,
+    "nombre_ejemplo": "ETZEL CAMARGO ROMERO",
+    "cantidad": 2,
+    "ids": [
+      3813,
+      7512
+    ]
+  },
+  {
+    "grupo": 1597,
+    "nombre_ejemplo": "GREGORIO MONTERO GARCIA",
+    "cantidad": 2,
+    "ids": [
+      3826,
+      13260
+    ]
+  },
+  {
+    "grupo": 1608,
+    "nombre_ejemplo": "AARON EDGAR TORRES ORTEGA",
+    "cantidad": 2,
+    "ids": [
+      3842,
+      4544
+    ]
+  },
+  {
+    "grupo": 1614,
+    "nombre_ejemplo": "FRANCISCO GOMEZ GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      3849,
+      7325
+    ]
+  },
+  {
+    "grupo": 1621,
+    "nombre_ejemplo": "GENARO GARCIA BALDERAS",
+    "cantidad": 2,
+    "ids": [
+      3856,
+      4873
+    ]
+  },
+  {
+    "grupo": 1625,
+    "nombre_ejemplo": "ALEJANDRO RUEDA LOAIZA",
+    "cantidad": 2,
+    "ids": [
+      3860,
+      14006
+    ]
+  },
+  {
+    "grupo": 1641,
+    "nombre_ejemplo": "JESSICA JAZMIN CHAVEZ ROSAS",
+    "cantidad": 2,
+    "ids": [
+      3882,
+      5206
+    ]
+  },
+  {
+    "grupo": 1643,
+    "nombre_ejemplo": "DR. CABRERA .",
+    "cantidad": 2,
+    "ids": [
+      3884,
+      5909
+    ]
+  },
+  {
+    "grupo": 1645,
+    "nombre_ejemplo": "ARTEMIA HERNANDEZ FLORES",
+    "cantidad": 2,
+    "ids": [
+      3886,
+      18967
+    ]
+  },
+  {
+    "grupo": 1658,
+    "nombre_ejemplo": "JOSE CASTILLO GARCIA",
+    "cantidad": 2,
+    "ids": [
+      3901,
+      11239
+    ]
+  },
+  {
+    "grupo": 1668,
+    "nombre_ejemplo": "FERNANDO SILVA BRAVO",
+    "cantidad": 2,
+    "ids": [
+      3913,
+      16617
+    ]
+  },
+  {
+    "grupo": 1675,
+    "nombre_ejemplo": "ANABEL RONQUILLO VALVERDE",
+    "cantidad": 2,
+    "ids": [
+      3921,
+      14925
+    ]
+  },
+  {
+    "grupo": 1679,
+    "nombre_ejemplo": "RICARDO LAZARO PACHECO",
+    "cantidad": 2,
+    "ids": [
+      3925,
+      12968
+    ]
+  },
+  {
+    "grupo": 1685,
+    "nombre_ejemplo": "ANTONIA REAL .",
+    "cantidad": 2,
+    "ids": [
+      3933,
+      11242
+    ]
+  },
+  {
+    "grupo": 1703,
+    "nombre_ejemplo": "ANTONIO FERNANDEZ VALINAS",
+    "cantidad": 2,
+    "ids": [
+      3951,
+      10653
+    ]
+  },
+  {
+    "grupo": 1716,
+    "nombre_ejemplo": "JESUS HERNANDEZ GONZÁLEZ",
+    "cantidad": 2,
+    "ids": [
+      3965,
+      5151
+    ]
+  },
+  {
+    "grupo": 1718,
+    "nombre_ejemplo": "FERNANDO ZAROLIN LLAGUNO",
+    "cantidad": 2,
+    "ids": [
+      3967,
+      10090
+    ]
+  },
+  {
+    "grupo": 1726,
+    "nombre_ejemplo": "GERARDO GOROSTIZAGA GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      3978,
+      6748
+    ]
+  },
+  {
+    "grupo": 1735,
+    "nombre_ejemplo": "MONICA SOFIA MACHORRO LAGOS",
+    "cantidad": 2,
+    "ids": [
+      3990,
+      7338
+    ]
+  },
+  {
+    "grupo": 1748,
+    "nombre_ejemplo": "GERARDO MOTA .",
+    "cantidad": 2,
+    "ids": [
+      4008,
+      6246
+    ]
+  },
+  {
+    "grupo": 1775,
+    "nombre_ejemplo": "DRA. CALDERON .",
+    "cantidad": 2,
+    "ids": [
+      4045,
+      4272
+    ]
+  },
+  {
+    "grupo": 1780,
+    "nombre_ejemplo": "DR. FERNANDO ENRIQUE MAINERO RATCHELOUS",
+    "cantidad": 2,
+    "ids": [
+      4053,
+      16326
+    ]
+  },
+  {
+    "grupo": 1787,
+    "nombre_ejemplo": "JOSE JUAN IBARRA PASCUALLI",
+    "cantidad": 2,
+    "ids": [
+      4064,
+      5177
+    ]
+  },
+  {
+    "grupo": 1792,
+    "nombre_ejemplo": "GERARDO VALLE VAZQUEZ",
+    "cantidad": 2,
+    "ids": [
+      4072,
+      12663
+    ]
+  },
+  {
+    "grupo": 1794,
+    "nombre_ejemplo": "VICTOR DEL  ALBA RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      4074,
+      4884
+    ]
+  },
+  {
+    "grupo": 1815,
+    "nombre_ejemplo": "DAVID GÓMEZ MEZA",
+    "cantidad": 2,
+    "ids": [
+      4100,
+      6973
+    ]
+  },
+  {
+    "grupo": 1816,
+    "nombre_ejemplo": "HUGO ARTURO GALINDO CAMPOS",
+    "cantidad": 2,
+    "ids": [
+      4101,
+      8592
+    ]
+  },
+  {
+    "grupo": 1820,
+    "nombre_ejemplo": "MARIO CERVANTES VALLADOLID",
+    "cantidad": 2,
+    "ids": [
+      4105,
+      14036
+    ]
+  },
+  {
+    "grupo": 1827,
+    "nombre_ejemplo": "ESCAMILLA . .",
+    "cantidad": 2,
+    "ids": [
+      4112,
+      11085
+    ]
+  },
+  {
+    "grupo": 1832,
+    "nombre_ejemplo": "DIEGO TORRES SANTIAGO",
+    "cantidad": 2,
+    "ids": [
+      4117,
+      13828
+    ]
+  },
+  {
+    "grupo": 1845,
+    "nombre_ejemplo": "RENE A. HERNANDEZ MORALES",
+    "cantidad": 2,
+    "ids": [
+      4132,
+      18665
+    ]
+  },
+  {
+    "grupo": 1850,
+    "nombre_ejemplo": "JOSE ANTONIO AYALA CORONA",
+    "cantidad": 2,
+    "ids": [
+      4139,
+      13910
+    ]
+  },
+  {
+    "grupo": 1859,
+    "nombre_ejemplo": "MIGUEL PUIG ZENTELLA",
+    "cantidad": 2,
+    "ids": [
+      4149,
+      5305
+    ]
+  },
+  {
+    "grupo": 1861,
+    "nombre_ejemplo": "SALVADOR MACIAS HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      4151,
+      11600
+    ]
+  },
+  {
+    "grupo": 1864,
+    "nombre_ejemplo": "ISRAEL AGUILAR COZUTL",
+    "cantidad": 2,
+    "ids": [
+      4154,
+      4369
+    ]
+  },
+  {
+    "grupo": 1868,
+    "nombre_ejemplo": "RICARDO CARDOSO GUEREÑA",
+    "cantidad": 2,
+    "ids": [
+      4158,
+      14239
+    ]
+  },
+  {
+    "grupo": 1886,
+    "nombre_ejemplo": "RODOLFO ALBRECHT JUNGHANNS",
+    "cantidad": 2,
+    "ids": [
+      4178,
+      11281
+    ]
+  },
+  {
+    "grupo": 1924,
+    "nombre_ejemplo": "DANIEL GONZALEZ ACEVES",
+    "cantidad": 2,
+    "ids": [
+      4221,
+      14048
+    ]
+  },
+  {
+    "grupo": 1926,
+    "nombre_ejemplo": "RAFAEL ALVARADO .",
+    "cantidad": 2,
+    "ids": [
+      4223,
+      13106
+    ]
+  },
+  {
+    "grupo": 1930,
+    "nombre_ejemplo": "ARACELI HERNANDEZ .",
+    "cantidad": 2,
+    "ids": [
+      4227,
+      13563
+    ]
+  },
+  {
+    "grupo": 1934,
+    "nombre_ejemplo": "MARION PEARL  ",
+    "cantidad": 2,
+    "ids": [
+      4231,
+      4841
+    ]
+  },
+  {
+    "grupo": 1947,
+    "nombre_ejemplo": "MARICELA GUZMAN LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      4244,
+      4542
+    ]
+  },
+  {
+    "grupo": 1958,
+    "nombre_ejemplo": "VIRIDIANA HERNANDEZ CHECA",
+    "cantidad": 2,
+    "ids": [
+      4257,
+      10736
+    ]
+  },
+  {
+    "grupo": 1960,
+    "nombre_ejemplo": "RAFAEL GARCIA CONCHA",
+    "cantidad": 2,
+    "ids": [
+      4259,
+      8272
+    ]
+  },
+  {
+    "grupo": 1963,
+    "nombre_ejemplo": "DR VICTOR GOMEZ",
+    "cantidad": 2,
+    "ids": [
+      4263,
+      14508
+    ]
+  },
+  {
+    "grupo": 1966,
+    "nombre_ejemplo": "NANCY GERONIMO  ",
+    "cantidad": 2,
+    "ids": [
+      4266,
+      4267
+    ]
+  },
+  {
+    "grupo": 1970,
+    "nombre_ejemplo": "ABRAHAM SANCHEZ AGUILAR",
+    "cantidad": 2,
+    "ids": [
+      4271,
+      13082
+    ]
+  },
+  {
+    "grupo": 1992,
+    "nombre_ejemplo": "SARA JACOBO -",
+    "cantidad": 2,
+    "ids": [
+      4297,
+      5797
+    ]
+  },
+  {
+    "grupo": 1994,
+    "nombre_ejemplo": "ENRIQUE OCHOA HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      4299,
+      14278
+    ]
+  },
+  {
+    "grupo": 1996,
+    "nombre_ejemplo": "DR PAPAQUI .",
+    "cantidad": 2,
+    "ids": [
+      4301,
+      15530
+    ]
+  },
+  {
+    "grupo": 2020,
+    "nombre_ejemplo": "JUAN PABLO CORTES FERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      4328,
+      5100
+    ]
+  },
+  {
+    "grupo": 2035,
+    "nombre_ejemplo": "ZURISADAI PAOLA RODRIGUEZ MEDINA  ",
+    "cantidad": 2,
+    "ids": [
+      4348,
+      5282
+    ]
+  },
+  {
+    "grupo": 2041,
+    "nombre_ejemplo": "EVERARDO BARRAGAN ROMERO",
+    "cantidad": 2,
+    "ids": [
+      4355,
+      15575
+    ]
+  },
+  {
+    "grupo": 2045,
+    "nombre_ejemplo": "CARLOS RAMIREZ ISARRARRAZ  ",
+    "cantidad": 2,
+    "ids": [
+      4365,
+      18922
+    ]
+  },
+  {
+    "grupo": 2052,
+    "nombre_ejemplo": "DR MANUEL CONCHA CANO",
+    "cantidad": 2,
+    "ids": [
+      4374,
+      6712
+    ]
+  },
+  {
+    "grupo": 2054,
+    "nombre_ejemplo": "Dr Sergio Assia  ",
+    "cantidad": 2,
+    "ids": [
+      4377,
+      5490
+    ]
+  },
+  {
+    "grupo": 2066,
+    "nombre_ejemplo": "VALENTIN TORRE .",
+    "cantidad": 2,
+    "ids": [
+      4393,
+      4971
+    ]
+  },
+  {
+    "grupo": 2068,
+    "nombre_ejemplo": "DULCE MARIA GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      4396,
+      16015
+    ]
+  },
+  {
+    "grupo": 2070,
+    "nombre_ejemplo": "LORENA GOMEZ RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      4398,
+      16435
+    ]
+  },
+  {
+    "grupo": 2077,
+    "nombre_ejemplo": "JUAN CARLOS GUTIERREZ GUTIERREZ",
+    "cantidad": 2,
+    "ids": [
+      4409,
+      16683
+    ]
+  },
+  {
+    "grupo": 2082,
+    "nombre_ejemplo": "DANIELA JULIAN PERALTA",
+    "cantidad": 2,
+    "ids": [
+      4414,
+      9957
+    ]
+  },
+  {
+    "grupo": 2089,
+    "nombre_ejemplo": "DR. ESCOBAR .",
+    "cantidad": 2,
+    "ids": [
+      4423,
+      17423
+    ]
+  },
+  {
+    "grupo": 2090,
+    "nombre_ejemplo": "YOANTIZINTL PORTILLO LEMUS",
+    "cantidad": 2,
+    "ids": [
+      4424,
+      11783
+    ]
+  },
+  {
+    "grupo": 2101,
+    "nombre_ejemplo": "GABRIEL PEREZ HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      4439,
+      15653
+    ]
+  },
+  {
+    "grupo": 2111,
+    "nombre_ejemplo": "ALEXIA CESIN ABDALA",
+    "cantidad": 2,
+    "ids": [
+      4452,
+      13239
+    ]
+  },
+  {
+    "grupo": 2112,
+    "nombre_ejemplo": "SANTIAGO T AVENDAÑO HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      4453,
+      17163
+    ]
+  },
+  {
+    "grupo": 2124,
+    "nombre_ejemplo": "JOSE MIGUEL NAVARRO MARTIN",
+    "cantidad": 2,
+    "ids": [
+      4469,
+      14872
+    ]
+  },
+  {
+    "grupo": 2128,
+    "nombre_ejemplo": "ERICK DOMINGUEZ CANO",
+    "cantidad": 2,
+    "ids": [
+      4475,
+      7660
+    ]
+  },
+  {
+    "grupo": 2139,
+    "nombre_ejemplo": "LUIS ERNESTO GALLARDO VALENCIA",
+    "cantidad": 2,
+    "ids": [
+      4493,
+      14343
+    ]
+  },
+  {
+    "grupo": 2140,
+    "nombre_ejemplo": "FRANCISCO JAVIER LOPEZ MENDOZA",
+    "cantidad": 2,
+    "ids": [
+      4494,
+      5113
+    ]
+  },
+  {
+    "grupo": 2150,
+    "nombre_ejemplo": "FERNANDO MORALES RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      4507,
+      16291
+    ]
+  },
+  {
+    "grupo": 2161,
+    "nombre_ejemplo": "LUIS BARRAGAN .",
+    "cantidad": 2,
+    "ids": [
+      4520,
+      5952
+    ]
+  },
+  {
+    "grupo": 2163,
+    "nombre_ejemplo": "ARTURO SIMONT ZERON",
+    "cantidad": 2,
+    "ids": [
+      4524,
+      5982
+    ]
+  },
+  {
+    "grupo": 2166,
+    "nombre_ejemplo": "NICOLAS REYES REYES",
+    "cantidad": 2,
+    "ids": [
+      4527,
+      7305
+    ]
+  },
+  {
+    "grupo": 2179,
+    "nombre_ejemplo": "EMMANUEL FLORES GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      4543,
+      10689
+    ]
+  },
+  {
+    "grupo": 2192,
+    "nombre_ejemplo": "ROBERTO ESTRADA GARCIA",
+    "cantidad": 2,
+    "ids": [
+      4559,
+      17754
+    ]
+  },
+  {
+    "grupo": 2202,
+    "nombre_ejemplo": "CECILIA CAMACHO ALARCON",
+    "cantidad": 2,
+    "ids": [
+      4571,
+      15351
+    ]
+  },
+  {
+    "grupo": 2225,
+    "nombre_ejemplo": "FRANCISCO VEGA ROMERO",
+    "cantidad": 2,
+    "ids": [
+      4612,
+      16879
+    ]
+  },
+  {
+    "grupo": 2233,
+    "nombre_ejemplo": "GUILERMO MANUEL OLIVARES BELTRAN",
+    "cantidad": 2,
+    "ids": [
+      4626,
+      19396
+    ]
+  },
+  {
+    "grupo": 2234,
+    "nombre_ejemplo": "JOSE  FRANCISCO GALLEGOS HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      4627,
+      11873
+    ]
+  },
+  {
+    "grupo": 2237,
+    "nombre_ejemplo": "GERARDO GUINTO BALANZAR",
+    "cantidad": 2,
+    "ids": [
+      4632,
+      14920
+    ]
+  },
+  {
+    "grupo": 2250,
+    "nombre_ejemplo": "LILIANA MARTINEZ TORRES",
+    "cantidad": 2,
+    "ids": [
+      4649,
+      6435
+    ]
+  },
+  {
+    "grupo": 2254,
+    "nombre_ejemplo": "Dr Rashid Cesin  ",
+    "cantidad": 2,
+    "ids": [
+      4657,
+      7501
+    ]
+  },
+  {
+    "grupo": 2255,
+    "nombre_ejemplo": "ERIKA SALINAS LEZAMA",
+    "cantidad": 2,
+    "ids": [
+      4659,
+      14065
+    ]
+  },
+  {
+    "grupo": 2262,
+    "nombre_ejemplo": "RUBEN VILLEGAS SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      4678,
+      8552
+    ]
+  },
+  {
+    "grupo": 2272,
+    "nombre_ejemplo": "MARIA DENISSE SANTOS CRUZ",
+    "cantidad": 2,
+    "ids": [
+      4692,
+      18301
+    ]
+  },
+  {
+    "grupo": 2280,
+    "nombre_ejemplo": "Edson López  ",
+    "cantidad": 2,
+    "ids": [
+      4714,
+      4717
+    ]
+  },
+  {
+    "grupo": 2285,
+    "nombre_ejemplo": "ANTONIO BOTELLO GARCIA  ",
+    "cantidad": 2,
+    "ids": [
+      4730,
+      4734
+    ]
+  },
+  {
+    "grupo": 2286,
+    "nombre_ejemplo": "Omar Quiñones Zamudio  ",
+    "cantidad": 2,
+    "ids": [
+      4739,
+      12249
+    ]
+  },
+  {
+    "grupo": 2288,
+    "nombre_ejemplo": "ADAN HERNANDEZ FUENTES",
+    "cantidad": 2,
+    "ids": [
+      4741,
+      8563
+    ]
+  },
+  {
+    "grupo": 2289,
+    "nombre_ejemplo": "RAYMUNDO CANALES DE LA FUENTE",
+    "cantidad": 2,
+    "ids": [
+      4749,
+      14173
+    ]
+  },
+  {
+    "grupo": 2297,
+    "nombre_ejemplo": "EDGAR MENDOZA TORRES",
+    "cantidad": 2,
+    "ids": [
+      4773,
+      15853
+    ]
+  },
+  {
+    "grupo": 2302,
+    "nombre_ejemplo": "NORMA INDIRA BARRERA",
+    "cantidad": 2,
+    "ids": [
+      4789,
+      8141
+    ]
+  },
+  {
+    "grupo": 2303,
+    "nombre_ejemplo": "ELIZABETH RAMIREZ APORTELA",
+    "cantidad": 2,
+    "ids": [
+      4790,
+      9167
+    ]
+  },
+  {
+    "grupo": 2328,
+    "nombre_ejemplo": "ANDRES BRISEÑO HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      4840,
+      6511
+    ]
+  },
+  {
+    "grupo": 2329,
+    "nombre_ejemplo": "EDGAR VILLASEÑOR GALINDO",
+    "cantidad": 2,
+    "ids": [
+      4842,
+      16831
+    ]
+  },
+  {
+    "grupo": 2338,
+    "nombre_ejemplo": "ANDRES J. CATZINI KUHLMAN",
+    "cantidad": 2,
+    "ids": [
+      4859,
+      16884
+    ]
+  },
+  {
+    "grupo": 2342,
+    "nombre_ejemplo": "Edson Aaron López Mascareño  ",
+    "cantidad": 2,
+    "ids": [
+      4863,
+      5322
+    ]
+  },
+  {
+    "grupo": 2351,
+    "nombre_ejemplo": "DIEGO MENDEZ ROSITO",
+    "cantidad": 2,
+    "ids": [
+      4880,
+      14788
+    ]
+  },
+  {
+    "grupo": 2366,
+    "nombre_ejemplo": "Ana Hernandez Lopez  ",
+    "cantidad": 2,
+    "ids": [
+      4905,
+      19967
+    ]
+  },
+  {
+    "grupo": 2378,
+    "nombre_ejemplo": "EDGAR REYES ..",
+    "cantidad": 2,
+    "ids": [
+      4930,
+      11039
+    ]
+  },
+  {
+    "grupo": 2380,
+    "nombre_ejemplo": "HECTOR MARTINEZ SAID",
+    "cantidad": 2,
+    "ids": [
+      4938,
+      16534
+    ]
+  },
+  {
+    "grupo": 2385,
+    "nombre_ejemplo": "RAYMUNDO LOPEZ DIAZ",
+    "cantidad": 2,
+    "ids": [
+      4948,
+      12943
+    ]
+  },
+  {
+    "grupo": 2387,
+    "nombre_ejemplo": "JUAN DE DIOS",
+    "cantidad": 2,
+    "ids": [
+      4954,
+      8482
+    ]
+  },
+  {
+    "grupo": 2397,
+    "nombre_ejemplo": "ENRRIQUE MARROQUIN MARQUEZ",
+    "cantidad": 2,
+    "ids": [
+      4979,
+      5576
+    ]
+  },
+  {
+    "grupo": 2398,
+    "nombre_ejemplo": "Luis German González Echegaray  ",
+    "cantidad": 2,
+    "ids": [
+      4981,
+      13204
+    ]
+  },
+  {
+    "grupo": 2419,
+    "nombre_ejemplo": "JOSE MANUEL AGUILAR",
+    "cantidad": 2,
+    "ids": [
+      5040,
+      11762
+    ]
+  },
+  {
+    "grupo": 2426,
+    "nombre_ejemplo": "Dra Concepción Flores  ",
+    "cantidad": 2,
+    "ids": [
+      5055,
+      8015
+    ]
+  },
+  {
+    "grupo": 2428,
+    "nombre_ejemplo": "JORGE ALVAREZ ",
+    "cantidad": 2,
+    "ids": [
+      5057,
+      8415
+    ]
+  },
+  {
+    "grupo": 2434,
+    "nombre_ejemplo": "Jose Luis Macias Dominguez  ",
+    "cantidad": 2,
+    "ids": [
+      5068,
+      13193
+    ]
+  },
+  {
+    "grupo": 2443,
+    "nombre_ejemplo": "BEATRIZ URIBE GAMBOA",
+    "cantidad": 2,
+    "ids": [
+      5082,
+      13652
+    ]
+  },
+  {
+    "grupo": 2450,
+    "nombre_ejemplo": "Eduardo  ",
+    "cantidad": 2,
+    "ids": [
+      5106,
+      12997
+    ]
+  },
+  {
+    "grupo": 2457,
+    "nombre_ejemplo": "DR. GARCIA BADA",
+    "cantidad": 2,
+    "ids": [
+      5139,
+      16772
+    ]
+  },
+  {
+    "grupo": 2465,
+    "nombre_ejemplo": "JOSE MARTIN MORALES OLIVERA",
+    "cantidad": 2,
+    "ids": [
+      5173,
+      10438
+    ]
+  },
+  {
+    "grupo": 2474,
+    "nombre_ejemplo": "NAYELY SORIANO MELENDEZ",
+    "cantidad": 2,
+    "ids": [
+      5198,
+      8449
+    ]
+  },
+  {
+    "grupo": 2478,
+    "nombre_ejemplo": "Ericka Brito  ",
+    "cantidad": 2,
+    "ids": [
+      5214,
+      5422
+    ]
+  },
+  {
+    "grupo": 2479,
+    "nombre_ejemplo": "ANTONIO GARCIA BADA",
+    "cantidad": 2,
+    "ids": [
+      5217,
+      11286
+    ]
+  },
+  {
+    "grupo": 2504,
+    "nombre_ejemplo": "CRISTHIAN RIVERA ",
+    "cantidad": 2,
+    "ids": [
+      5304,
+      5923
+    ]
+  },
+  {
+    "grupo": 2514,
+    "nombre_ejemplo": "RAUL FRANCISCO HERNANDEZ CRUZ",
+    "cantidad": 2,
+    "ids": [
+      5325,
+      15294
+    ]
+  },
+  {
+    "grupo": 2537,
+    "nombre_ejemplo": "GOMES ESCUDERO  ",
+    "cantidad": 2,
+    "ids": [
+      5434,
+      11868
+    ]
+  },
+  {
+    "grupo": 2548,
+    "nombre_ejemplo": "PEDRO ARREDONDO RUIZ",
+    "cantidad": 2,
+    "ids": [
+      5484,
+      7564
+    ]
+  },
+  {
+    "grupo": 2553,
+    "nombre_ejemplo": "Carlos Mitrani  ",
+    "cantidad": 2,
+    "ids": [
+      5496,
+      5531
+    ]
+  },
+  {
+    "grupo": 2554,
+    "nombre_ejemplo": "Dr. Mario Dorantes  ",
+    "cantidad": 2,
+    "ids": [
+      5500,
+      9936
+    ]
+  },
+  {
+    "grupo": 2559,
+    "nombre_ejemplo": "Ana Berta Ariz  ",
+    "cantidad": 2,
+    "ids": [
+      5528,
+      5740
+    ]
+  },
+  {
+    "grupo": 2561,
+    "nombre_ejemplo": "Alfred  ",
+    "cantidad": 2,
+    "ids": [
+      5536,
+      11188
+    ]
+  },
+  {
+    "grupo": 2591,
+    "nombre_ejemplo": "JORGE GUEDE VALVERDE",
+    "cantidad": 2,
+    "ids": [
+      5639,
+      17693
+    ]
+  },
+  {
+    "grupo": 2593,
+    "nombre_ejemplo": "ANTONIO L. SANDOVAL DIAZ",
+    "cantidad": 2,
+    "ids": [
+      5643,
+      6628
+    ]
+  },
+  {
+    "grupo": 2611,
+    "nombre_ejemplo": "Dr. EDUARDO  R. MARIN LÓPEZ  ",
+    "cantidad": 2,
+    "ids": [
+      5698,
+      5863
+    ]
+  },
+  {
+    "grupo": 2635,
+    "nombre_ejemplo": "QUIRARTE MEDINA MANUEL",
+    "cantidad": 2,
+    "ids": [
+      5796,
+      17634
+    ]
+  },
+  {
+    "grupo": 2638,
+    "nombre_ejemplo": "MIGUEL ANGEL MORALES BOTELLO",
+    "cantidad": 2,
+    "ids": [
+      5808,
+      13365
+    ]
+  },
+  {
+    "grupo": 2640,
+    "nombre_ejemplo": "Jorge Isaac Martínez Exzacarías  ",
+    "cantidad": 2,
+    "ids": [
+      5825,
+      6754
+    ]
+  },
+  {
+    "grupo": 2656,
+    "nombre_ejemplo": "ITZIMBA HERNANDEZ PEREZ",
+    "cantidad": 2,
+    "ids": [
+      5895,
+      11313
+    ]
+  },
+  {
+    "grupo": 2658,
+    "nombre_ejemplo": "sara velasquez  ",
+    "cantidad": 2,
+    "ids": [
+      5898,
+      7276
+    ]
+  },
+  {
+    "grupo": 2672,
+    "nombre_ejemplo": "ARTURO HERNANDEZ  ",
+    "cantidad": 2,
+    "ids": [
+      5989,
+      12388
+    ]
+  },
+  {
+    "grupo": 2680,
+    "nombre_ejemplo": "ALFREDO GUTIERREZ VELEZ",
+    "cantidad": 2,
+    "ids": [
+      6010,
+      18875
+    ]
+  },
+  {
+    "grupo": 2681,
+    "nombre_ejemplo": "JOSE ANTONIO MANRIQUE AVILA",
+    "cantidad": 2,
+    "ids": [
+      6011,
+      15278
+    ]
+  },
+  {
+    "grupo": 2682,
+    "nombre_ejemplo": "Luis German González  ",
+    "cantidad": 2,
+    "ids": [
+      6013,
+      7814
+    ]
+  },
+  {
+    "grupo": 2688,
+    "nombre_ejemplo": "Mario González Basurto  ",
+    "cantidad": 2,
+    "ids": [
+      6025,
+      11155
+    ]
+  },
+  {
+    "grupo": 2689,
+    "nombre_ejemplo": "Dolores  ",
+    "cantidad": 2,
+    "ids": [
+      6032,
+      6033
+    ]
+  },
+  {
+    "grupo": 2690,
+    "nombre_ejemplo": "Rene Zenteno Medina  ",
+    "cantidad": 2,
+    "ids": [
+      6038,
+      8412
+    ]
+  },
+  {
+    "grupo": 2700,
+    "nombre_ejemplo": "Luis Guillermo Lomelí  ",
+    "cantidad": 2,
+    "ids": [
+      6080,
+      9853
+    ]
+  },
+  {
+    "grupo": 2706,
+    "nombre_ejemplo": "Jennifer Jaimes estrada  ",
+    "cantidad": 2,
+    "ids": [
+      6098,
+      12060
+    ]
+  },
+  {
+    "grupo": 2708,
+    "nombre_ejemplo": "Dr. Riaño  ",
+    "cantidad": 2,
+    "ids": [
+      6107,
+      10863
+    ]
+  },
+  {
+    "grupo": 2716,
+    "nombre_ejemplo": "Victotoria  ",
+    "cantidad": 2,
+    "ids": [
+      6135,
+      12465
+    ]
+  },
+  {
+    "grupo": 2718,
+    "nombre_ejemplo": "Jose Antonio Rojas Beltrán  ",
+    "cantidad": 2,
+    "ids": [
+      6147,
+      6148
+    ]
+  },
+  {
+    "grupo": 2722,
+    "nombre_ejemplo": "ANA BERTHA ARISPE BRAVO  ",
+    "cantidad": 2,
+    "ids": [
+      6157,
+      18429
+    ]
+  },
+  {
+    "grupo": 2724,
+    "nombre_ejemplo": "DOLORES DE LA CRUZ FRANCO",
+    "cantidad": 2,
+    "ids": [
+      6159,
+      6358
+    ]
+  },
+  {
+    "grupo": 2728,
+    "nombre_ejemplo": "Jonathan Mortera Casillas  ",
+    "cantidad": 2,
+    "ids": [
+      6176,
+      7031
+    ]
+  },
+  {
+    "grupo": 2729,
+    "nombre_ejemplo": "MARIANO ZAMBRANO ALVAREZ  ",
+    "cantidad": 2,
+    "ids": [
+      6177,
+      10118
+    ]
+  },
+  {
+    "grupo": 2732,
+    "nombre_ejemplo": "Juan Domingo  ",
+    "cantidad": 2,
+    "ids": [
+      6199,
+      6200
+    ]
+  },
+  {
+    "grupo": 2734,
+    "nombre_ejemplo": "Dra. Olga Morales Sandoval  ",
+    "cantidad": 2,
+    "ids": [
+      6202,
+      6203
+    ]
+  },
+  {
+    "grupo": 2751,
+    "nombre_ejemplo": "JAVIER RUBALCABA  ",
+    "cantidad": 2,
+    "ids": [
+      6269,
+      12846
+    ]
+  },
+  {
+    "grupo": 2752,
+    "nombre_ejemplo": "Ana Patricia Gonzalez  ",
+    "cantidad": 2,
+    "ids": [
+      6270,
+      15168
+    ]
+  },
+  {
+    "grupo": 2754,
+    "nombre_ejemplo": "ISMAEL RODRIGUEZ HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      6281,
+      10530
+    ]
+  },
+  {
+    "grupo": 2757,
+    "nombre_ejemplo": "Yarami mendoza gomez  ",
+    "cantidad": 2,
+    "ids": [
+      6291,
+      6348
+    ]
+  },
+  {
+    "grupo": 2760,
+    "nombre_ejemplo": "Hugo César Huerta Chichino  ",
+    "cantidad": 2,
+    "ids": [
+      6317,
+      8476
+    ]
+  },
+  {
+    "grupo": 2771,
+    "nombre_ejemplo": "Adán Salas Blanco  ",
+    "cantidad": 2,
+    "ids": [
+      6390,
+      7747
+    ]
+  },
+  {
+    "grupo": 2773,
+    "nombre_ejemplo": "Adán morales Vergara  ",
+    "cantidad": 2,
+    "ids": [
+      6408,
+      6411
+    ]
+  },
+  {
+    "grupo": 2776,
+    "nombre_ejemplo": "Humberto Reyes Paredes  ",
+    "cantidad": 2,
+    "ids": [
+      6420,
+      17326
+    ]
+  },
+  {
+    "grupo": 2777,
+    "nombre_ejemplo": "REBECA FLORES  ",
+    "cantidad": 2,
+    "ids": [
+      6423,
+      6424
+    ]
+  },
+  {
+    "grupo": 2788,
+    "nombre_ejemplo": "Fernando Hasfielf  ",
+    "cantidad": 2,
+    "ids": [
+      6473,
+      11947
+    ]
+  },
+  {
+    "grupo": 2797,
+    "nombre_ejemplo": "Marco Antonio Cervantes  ",
+    "cantidad": 2,
+    "ids": [
+      6501,
+      12360
+    ]
+  },
+  {
+    "grupo": 2803,
+    "nombre_ejemplo": "Rashid  ",
+    "cantidad": 2,
+    "ids": [
+      6532,
+      11948
+    ]
+  },
+  {
+    "grupo": 2824,
+    "nombre_ejemplo": "Octavio Gómez Escuderi  ",
+    "cantidad": 2,
+    "ids": [
+      6613,
+      17339
+    ]
+  },
+  {
+    "grupo": 2835,
+    "nombre_ejemplo": "Dr. Fernando Balcázar  ",
+    "cantidad": 2,
+    "ids": [
+      6657,
+      6659
+    ]
+  },
+  {
+    "grupo": 2836,
+    "nombre_ejemplo": "JORGE ALBERTO VAZQUEZ RODRÍGUEZ  ",
+    "cantidad": 2,
+    "ids": [
+      6666,
+      14114
+    ]
+  },
+  {
+    "grupo": 2838,
+    "nombre_ejemplo": "Jose René Ramirez Guarneros  ",
+    "cantidad": 2,
+    "ids": [
+      6676,
+      12674
+    ]
+  },
+  {
+    "grupo": 2841,
+    "nombre_ejemplo": "Rene Escamilla  ",
+    "cantidad": 2,
+    "ids": [
+      6682,
+      6774
+    ]
+  },
+  {
+    "grupo": 2845,
+    "nombre_ejemplo": "Dr. Sergio Estrada Analco  ",
+    "cantidad": 2,
+    "ids": [
+      6692,
+      13519
+    ]
+  },
+  {
+    "grupo": 2853,
+    "nombre_ejemplo": "Omar cruz amaxal  ",
+    "cantidad": 2,
+    "ids": [
+      6720,
+      13200
+    ]
+  },
+  {
+    "grupo": 2858,
+    "nombre_ejemplo": "DAVID ULISES GONZÁLEZ KLADIANO",
+    "cantidad": 2,
+    "ids": [
+      6736,
+      6737
+    ]
+  },
+  {
+    "grupo": 2861,
+    "nombre_ejemplo": "Roberto Estrada  ",
+    "cantidad": 2,
+    "ids": [
+      6740,
+      8547
+    ]
+  },
+  {
+    "grupo": 2862,
+    "nombre_ejemplo": "Indiana Torres  ",
+    "cantidad": 2,
+    "ids": [
+      6741,
+      13341
+    ]
+  },
+  {
+    "grupo": 2864,
+    "nombre_ejemplo": "ed  ",
+    "cantidad": 2,
+    "ids": [
+      6747,
+      6753
+    ]
+  },
+  {
+    "grupo": 2866,
+    "nombre_ejemplo": "Jose Armando Rojas Caltenco  ",
+    "cantidad": 2,
+    "ids": [
+      6763,
+      6966
+    ]
+  },
+  {
+    "grupo": 2868,
+    "nombre_ejemplo": "Armando Ramos  ",
+    "cantidad": 2,
+    "ids": [
+      6770,
+      13294
+    ]
+  },
+  {
+    "grupo": 2870,
+    "nombre_ejemplo": "Jorge Luis Terron Rosas  ",
+    "cantidad": 2,
+    "ids": [
+      6784,
+      7588
+    ]
+  },
+  {
+    "grupo": 2876,
+    "nombre_ejemplo": "Alexis Guadalupe Rosales Blanco  ",
+    "cantidad": 2,
+    "ids": [
+      6804,
+      7159
+    ]
+  },
+  {
+    "grupo": 2880,
+    "nombre_ejemplo": "Alinne Alejandra Ramirez Rodriguez  ",
+    "cantidad": 2,
+    "ids": [
+      6818,
+      6819
+    ]
+  },
+  {
+    "grupo": 2881,
+    "nombre_ejemplo": "MARIA LIDIA VALSECA ROJAS  ",
+    "cantidad": 2,
+    "ids": [
+      6820,
+      6821
+    ]
+  },
+  {
+    "grupo": 2886,
+    "nombre_ejemplo": "Carbajal  ",
+    "cantidad": 2,
+    "ids": [
+      6835,
+      18226
+    ]
+  },
+  {
+    "grupo": 2893,
+    "nombre_ejemplo": "Dr. Jesús Pulido  ",
+    "cantidad": 2,
+    "ids": [
+      6871,
+      19223
+    ]
+  },
+  {
+    "grupo": 2905,
+    "nombre_ejemplo": "Gladys García  ",
+    "cantidad": 2,
+    "ids": [
+      6901,
+      6902
+    ]
+  },
+  {
+    "grupo": 2911,
+    "nombre_ejemplo": "Dr. Bernardo Salazar ",
+    "cantidad": 2,
+    "ids": [
+      6941,
+      12500
+    ]
+  },
+  {
+    "grupo": 2913,
+    "nombre_ejemplo": "CARLOS LOPEZ GARCIA",
+    "cantidad": 2,
+    "ids": [
+      6946,
+      7285
+    ]
+  },
+  {
+    "grupo": 2915,
+    "nombre_ejemplo": "Ernesto Luna  ",
+    "cantidad": 2,
+    "ids": [
+      6971,
+      7110
+    ]
+  },
+  {
+    "grupo": 2916,
+    "nombre_ejemplo": "Dra. Eli  ",
+    "cantidad": 2,
+    "ids": [
+      6974,
+      6978
+    ]
+  },
+  {
+    "grupo": 2925,
+    "nombre_ejemplo": "Beatriz Capilla Piedras  ",
+    "cantidad": 2,
+    "ids": [
+      7010,
+      7330
+    ]
+  },
+  {
+    "grupo": 2926,
+    "nombre_ejemplo": "NOEMI VAZQUEZ ALDAMA  ",
+    "cantidad": 2,
+    "ids": [
+      7012,
+      7013
+    ]
+  },
+  {
+    "grupo": 2933,
+    "nombre_ejemplo": "Salvador Marín Campos  ",
+    "cantidad": 2,
+    "ids": [
+      7034,
+      9393
+    ]
+  },
+  {
+    "grupo": 2936,
+    "nombre_ejemplo": "Max Robles  ",
+    "cantidad": 2,
+    "ids": [
+      7037,
+      12739
+    ]
+  },
+  {
+    "grupo": 2938,
+    "nombre_ejemplo": "Maria del Carmen Amigo Castalleda  ",
+    "cantidad": 2,
+    "ids": [
+      7046,
+      8280
+    ]
+  },
+  {
+    "grupo": 2941,
+    "nombre_ejemplo": "OCTAVIOGOMEZ ESCUDERO  ",
+    "cantidad": 2,
+    "ids": [
+      7054,
+      9133
+    ]
+  },
+  {
+    "grupo": 2942,
+    "nombre_ejemplo": "Sergio Rocha  ",
+    "cantidad": 2,
+    "ids": [
+      7057,
+      7058
+    ]
+  },
+  {
+    "grupo": 2943,
+    "nombre_ejemplo": "Ruben Antonio Zalles Medrano  ",
+    "cantidad": 2,
+    "ids": [
+      7059,
+      7060
+    ]
+  },
+  {
+    "grupo": 2946,
+    "nombre_ejemplo": "Miguel anguel Garrido  ",
+    "cantidad": 2,
+    "ids": [
+      7065,
+      7066
+    ]
+  },
+  {
+    "grupo": 2958,
+    "nombre_ejemplo": "JUAN RODRIGUEZ .",
+    "cantidad": 2,
+    "ids": [
+      7090,
+      16505
+    ]
+  },
+  {
+    "grupo": 2967,
+    "nombre_ejemplo": "Dra. Gysselle Castellanos Márquez  ",
+    "cantidad": 2,
+    "ids": [
+      7107,
+      8161
+    ]
+  },
+  {
+    "grupo": 2968,
+    "nombre_ejemplo": "Yolands Chávez  ",
+    "cantidad": 2,
+    "ids": [
+      7111,
+      7112
+    ]
+  },
+  {
+    "grupo": 2978,
+    "nombre_ejemplo": "Juan Pablo Herrera García  ",
+    "cantidad": 2,
+    "ids": [
+      7149,
+      7151
+    ]
+  },
+  {
+    "grupo": 3010,
+    "nombre_ejemplo": "Tomas de Jesús Mendoza Sosa  ",
+    "cantidad": 2,
+    "ids": [
+      7295,
+      7296
+    ]
+  },
+  {
+    "grupo": 3013,
+    "nombre_ejemplo": "Hector pimentel  ",
+    "cantidad": 2,
+    "ids": [
+      7303,
+      7304
+    ]
+  },
+  {
+    "grupo": 3023,
+    "nombre_ejemplo": "Elsa Salgado  ",
+    "cantidad": 2,
+    "ids": [
+      7349,
+      14627
+    ]
+  },
+  {
+    "grupo": 3029,
+    "nombre_ejemplo": "Luis Ruben Barragan  ",
+    "cantidad": 2,
+    "ids": [
+      7365,
+      8589
+    ]
+  },
+  {
+    "grupo": 3030,
+    "nombre_ejemplo": "Coral Arminio Barrios y Dr Juan Carlos Bueno  ",
+    "cantidad": 2,
+    "ids": [
+      7370,
+      7371
+    ]
+  },
+  {
+    "grupo": 3038,
+    "nombre_ejemplo": "Giovany Bermejo  ",
+    "cantidad": 2,
+    "ids": [
+      7394,
+      10735
+    ]
+  },
+  {
+    "grupo": 3040,
+    "nombre_ejemplo": "ERIC MISAEL ESTRADA ESTRADA",
+    "cantidad": 2,
+    "ids": [
+      7409,
+      15665
+    ]
+  },
+  {
+    "grupo": 3052,
+    "nombre_ejemplo": "Alejandra Chávez Hernández  ",
+    "cantidad": 2,
+    "ids": [
+      7467,
+      13649
+    ]
+  },
+  {
+    "grupo": 3053,
+    "nombre_ejemplo": "Carlos Brito  ",
+    "cantidad": 2,
+    "ids": [
+      7468,
+      7469
+    ]
+  },
+  {
+    "grupo": 3054,
+    "nombre_ejemplo": "ALEJANDRA SÁNCHEZ ROMÁN",
+    "cantidad": 2,
+    "ids": [
+      7479,
+      7480
+    ]
+  },
+  {
+    "grupo": 3063,
+    "nombre_ejemplo": "Dr Alfieri Padilla  ",
+    "cantidad": 2,
+    "ids": [
+      7504,
+      7505
+    ]
+  },
+  {
+    "grupo": 3078,
+    "nombre_ejemplo": "PAVEL CONTRERAS TORRES",
+    "cantidad": 2,
+    "ids": [
+      7565,
+      7566
+    ]
+  },
+  {
+    "grupo": 3079,
+    "nombre_ejemplo": "Guadalupe Meza y León  ",
+    "cantidad": 2,
+    "ids": [
+      7571,
+      7572
+    ]
+  },
+  {
+    "grupo": 3091,
+    "nombre_ejemplo": "Jose Manuel Ceja Tapia  ",
+    "cantidad": 2,
+    "ids": [
+      7621,
+      14501
+    ]
+  },
+  {
+    "grupo": 3093,
+    "nombre_ejemplo": "ANA ISABEL NIEVA SILVA",
+    "cantidad": 2,
+    "ids": [
+      7628,
+      15293
+    ]
+  },
+  {
+    "grupo": 3094,
+    "nombre_ejemplo": "BERNARDO DE LEON GARZA",
+    "cantidad": 2,
+    "ids": [
+      7629,
+      14220
+    ]
+  },
+  {
+    "grupo": 3095,
+    "nombre_ejemplo": "roberto valdivia sanchez  ",
+    "cantidad": 2,
+    "ids": [
+      7636,
+      7637
+    ]
+  },
+  {
+    "grupo": 3098,
+    "nombre_ejemplo": "Cecilia Soriano  ",
+    "cantidad": 2,
+    "ids": [
+      7652,
+      13635
+    ]
+  },
+  {
+    "grupo": 3101,
+    "nombre_ejemplo": "JESUS CALORAL OLIVER",
+    "cantidad": 2,
+    "ids": [
+      7664,
+      8543
+    ]
+  },
+  {
+    "grupo": 3102,
+    "nombre_ejemplo": "Raul Enrique Vargas Martínez  ",
+    "cantidad": 2,
+    "ids": [
+      7665,
+      17126
+    ]
+  },
+  {
+    "grupo": 3105,
+    "nombre_ejemplo": "Paola Guerrero  ",
+    "cantidad": 2,
+    "ids": [
+      7681,
+      10698
+    ]
+  },
+  {
+    "grupo": 3122,
+    "nombre_ejemplo": "Jesús Romero Xique  ",
+    "cantidad": 2,
+    "ids": [
+      7751,
+      12724
+    ]
+  },
+  {
+    "grupo": 3129,
+    "nombre_ejemplo": "Idalia Castañeda  ",
+    "cantidad": 2,
+    "ids": [
+      7770,
+      8061
+    ]
+  },
+  {
+    "grupo": 3133,
+    "nombre_ejemplo": ". MEJIA NOGALES",
+    "cantidad": 2,
+    "ids": [
+      7789,
+      7790
+    ]
+  },
+  {
+    "grupo": 3138,
+    "nombre_ejemplo": "David Jiménez Medina  ",
+    "cantidad": 2,
+    "ids": [
+      7805,
+      7852
+    ]
+  },
+  {
+    "grupo": 3146,
+    "nombre_ejemplo": "PAOLA V. TRUJILLO",
+    "cantidad": 2,
+    "ids": [
+      7846,
+      9095
+    ]
+  },
+  {
+    "grupo": 3151,
+    "nombre_ejemplo": "CARLOS RENE GOMEZ RAMIEZ",
+    "cantidad": 2,
+    "ids": [
+      7876,
+      13799
+    ]
+  },
+  {
+    "grupo": 3160,
+    "nombre_ejemplo": "Miguel Torres Santana  ",
+    "cantidad": 2,
+    "ids": [
+      7925,
+      8741
+    ]
+  },
+  {
+    "grupo": 3163,
+    "nombre_ejemplo": "Vianey Molina Sánchez  ",
+    "cantidad": 2,
+    "ids": [
+      7932,
+      8000
+    ]
+  },
+  {
+    "grupo": 3166,
+    "nombre_ejemplo": "Marina Mantilla Camacho  ",
+    "cantidad": 2,
+    "ids": [
+      7935,
+      7936
+    ]
+  },
+  {
+    "grupo": 3172,
+    "nombre_ejemplo": "Vargas  ",
+    "cantidad": 2,
+    "ids": [
+      7977,
+      8452
+    ]
+  },
+  {
+    "grupo": 3189,
+    "nombre_ejemplo": "MIGUEL ANGEL CARVAJAL HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      8032,
+      16483
+    ]
+  },
+  {
+    "grupo": 3199,
+    "nombre_ejemplo": "Jose Madrazo Cabo  ",
+    "cantidad": 2,
+    "ids": [
+      8054,
+      9406
+    ]
+  },
+  {
+    "grupo": 3200,
+    "nombre_ejemplo": "Carolina Medina Macedo  ",
+    "cantidad": 2,
+    "ids": [
+      8058,
+      12514
+    ]
+  },
+  {
+    "grupo": 3202,
+    "nombre_ejemplo": "Luz María de Dios Cota  ",
+    "cantidad": 2,
+    "ids": [
+      8067,
+      12843
+    ]
+  },
+  {
+    "grupo": 3212,
+    "nombre_ejemplo": "FRANCISCO JAVIER M  ",
+    "cantidad": 2,
+    "ids": [
+      8094,
+      12978
+    ]
+  },
+  {
+    "grupo": 3216,
+    "nombre_ejemplo": "Dra. María Angélica Cue Luna  ",
+    "cantidad": 2,
+    "ids": [
+      8119,
+      8120
+    ]
+  },
+  {
+    "grupo": 3220,
+    "nombre_ejemplo": "Raul Moreno Jimenez  ",
+    "cantidad": 2,
+    "ids": [
+      8126,
+      8127
+    ]
+  },
+  {
+    "grupo": 3222,
+    "nombre_ejemplo": "DR JORGE  ",
+    "cantidad": 2,
+    "ids": [
+      8148,
+      9039
+    ]
+  },
+  {
+    "grupo": 3230,
+    "nombre_ejemplo": "DR. ROMERO JAIME",
+    "cantidad": 2,
+    "ids": [
+      8181,
+      14195
+    ]
+  },
+  {
+    "grupo": 3234,
+    "nombre_ejemplo": "EDUARDO TELLES  ",
+    "cantidad": 2,
+    "ids": [
+      8193,
+      16523
+    ]
+  },
+  {
+    "grupo": 3236,
+    "nombre_ejemplo": "JUAN CARLOS ROBLES",
+    "cantidad": 2,
+    "ids": [
+      8201,
+      10775
+    ]
+  },
+  {
+    "grupo": 3240,
+    "nombre_ejemplo": "FELIPE CRUZ HERNANDEZ  ",
+    "cantidad": 2,
+    "ids": [
+      8215,
+      8216
+    ]
+  },
+  {
+    "grupo": 3244,
+    "nombre_ejemplo": "Eduardo Montero Solana  ",
+    "cantidad": 2,
+    "ids": [
+      8225,
+      8226
+    ]
+  },
+  {
+    "grupo": 3252,
+    "nombre_ejemplo": "JORGE ALBERTO BELLO GUERRERO",
+    "cantidad": 2,
+    "ids": [
+      8259,
+      16184
+    ]
+  },
+  {
+    "grupo": 3257,
+    "nombre_ejemplo": "Elva Reyes  ",
+    "cantidad": 2,
+    "ids": [
+      8274,
+      19225
+    ]
+  },
+  {
+    "grupo": 3260,
+    "nombre_ejemplo": "José Luis Rodriguez  ",
+    "cantidad": 2,
+    "ids": [
+      8295,
+      8377
+    ]
+  },
+  {
+    "grupo": 3261,
+    "nombre_ejemplo": "Dr. Cesin  ",
+    "cantidad": 2,
+    "ids": [
+      8297,
+      12498
+    ]
+  },
+  {
+    "grupo": 3264,
+    "nombre_ejemplo": "JOSE FELIPE URBINA DE LA VEGA",
+    "cantidad": 2,
+    "ids": [
+      8302,
+      17072
+    ]
+  },
+  {
+    "grupo": 3271,
+    "nombre_ejemplo": "ARACELI GARCIA  ",
+    "cantidad": 2,
+    "ids": [
+      8337,
+      16416
+    ]
+  },
+  {
+    "grupo": 3285,
+    "nombre_ejemplo": "Ricardo Fraga  ",
+    "cantidad": 2,
+    "ids": [
+      8390,
+      8391
+    ]
+  },
+  {
+    "grupo": 3287,
+    "nombre_ejemplo": "Hector Faustino Noyola Villalobos  ",
+    "cantidad": 2,
+    "ids": [
+      8401,
+      8402
+    ]
+  },
+  {
+    "grupo": 3288,
+    "nombre_ejemplo": "Dr. Raymundo Perez  ",
+    "cantidad": 2,
+    "ids": [
+      8403,
+      11634
+    ]
+  },
+  {
+    "grupo": 3298,
+    "nombre_ejemplo": "ERCK ACOSTA  ",
+    "cantidad": 2,
+    "ids": [
+      8418,
+      17343
+    ]
+  },
+  {
+    "grupo": 3303,
+    "nombre_ejemplo": "SAUL CAMPOS GOMEZ",
+    "cantidad": 2,
+    "ids": [
+      8433,
+      14154
+    ]
+  },
+  {
+    "grupo": 3312,
+    "nombre_ejemplo": "Francisco Del Valle  ",
+    "cantidad": 2,
+    "ids": [
+      8447,
+      8947
+    ]
+  },
+  {
+    "grupo": 3319,
+    "nombre_ejemplo": "Aleph Adel Dominguez  ",
+    "cantidad": 2,
+    "ids": [
+      8462,
+      14392
+    ]
+  },
+  {
+    "grupo": 3332,
+    "nombre_ejemplo": "Dr Alejandro Salazar  ",
+    "cantidad": 2,
+    "ids": [
+      8508,
+      11372
+    ]
+  },
+  {
+    "grupo": 3346,
+    "nombre_ejemplo": "Miguel De la Parra  ",
+    "cantidad": 2,
+    "ids": [
+      8536,
+      8537
+    ]
+  },
+  {
+    "grupo": 3347,
+    "nombre_ejemplo": "Dr. Roman Lopez Lopez  ",
+    "cantidad": 2,
+    "ids": [
+      8538,
+      18966
+    ]
+  },
+  {
+    "grupo": 3358,
+    "nombre_ejemplo": "Luz Elena Mojica  ",
+    "cantidad": 2,
+    "ids": [
+      8590,
+      8591
+    ]
+  },
+  {
+    "grupo": 3366,
+    "nombre_ejemplo": "DR. ROSSANO GARCIA",
+    "cantidad": 2,
+    "ids": [
+      8610,
+      14046
+    ]
+  },
+  {
+    "grupo": 3383,
+    "nombre_ejemplo": "CARLOS CASTILLO RODRIGUEZ  ",
+    "cantidad": 2,
+    "ids": [
+      8664,
+      13266
+    ]
+  },
+  {
+    "grupo": 3400,
+    "nombre_ejemplo": "Dr Ramiro Pereda Corvera  ",
+    "cantidad": 2,
+    "ids": [
+      8705,
+      8706
+    ]
+  },
+  {
+    "grupo": 3405,
+    "nombre_ejemplo": "Bardo Garrido Gutiérrez  ",
+    "cantidad": 2,
+    "ids": [
+      8731,
+      8732
+    ]
+  },
+  {
+    "grupo": 3406,
+    "nombre_ejemplo": "DR ALEJANDRO ESPINOZA GALVEZ  ",
+    "cantidad": 2,
+    "ids": [
+      8742,
+      8743
+    ]
+  },
+  {
+    "grupo": 3430,
+    "nombre_ejemplo": "Dr. Juan Rodríguez García  ",
+    "cantidad": 2,
+    "ids": [
+      8829,
+      8830
+    ]
+  },
+  {
+    "grupo": 3432,
+    "nombre_ejemplo": "Jaime Cisneros Méndez  ",
+    "cantidad": 2,
+    "ids": [
+      8832,
+      14303
+    ]
+  },
+  {
+    "grupo": 3433,
+    "nombre_ejemplo": "Marin  ",
+    "cantidad": 2,
+    "ids": [
+      8833,
+      9660
+    ]
+  },
+  {
+    "grupo": 3436,
+    "nombre_ejemplo": "Dr. José Cifuentes Osornio  ",
+    "cantidad": 2,
+    "ids": [
+      8872,
+      8873
+    ]
+  },
+  {
+    "grupo": 3439,
+    "nombre_ejemplo": "FRANCO KRAKAU GARCIA",
+    "cantidad": 2,
+    "ids": [
+      8890,
+      8891
+    ]
+  },
+  {
+    "grupo": 3441,
+    "nombre_ejemplo": "Raul Ro  ",
+    "cantidad": 2,
+    "ids": [
+      8896,
+      13203
+    ]
+  },
+  {
+    "grupo": 3444,
+    "nombre_ejemplo": "Dr. Salvador  ",
+    "cantidad": 2,
+    "ids": [
+      8901,
+      16111
+    ]
+  },
+  {
+    "grupo": 3451,
+    "nombre_ejemplo": "Marlene Sandoval  ",
+    "cantidad": 2,
+    "ids": [
+      8938,
+      8940
+    ]
+  },
+  {
+    "grupo": 3454,
+    "nombre_ejemplo": "ALFONSO CAO ROMERO ARROYO",
+    "cantidad": 2,
+    "ids": [
+      8946,
+      10821
+    ]
+  },
+  {
+    "grupo": 3463,
+    "nombre_ejemplo": "JUAN VAZQUEZ  ",
+    "cantidad": 2,
+    "ids": [
+      8974,
+      9519
+    ]
+  },
+  {
+    "grupo": 3471,
+    "nombre_ejemplo": "GERARDO MOTA CIENFUEGOS",
+    "cantidad": 2,
+    "ids": [
+      9009,
+      13934
+    ]
+  },
+  {
+    "grupo": 3476,
+    "nombre_ejemplo": "ALMA ROSA GARCIA NAJERA",
+    "cantidad": 2,
+    "ids": [
+      9025,
+      9026
+    ]
+  },
+  {
+    "grupo": 3485,
+    "nombre_ejemplo": "CARLOS ENRIQUE GALICIA GARCÍA",
+    "cantidad": 2,
+    "ids": [
+      9054,
+      15780
+    ]
+  },
+  {
+    "grupo": 3488,
+    "nombre_ejemplo": "DR. CLAUDIO RENE MONTES DE OCA ORELLANA",
+    "cantidad": 2,
+    "ids": [
+      9065,
+      13545
+    ]
+  },
+  {
+    "grupo": 3511,
+    "nombre_ejemplo": "Néstor Alejandro  ",
+    "cantidad": 2,
+    "ids": [
+      9130,
+      9131
+    ]
+  },
+  {
+    "grupo": 3515,
+    "nombre_ejemplo": "Roberto Damacio  ",
+    "cantidad": 2,
+    "ids": [
+      9150,
+      10971
+    ]
+  },
+  {
+    "grupo": 3519,
+    "nombre_ejemplo": "José Luis Pérez  ",
+    "cantidad": 2,
+    "ids": [
+      9159,
+      9160
+    ]
+  },
+  {
+    "grupo": 3520,
+    "nombre_ejemplo": "Ismael Venta  ",
+    "cantidad": 2,
+    "ids": [
+      9163,
+      11689
+    ]
+  },
+  {
+    "grupo": 3530,
+    "nombre_ejemplo": "Flavio Martinez  ",
+    "cantidad": 2,
+    "ids": [
+      9208,
+      14219
+    ]
+  },
+  {
+    "grupo": 3531,
+    "nombre_ejemplo": "MAURICIO DE LA FUENTE LIRA",
+    "cantidad": 2,
+    "ids": [
+      9241,
+      16592
+    ]
+  },
+  {
+    "grupo": 3542,
+    "nombre_ejemplo": "Arturo Flores  ",
+    "cantidad": 2,
+    "ids": [
+      9305,
+      9306
+    ]
+  },
+  {
+    "grupo": 3549,
+    "nombre_ejemplo": "Norberto Nicolás Martínez  ",
+    "cantidad": 2,
+    "ids": [
+      9326,
+      9414
+    ]
+  },
+  {
+    "grupo": 3555,
+    "nombre_ejemplo": "CINDY MALDONADO GARCIA",
+    "cantidad": 2,
+    "ids": [
+      9351,
+      18771
+    ]
+  },
+  {
+    "grupo": 3556,
+    "nombre_ejemplo": "JAVIER EDUARDO SPINOLA HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      9357,
+      12557
+    ]
+  },
+  {
+    "grupo": 3557,
+    "nombre_ejemplo": "EDUARDO JAIME RUIZ BALLESTEROS",
+    "cantidad": 2,
+    "ids": [
+      9360,
+      12136
+    ]
+  },
+  {
+    "grupo": 3559,
+    "nombre_ejemplo": "DANIEL MARTINEZ .",
+    "cantidad": 2,
+    "ids": [
+      9363,
+      14889
+    ]
+  },
+  {
+    "grupo": 3561,
+    "nombre_ejemplo": "Roberto Cisneros  ",
+    "cantidad": 2,
+    "ids": [
+      9369,
+      9372
+    ]
+  },
+  {
+    "grupo": 3568,
+    "nombre_ejemplo": "RAUL COCA NUÑEZ",
+    "cantidad": 2,
+    "ids": [
+      9394,
+      19731
+    ]
+  },
+  {
+    "grupo": 3578,
+    "nombre_ejemplo": "FRANCISCO CARLOS LIMA LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      9422,
+      11134
+    ]
+  },
+  {
+    "grupo": 3590,
+    "nombre_ejemplo": "Dra victoria Marchese  ",
+    "cantidad": 2,
+    "ids": [
+      9459,
+      19054
+    ]
+  },
+  {
+    "grupo": 3592,
+    "nombre_ejemplo": "JAIME AGUSTO MORALES PEREZ",
+    "cantidad": 2,
+    "ids": [
+      9468,
+      15365
+    ]
+  },
+  {
+    "grupo": 3594,
+    "nombre_ejemplo": "Brenda Berenice García Flores  ",
+    "cantidad": 2,
+    "ids": [
+      9470,
+      9471
+    ]
+  },
+  {
+    "grupo": 3599,
+    "nombre_ejemplo": "ARIAS LIMA ARENAS",
+    "cantidad": 2,
+    "ids": [
+      9491,
+      17846
+    ]
+  },
+  {
+    "grupo": 3600,
+    "nombre_ejemplo": "Dr. Arturo Mendez Bello  ",
+    "cantidad": 2,
+    "ids": [
+      9492,
+      9500
+    ]
+  },
+  {
+    "grupo": 3608,
+    "nombre_ejemplo": "RODRIGO LEON .",
+    "cantidad": 2,
+    "ids": [
+      9516,
+      16190
+    ]
+  },
+  {
+    "grupo": 3613,
+    "nombre_ejemplo": "Dr. José Juan Parra Salazar  ",
+    "cantidad": 2,
+    "ids": [
+      9538,
+      9539
+    ]
+  },
+  {
+    "grupo": 3614,
+    "nombre_ejemplo": "Genoveva Rodríguez Coello  ",
+    "cantidad": 2,
+    "ids": [
+      9541,
+      14909
+    ]
+  },
+  {
+    "grupo": 3618,
+    "nombre_ejemplo": "Onésimo Alberto Martínez Delgado  ",
+    "cantidad": 2,
+    "ids": [
+      9553,
+      10261
+    ]
+  },
+  {
+    "grupo": 3625,
+    "nombre_ejemplo": "XICOTENCATL PEREZ SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      9578,
+      15939
+    ]
+  },
+  {
+    "grupo": 3628,
+    "nombre_ejemplo": "MARIO EDUARDO SIERRA GARDUÑO",
+    "cantidad": 2,
+    "ids": [
+      9581,
+      9582
+    ]
+  },
+  {
+    "grupo": 3630,
+    "nombre_ejemplo": "MASAO KUME OMINE",
+    "cantidad": 2,
+    "ids": [
+      9586,
+      16681
+    ]
+  },
+  {
+    "grupo": 3641,
+    "nombre_ejemplo": "RAMON OLAVIDE AGUILAR",
+    "cantidad": 2,
+    "ids": [
+      9618,
+      15349
+    ]
+  },
+  {
+    "grupo": 3642,
+    "nombre_ejemplo": "MONTSERRAT LAMUÑO ENCORRADA",
+    "cantidad": 2,
+    "ids": [
+      9619,
+      13258
+    ]
+  },
+  {
+    "grupo": 3643,
+    "nombre_ejemplo": "José Carlos Valencia De Ita  ",
+    "cantidad": 2,
+    "ids": [
+      9622,
+      10046
+    ]
+  },
+  {
+    "grupo": 3644,
+    "nombre_ejemplo": "DR. DANIEL ARIAS LÓPEZ",
+    "cantidad": 2,
+    "ids": [
+      9623,
+      10882
+    ]
+  },
+  {
+    "grupo": 3645,
+    "nombre_ejemplo": "ROLANDO ANTONIO LOZANO MALDONADO",
+    "cantidad": 2,
+    "ids": [
+      9624,
+      11485
+    ]
+  },
+  {
+    "grupo": 3652,
+    "nombre_ejemplo": "FANNY STELLA HERRAN MOTTA",
+    "cantidad": 2,
+    "ids": [
+      9642,
+      9702
+    ]
+  },
+  {
+    "grupo": 3657,
+    "nombre_ejemplo": "DR. JUAN RAMON CERON GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      9648,
+      18263
+    ]
+  },
+  {
+    "grupo": 3658,
+    "nombre_ejemplo": "HECTOR NAVA LEGUA",
+    "cantidad": 2,
+    "ids": [
+      9655,
+      10126
+    ]
+  },
+  {
+    "grupo": 3676,
+    "nombre_ejemplo": "JULIA ALBERTO GORDILLO MENA",
+    "cantidad": 2,
+    "ids": [
+      9722,
+      10741
+    ]
+  },
+  {
+    "grupo": 3680,
+    "nombre_ejemplo": "JOSE HECTOR REYNALDO ARIAS CEBALLOS",
+    "cantidad": 2,
+    "ids": [
+      9733,
+      16477
+    ]
+  },
+  {
+    "grupo": 3686,
+    "nombre_ejemplo": "DR. ERICK SERVIN TORRES",
+    "cantidad": 2,
+    "ids": [
+      9742,
+      9744
+    ]
+  },
+  {
+    "grupo": 3698,
+    "nombre_ejemplo": "JORGE ALBERTO SALAZAR ANDRADE",
+    "cantidad": 2,
+    "ids": [
+      9771,
+      13259
+    ]
+  },
+  {
+    "grupo": 3700,
+    "nombre_ejemplo": "JORGE ARTURO ALATORRE ALEXANDER",
+    "cantidad": 2,
+    "ids": [
+      9777,
+      16633
+    ]
+  },
+  {
+    "grupo": 3701,
+    "nombre_ejemplo": "Dra. Liliana Portillo Robledo  ",
+    "cantidad": 2,
+    "ids": [
+      9778,
+      9779
+    ]
+  },
+  {
+    "grupo": 3706,
+    "nombre_ejemplo": "IRVING PARTIDA JUSTO",
+    "cantidad": 2,
+    "ids": [
+      9796,
+      11841
+    ]
+  },
+  {
+    "grupo": 3709,
+    "nombre_ejemplo": "CAROLINA GUTIERREZ SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      9802,
+      9803
+    ]
+  },
+  {
+    "grupo": 3711,
+    "nombre_ejemplo": "MARIA MERCEDES MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      9810,
+      9812
+    ]
+  },
+  {
+    "grupo": 3734,
+    "nombre_ejemplo": "LILIANA COATINO ZAPATA",
+    "cantidad": 2,
+    "ids": [
+      9870,
+      9871
+    ]
+  },
+  {
+    "grupo": 3739,
+    "nombre_ejemplo": "JORGE DAVID RUIZ QUINTANA",
+    "cantidad": 2,
+    "ids": [
+      9891,
+      9892
+    ]
+  },
+  {
+    "grupo": 3746,
+    "nombre_ejemplo": "Cesar Rosales  ",
+    "cantidad": 2,
+    "ids": [
+      9915,
+      10033
+    ]
+  },
+  {
+    "grupo": 3751,
+    "nombre_ejemplo": "EDUARDO ANTONIO MAAFS MOLINA",
+    "cantidad": 2,
+    "ids": [
+      9964,
+      13863
+    ]
+  },
+  {
+    "grupo": 3754,
+    "nombre_ejemplo": "SERGIO E. TREJO FERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      9969,
+      15415
+    ]
+  },
+  {
+    "grupo": 3756,
+    "nombre_ejemplo": "ALBERTO DIAZ ROMERO",
+    "cantidad": 2,
+    "ids": [
+      9974,
+      9975
+    ]
+  },
+  {
+    "grupo": 3774,
+    "nombre_ejemplo": "DR. JOSE LUIS GALVEZ  ",
+    "cantidad": 2,
+    "ids": [
+      10012,
+      16347
+    ]
+  },
+  {
+    "grupo": 3781,
+    "nombre_ejemplo": "LNCA MARIANA RUANOVA HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      10037,
+      11072
+    ]
+  },
+  {
+    "grupo": 3787,
+    "nombre_ejemplo": "JOSE HORACIO CANO CERVANTES",
+    "cantidad": 2,
+    "ids": [
+      10049,
+      10050
+    ]
+  },
+  {
+    "grupo": 3795,
+    "nombre_ejemplo": "CARLOS ALBERTO MURILLO PONCE",
+    "cantidad": 2,
+    "ids": [
+      10066,
+      10067
+    ]
+  },
+  {
+    "grupo": 3817,
+    "nombre_ejemplo": "LAURA FIGUEROA HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      10105,
+      16563
+    ]
+  },
+  {
+    "grupo": 3826,
+    "nombre_ejemplo": "Eduardo García Roldán  ",
+    "cantidad": 2,
+    "ids": [
+      10131,
+      15338
+    ]
+  },
+  {
+    "grupo": 3828,
+    "nombre_ejemplo": "YURIRIA GUDIÑO CELIS",
+    "cantidad": 2,
+    "ids": [
+      10140,
+      16225
+    ]
+  },
+  {
+    "grupo": 3830,
+    "nombre_ejemplo": "VICTOR ENRIQUE SERRANO MUÑOZ",
+    "cantidad": 2,
+    "ids": [
+      10150,
+      10151
+    ]
+  },
+  {
+    "grupo": 3832,
+    "nombre_ejemplo": "Dra Domínguez cocco  ",
+    "cantidad": 2,
+    "ids": [
+      10154,
+      10376
+    ]
+  },
+  {
+    "grupo": 3835,
+    "nombre_ejemplo": "Ángel Pedro Ramírez Moreno  ",
+    "cantidad": 2,
+    "ids": [
+      10167,
+      10185
+    ]
+  },
+  {
+    "grupo": 3844,
+    "nombre_ejemplo": "CLOVIS MAROUN MARUN",
+    "cantidad": 2,
+    "ids": [
+      10244,
+      10245
+    ]
+  },
+  {
+    "grupo": 3853,
+    "nombre_ejemplo": "MARIO IVAN VILLAGOMEZ FIGUEROA",
+    "cantidad": 2,
+    "ids": [
+      10291,
+      17727
+    ]
+  },
+  {
+    "grupo": 3854,
+    "nombre_ejemplo": "BRICIA VILLAFAÑE AGUILAR",
+    "cantidad": 2,
+    "ids": [
+      10320,
+      15020
+    ]
+  },
+  {
+    "grupo": 3862,
+    "nombre_ejemplo": "DR. RICARDO ALEMÁN CONTRERAS",
+    "cantidad": 2,
+    "ids": [
+      10347,
+      11840
+    ]
+  },
+  {
+    "grupo": 3865,
+    "nombre_ejemplo": "IGNACIO CARBAJAR SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      10354,
+      15167
+    ]
+  },
+  {
+    "grupo": 3870,
+    "nombre_ejemplo": "ERICK REYES MORELOS",
+    "cantidad": 2,
+    "ids": [
+      10381,
+      11480
+    ]
+  },
+  {
+    "grupo": 3882,
+    "nombre_ejemplo": "AARON TORRES  ",
+    "cantidad": 2,
+    "ids": [
+      10415,
+      17464
+    ]
+  },
+  {
+    "grupo": 3883,
+    "nombre_ejemplo": "JOSE ANTONIO LOPEZ ARAGON",
+    "cantidad": 2,
+    "ids": [
+      10416,
+      10417
+    ]
+  },
+  {
+    "grupo": 3890,
+    "nombre_ejemplo": "DR. BRINGAS  ",
+    "cantidad": 2,
+    "ids": [
+      10454,
+      11000
+    ]
+  },
+  {
+    "grupo": 3900,
+    "nombre_ejemplo": "José Luis Rondero  ",
+    "cantidad": 2,
+    "ids": [
+      10484,
+      10865
+    ]
+  },
+  {
+    "grupo": 3905,
+    "nombre_ejemplo": "ALEJANDRO LUQUE HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      10501,
+      14152
+    ]
+  },
+  {
+    "grupo": 3907,
+    "nombre_ejemplo": "Jorge Torres  ",
+    "cantidad": 2,
+    "ids": [
+      10503,
+      10504
+    ]
+  },
+  {
+    "grupo": 3914,
+    "nombre_ejemplo": "GABRIELA GONZALEZ .",
+    "cantidad": 2,
+    "ids": [
+      10532,
+      12942
+    ]
+  },
+  {
+    "grupo": 3920,
+    "nombre_ejemplo": "CUAHUTEMOC ROMERO LÓPEZ",
+    "cantidad": 2,
+    "ids": [
+      10545,
+      10860
+    ]
+  },
+  {
+    "grupo": 3931,
+    "nombre_ejemplo": "Yolanda Fernàndez  Cevada  ",
+    "cantidad": 2,
+    "ids": [
+      10575,
+      13342
+    ]
+  },
+  {
+    "grupo": 3933,
+    "nombre_ejemplo": "Uri Mora  ",
+    "cantidad": 2,
+    "ids": [
+      10581,
+      17738
+    ]
+  },
+  {
+    "grupo": 3974,
+    "nombre_ejemplo": "Margarita Aguirre Barbosa  ",
+    "cantidad": 2,
+    "ids": [
+      10730,
+      14214
+    ]
+  },
+  {
+    "grupo": 3991,
+    "nombre_ejemplo": "DR. ROBERTO CONTRERAS  ",
+    "cantidad": 2,
+    "ids": [
+      10799,
+      10800
+    ]
+  },
+  {
+    "grupo": 4004,
+    "nombre_ejemplo": "Dra Erika Gabriela Ramos Mota  ",
+    "cantidad": 2,
+    "ids": [
+      10840,
+      15924
+    ]
+  },
+  {
+    "grupo": 4038,
+    "nombre_ejemplo": "ROCIO FLORES LOPEZ  ",
+    "cantidad": 2,
+    "ids": [
+      10943,
+      10944
+    ]
+  },
+  {
+    "grupo": 4043,
+    "nombre_ejemplo": "JOHANNES BEJARANO HEREDIA  ",
+    "cantidad": 2,
+    "ids": [
+      10967,
+      10968
+    ]
+  },
+  {
+    "grupo": 4046,
+    "nombre_ejemplo": "DRA. NORMA MARCOS LOZANO  ",
+    "cantidad": 2,
+    "ids": [
+      10985,
+      10986
+    ]
+  },
+  {
+    "grupo": 4049,
+    "nombre_ejemplo": "ERNESTO ROBERTO SANCHEZ FORGACH",
+    "cantidad": 2,
+    "ids": [
+      11001,
+      15707
+    ]
+  },
+  {
+    "grupo": 4057,
+    "nombre_ejemplo": "Dr Rafael Ordaz  ",
+    "cantidad": 2,
+    "ids": [
+      11029,
+      11510
+    ]
+  },
+  {
+    "grupo": 4058,
+    "nombre_ejemplo": "Elizabeth huerta  ",
+    "cantidad": 2,
+    "ids": [
+      11030,
+      11121
+    ]
+  },
+  {
+    "grupo": 4059,
+    "nombre_ejemplo": "ENRIQUE SOSA CAMPOS",
+    "cantidad": 2,
+    "ids": [
+      11031,
+      11839
+    ]
+  },
+  {
+    "grupo": 4061,
+    "nombre_ejemplo": "Rene Escobedo Medina  ",
+    "cantidad": 2,
+    "ids": [
+      11034,
+      11052
+    ]
+  },
+  {
+    "grupo": 4070,
+    "nombre_ejemplo": "ROBERTO HERNANDEZ  ",
+    "cantidad": 2,
+    "ids": [
+      11058,
+      18878
+    ]
+  },
+  {
+    "grupo": 4078,
+    "nombre_ejemplo": "Elisa Ortega Jorda  ",
+    "cantidad": 2,
+    "ids": [
+      11086,
+      16289
+    ]
+  },
+  {
+    "grupo": 4093,
+    "nombre_ejemplo": "NALLELY PERLA SUSANA ALCANTARA MENA",
+    "cantidad": 2,
+    "ids": [
+      11159,
+      17014
+    ]
+  },
+  {
+    "grupo": 4098,
+    "nombre_ejemplo": "Pablo Juarez Ramirez  ",
+    "cantidad": 2,
+    "ids": [
+      11166,
+      16220
+    ]
+  },
+  {
+    "grupo": 4104,
+    "nombre_ejemplo": "ISRAEL AMADO YAIR MUÑOZ CONTRERAS",
+    "cantidad": 2,
+    "ids": [
+      11201,
+      18634
+    ]
+  },
+  {
+    "grupo": 4105,
+    "nombre_ejemplo": "René Vergara Takahashi  ",
+    "cantidad": 2,
+    "ids": [
+      11203,
+      11536
+    ]
+  },
+  {
+    "grupo": 4107,
+    "nombre_ejemplo": "Anabel González  ",
+    "cantidad": 2,
+    "ids": [
+      11208,
+      11209
+    ]
+  },
+  {
+    "grupo": 4114,
+    "nombre_ejemplo": "Andrea Castro  ",
+    "cantidad": 2,
+    "ids": [
+      11243,
+      12195
+    ]
+  },
+  {
+    "grupo": 4126,
+    "nombre_ejemplo": "Enrique Octavio Robles Ortega  ",
+    "cantidad": 2,
+    "ids": [
+      11295,
+      12705
+    ]
+  },
+  {
+    "grupo": 4128,
+    "nombre_ejemplo": "Dr Soto Priante  ",
+    "cantidad": 2,
+    "ids": [
+      11301,
+      12437
+    ]
+  },
+  {
+    "grupo": 4132,
+    "nombre_ejemplo": "César Juárez Pavón  ",
+    "cantidad": 2,
+    "ids": [
+      11316,
+      11396
+    ]
+  },
+  {
+    "grupo": 4141,
+    "nombre_ejemplo": "ADRIANA ELIZABETH LIVEAGA F",
+    "cantidad": 2,
+    "ids": [
+      11342,
+      14439
+    ]
+  },
+  {
+    "grupo": 4142,
+    "nombre_ejemplo": "DULCE PAULINA GOMEZ PEÑUÑURI",
+    "cantidad": 2,
+    "ids": [
+      11343,
+      17385
+    ]
+  },
+  {
+    "grupo": 4148,
+    "nombre_ejemplo": "Guillermo Serna Espejel  ",
+    "cantidad": 2,
+    "ids": [
+      11356,
+      11357
+    ]
+  },
+  {
+    "grupo": 4150,
+    "nombre_ejemplo": "CESAR OROZCO CERVANTES",
+    "cantidad": 2,
+    "ids": [
+      11365,
+      15975
+    ]
+  },
+  {
+    "grupo": 4156,
+    "nombre_ejemplo": "Dra Gabriala Zamora  ",
+    "cantidad": 2,
+    "ids": [
+      11386,
+      12953
+    ]
+  },
+  {
+    "grupo": 4157,
+    "nombre_ejemplo": "EDUARDO ROBERTO MARIN LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      11392,
+      12486
+    ]
+  },
+  {
+    "grupo": 4158,
+    "nombre_ejemplo": "ROBERTO ROSEL  ",
+    "cantidad": 2,
+    "ids": [
+      11411,
+      11576
+    ]
+  },
+  {
+    "grupo": 4164,
+    "nombre_ejemplo": "ALFONSO JAVIER GONZALEZ ALVAREZ",
+    "cantidad": 2,
+    "ids": [
+      11427,
+      16256
+    ]
+  },
+  {
+    "grupo": 4173,
+    "nombre_ejemplo": "Robin Carrera Garzón  ",
+    "cantidad": 2,
+    "ids": [
+      11463,
+      11464
+    ]
+  },
+  {
+    "grupo": 4175,
+    "nombre_ejemplo": "MIGUEL MORENO .",
+    "cantidad": 2,
+    "ids": [
+      11486,
+      17923
+    ]
+  },
+  {
+    "grupo": 4177,
+    "nombre_ejemplo": "Dra. Denisse Farfán  ",
+    "cantidad": 2,
+    "ids": [
+      11493,
+      14954
+    ]
+  },
+  {
+    "grupo": 4186,
+    "nombre_ejemplo": "D  ",
+    "cantidad": 2,
+    "ids": [
+      11523,
+      12286
+    ]
+  },
+  {
+    "grupo": 4197,
+    "nombre_ejemplo": "AGUSTIN DORANTES ARGANDAR",
+    "cantidad": 2,
+    "ids": [
+      11579,
+      16221
+    ]
+  },
+  {
+    "grupo": 4200,
+    "nombre_ejemplo": "Gustavo Pérez  ",
+    "cantidad": 2,
+    "ids": [
+      11596,
+      11597
+    ]
+  },
+  {
+    "grupo": 4209,
+    "nombre_ejemplo": "Cesar Gil R  ",
+    "cantidad": 2,
+    "ids": [
+      11629,
+      14596
+    ]
+  },
+  {
+    "grupo": 4212,
+    "nombre_ejemplo": "DR. BERNARDO AGUILAR",
+    "cantidad": 2,
+    "ids": [
+      11632,
+      14078
+    ]
+  },
+  {
+    "grupo": 4214,
+    "nombre_ejemplo": "Isaac Jiménez Covarrubias  ",
+    "cantidad": 2,
+    "ids": [
+      11635,
+      17742
+    ]
+  },
+  {
+    "grupo": 4219,
+    "nombre_ejemplo": "DRA. FABIOLA PERALTA GALINDO  ",
+    "cantidad": 2,
+    "ids": [
+      11667,
+      11668
+    ]
+  },
+  {
+    "grupo": 4222,
+    "nombre_ejemplo": "Victor Rafael Chacon Espinoza  ",
+    "cantidad": 2,
+    "ids": [
+      11682,
+      13538
+    ]
+  },
+  {
+    "grupo": 4226,
+    "nombre_ejemplo": "ROSA MARIA FUENTES FELICES",
+    "cantidad": 2,
+    "ids": [
+      11692,
+      19690
+    ]
+  },
+  {
+    "grupo": 4244,
+    "nombre_ejemplo": "JORGE ISRAEL RAMOS NERI",
+    "cantidad": 2,
+    "ids": [
+      11752,
+      17345
+    ]
+  },
+  {
+    "grupo": 4251,
+    "nombre_ejemplo": "DR. DAVID VÁZQUEZ ARROYO",
+    "cantidad": 2,
+    "ids": [
+      11772,
+      17474
+    ]
+  },
+  {
+    "grupo": 4252,
+    "nombre_ejemplo": "SYLVAIN COLLURA MERLIER",
+    "cantidad": 2,
+    "ids": [
+      11773,
+      15000
+    ]
+  },
+  {
+    "grupo": 4256,
+    "nombre_ejemplo": "Armando  ",
+    "cantidad": 2,
+    "ids": [
+      11796,
+      13293
+    ]
+  },
+  {
+    "grupo": 4261,
+    "nombre_ejemplo": "ALVARO HERRERA CANSECO",
+    "cantidad": 2,
+    "ids": [
+      11822,
+      11823
+    ]
+  },
+  {
+    "grupo": 4264,
+    "nombre_ejemplo": "BLANCA GUADALUPE TEMOXTLE ROQUE",
+    "cantidad": 2,
+    "ids": [
+      11831,
+      19626
+    ]
+  },
+  {
+    "grupo": 4286,
+    "nombre_ejemplo": "SAUL, ESQUIVEL ENRIQUEZ  ",
+    "cantidad": 2,
+    "ids": [
+      11899,
+      11900
+    ]
+  },
+  {
+    "grupo": 4300,
+    "nombre_ejemplo": "RODRIGO AGUILAR  ",
+    "cantidad": 2,
+    "ids": [
+      11940,
+      16567
+    ]
+  },
+  {
+    "grupo": 4301,
+    "nombre_ejemplo": "David M. Grossmean  ",
+    "cantidad": 2,
+    "ids": [
+      11941,
+      11942
+    ]
+  },
+  {
+    "grupo": 4312,
+    "nombre_ejemplo": "BEATRIZ HERNANDEZ MENDIETA",
+    "cantidad": 2,
+    "ids": [
+      11990,
+      19765
+    ]
+  },
+  {
+    "grupo": 4314,
+    "nombre_ejemplo": "ZULA YAZMIN VERA ECHEVERRIA",
+    "cantidad": 2,
+    "ids": [
+      11998,
+      12087
+    ]
+  },
+  {
+    "grupo": 4352,
+    "nombre_ejemplo": "DAVID OMAR ARRIAGA ZAVALA",
+    "cantidad": 2,
+    "ids": [
+      12121,
+      14332
+    ]
+  },
+  {
+    "grupo": 4377,
+    "nombre_ejemplo": "Eduardo Vergara  ",
+    "cantidad": 2,
+    "ids": [
+      12178,
+      12179
+    ]
+  },
+  {
+    "grupo": 4385,
+    "nombre_ejemplo": "BERTHA DE  LA TORRE SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      12200,
+      18648
+    ]
+  },
+  {
+    "grupo": 4388,
+    "nombre_ejemplo": "CESAR FRANCISCO GARCIA CARRAZCO",
+    "cantidad": 2,
+    "ids": [
+      12209,
+      17569
+    ]
+  },
+  {
+    "grupo": 4396,
+    "nombre_ejemplo": "ALMA DANIELA RAMIREZ APARICIO",
+    "cantidad": 2,
+    "ids": [
+      12226,
+      12351
+    ]
+  },
+  {
+    "grupo": 4407,
+    "nombre_ejemplo": "EMILIO LANDINI MALDONADO",
+    "cantidad": 2,
+    "ids": [
+      12243,
+      13354
+    ]
+  },
+  {
+    "grupo": 4415,
+    "nombre_ejemplo": "OSCAR GERARDO ARRIETA RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      12257,
+      15284
+    ]
+  },
+  {
+    "grupo": 4416,
+    "nombre_ejemplo": "MAGALY DENISE PEÑA ARRIAGA",
+    "cantidad": 2,
+    "ids": [
+      12258,
+      14922
+    ]
+  },
+  {
+    "grupo": 4424,
+    "nombre_ejemplo": "Víctor Hugo Ortega Z.  ",
+    "cantidad": 2,
+    "ids": [
+      12273,
+      15534
+    ]
+  },
+  {
+    "grupo": 4428,
+    "nombre_ejemplo": "Hazel Cordero  ",
+    "cantidad": 2,
+    "ids": [
+      12282,
+      15111
+    ]
+  },
+  {
+    "grupo": 4441,
+    "nombre_ejemplo": "LUIS MUÑOZ FERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      12304,
+      13388
+    ]
+  },
+  {
+    "grupo": 4489,
+    "nombre_ejemplo": "Ricardo Martín Fraga Minutti  ",
+    "cantidad": 2,
+    "ids": [
+      12423,
+      12433
+    ]
+  },
+  {
+    "grupo": 4506,
+    "nombre_ejemplo": "Leopoldo Galindo Cortés  ",
+    "cantidad": 2,
+    "ids": [
+      12463,
+      14230
+    ]
+  },
+  {
+    "grupo": 4514,
+    "nombre_ejemplo": "Dr. Emilio Kroepfly  ",
+    "cantidad": 2,
+    "ids": [
+      12510,
+      12511
+    ]
+  },
+  {
+    "grupo": 4518,
+    "nombre_ejemplo": "Tatiana Van der Heyden Pardo  ",
+    "cantidad": 2,
+    "ids": [
+      12521,
+      12649
+    ]
+  },
+  {
+    "grupo": 4525,
+    "nombre_ejemplo": "Andrés Rodríguez Faure  ",
+    "cantidad": 2,
+    "ids": [
+      12562,
+      12805
+    ]
+  },
+  {
+    "grupo": 4529,
+    "nombre_ejemplo": "Pablo Medel Roman  ",
+    "cantidad": 2,
+    "ids": [
+      12577,
+      12925
+    ]
+  },
+  {
+    "grupo": 4542,
+    "nombre_ejemplo": "Esthela Gonzalez  ",
+    "cantidad": 2,
+    "ids": [
+      12643,
+      18538
+    ]
+  },
+  {
+    "grupo": 4545,
+    "nombre_ejemplo": "Jorge Alberto Chazaro  ",
+    "cantidad": 2,
+    "ids": [
+      12662,
+      13345
+    ]
+  },
+  {
+    "grupo": 4553,
+    "nombre_ejemplo": "Alejandro Ruiz  ",
+    "cantidad": 2,
+    "ids": [
+      12695,
+      14994
+    ]
+  },
+  {
+    "grupo": 4555,
+    "nombre_ejemplo": "Elizabeth Bolio  ",
+    "cantidad": 2,
+    "ids": [
+      12707,
+      12708
+    ]
+  },
+  {
+    "grupo": 4556,
+    "nombre_ejemplo": "Sergio Reinoso  ",
+    "cantidad": 2,
+    "ids": [
+      12709,
+      17217
+    ]
+  },
+  {
+    "grupo": 4557,
+    "nombre_ejemplo": "Andrea Campos  ",
+    "cantidad": 2,
+    "ids": [
+      12717,
+      12718
+    ]
+  },
+  {
+    "grupo": 4558,
+    "nombre_ejemplo": "Tonatiuh Zavala Fernández  ",
+    "cantidad": 2,
+    "ids": [
+      12725,
+      13051
+    ]
+  },
+  {
+    "grupo": 4563,
+    "nombre_ejemplo": "Rogelio Grayeb  ",
+    "cantidad": 2,
+    "ids": [
+      12744,
+      12808
+    ]
+  },
+  {
+    "grupo": 4564,
+    "nombre_ejemplo": "Abel Mendoza Caraveo  ",
+    "cantidad": 2,
+    "ids": [
+      12750,
+      12872
+    ]
+  },
+  {
+    "grupo": 4569,
+    "nombre_ejemplo": "Yolanda Fernández  ",
+    "cantidad": 2,
+    "ids": [
+      12766,
+      14302
+    ]
+  },
+  {
+    "grupo": 4570,
+    "nombre_ejemplo": "Alfonso Maldonado  ",
+    "cantidad": 2,
+    "ids": [
+      12778,
+      12838
+    ]
+  },
+  {
+    "grupo": 4583,
+    "nombre_ejemplo": "Dr Miguel Angel Torres  ",
+    "cantidad": 2,
+    "ids": [
+      12827,
+      14233
+    ]
+  },
+  {
+    "grupo": 4584,
+    "nombre_ejemplo": "Norma Barrera  ",
+    "cantidad": 2,
+    "ids": [
+      12831,
+      17154
+    ]
+  },
+  {
+    "grupo": 4588,
+    "nombre_ejemplo": "Raúl Sansores  ",
+    "cantidad": 2,
+    "ids": [
+      12841,
+      12842
+    ]
+  },
+  {
+    "grupo": 4590,
+    "nombre_ejemplo": "Alma Teresa Oropeza  ",
+    "cantidad": 2,
+    "ids": [
+      12851,
+      12852
+    ]
+  },
+  {
+    "grupo": 4591,
+    "nombre_ejemplo": "Dr Adalberto Gonzalez  ",
+    "cantidad": 2,
+    "ids": [
+      12855,
+      12856
+    ]
+  },
+  {
+    "grupo": 4595,
+    "nombre_ejemplo": "Marco Antonio Santiago Carrillo  ",
+    "cantidad": 2,
+    "ids": [
+      12873,
+      15113
+    ]
+  },
+  {
+    "grupo": 4599,
+    "nombre_ejemplo": "GENARO ROMERO VALDERRABANO",
+    "cantidad": 2,
+    "ids": [
+      12897,
+      12898
+    ]
+  },
+  {
+    "grupo": 4611,
+    "nombre_ejemplo": "Rafael Dominguez Quintero  ",
+    "cantidad": 2,
+    "ids": [
+      12936,
+      12937
+    ]
+  },
+  {
+    "grupo": 4624,
+    "nombre_ejemplo": "Elia Jiménez  ",
+    "cantidad": 2,
+    "ids": [
+      12988,
+      12994
+    ]
+  },
+  {
+    "grupo": 4625,
+    "nombre_ejemplo": "Andrea Campos Vazquez  ",
+    "cantidad": 2,
+    "ids": [
+      12991,
+      12992
+    ]
+  },
+  {
+    "grupo": 4628,
+    "nombre_ejemplo": "GERARDO MONTORO HIDALGO",
+    "cantidad": 2,
+    "ids": [
+      13000,
+      15960
+    ]
+  },
+  {
+    "grupo": 4663,
+    "nombre_ejemplo": "DR. GREGORIO ZUBIETA FARRILL",
+    "cantidad": 2,
+    "ids": [
+      13110,
+      18529
+    ]
+  },
+  {
+    "grupo": 4669,
+    "nombre_ejemplo": "FERNANDO ITO  ",
+    "cantidad": 2,
+    "ids": [
+      13124,
+      14384
+    ]
+  },
+  {
+    "grupo": 4671,
+    "nombre_ejemplo": "Dr jeshua vergara  ",
+    "cantidad": 2,
+    "ids": [
+      13133,
+      13797
+    ]
+  },
+  {
+    "grupo": 4673,
+    "nombre_ejemplo": "CARLOS ALEJANDRO MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      13137,
+      17900
+    ]
+  },
+  {
+    "grupo": 4684,
+    "nombre_ejemplo": "Alejandro Lopez  ",
+    "cantidad": 2,
+    "ids": [
+      13161,
+      13313
+    ]
+  },
+  {
+    "grupo": 4685,
+    "nombre_ejemplo": "EUGENIA VAZQUEZ JUAREZ",
+    "cantidad": 2,
+    "ids": [
+      13172,
+      14146
+    ]
+  },
+  {
+    "grupo": 4694,
+    "nombre_ejemplo": "Jáuregui Vaquero Olivares  ",
+    "cantidad": 2,
+    "ids": [
+      13219,
+      13338
+    ]
+  },
+  {
+    "grupo": 4705,
+    "nombre_ejemplo": "DR. ARTURO ESPINOSA ALVAREZ",
+    "cantidad": 2,
+    "ids": [
+      13262,
+      18202
+    ]
+  },
+  {
+    "grupo": 4711,
+    "nombre_ejemplo": "DR. IGNACIO REYES URRUTIA",
+    "cantidad": 2,
+    "ids": [
+      13276,
+      14461
+    ]
+  },
+  {
+    "grupo": 4717,
+    "nombre_ejemplo": "José Antonio Soriano Sánchez  ",
+    "cantidad": 2,
+    "ids": [
+      13303,
+      17543
+    ]
+  },
+  {
+    "grupo": 4721,
+    "nombre_ejemplo": "Beatriz Uribe  ",
+    "cantidad": 2,
+    "ids": [
+      13318,
+      17722
+    ]
+  },
+  {
+    "grupo": 4722,
+    "nombre_ejemplo": "José Luis Carillo Flores  ",
+    "cantidad": 2,
+    "ids": [
+      13322,
+      13325
+    ]
+  },
+  {
+    "grupo": 4727,
+    "nombre_ejemplo": "JAZMIN ISABEL FIGUEROA VADILLO",
+    "cantidad": 2,
+    "ids": [
+      13335,
+      13817
+    ]
+  },
+  {
+    "grupo": 4730,
+    "nombre_ejemplo": "Uri de la mora  ",
+    "cantidad": 2,
+    "ids": [
+      13347,
+      18073
+    ]
+  },
+  {
+    "grupo": 4733,
+    "nombre_ejemplo": "DR. IVAN ALBERTO NAJERA RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      13350,
+      17691
+    ]
+  },
+  {
+    "grupo": 4762,
+    "nombre_ejemplo": "SALVADOR LUPERCIO LUEVANO",
+    "cantidad": 2,
+    "ids": [
+      13430,
+      14122
+    ]
+  },
+  {
+    "grupo": 4766,
+    "nombre_ejemplo": "Ma. ELENA ORTEGA DE LEÓN",
+    "cantidad": 2,
+    "ids": [
+      13441,
+      13456
+    ]
+  },
+  {
+    "grupo": 4768,
+    "nombre_ejemplo": "DR  ERIC JIMENEZ  ",
+    "cantidad": 2,
+    "ids": [
+      13446,
+      13447
+    ]
+  },
+  {
+    "grupo": 4780,
+    "nombre_ejemplo": "PABLO ESQUIVEL _",
+    "cantidad": 2,
+    "ids": [
+      13468,
+      13939
+    ]
+  },
+  {
+    "grupo": 4787,
+    "nombre_ejemplo": "CARLOS MARTIN GAYTAN MERCADO",
+    "cantidad": 2,
+    "ids": [
+      13485,
+      17037
+    ]
+  },
+  {
+    "grupo": 4788,
+    "nombre_ejemplo": "ARMANDO RAMIREZ LOZA",
+    "cantidad": 2,
+    "ids": [
+      13486,
+      13696
+    ]
+  },
+  {
+    "grupo": 4790,
+    "nombre_ejemplo": "ONO CONSULTORIA MEDICA",
+    "cantidad": 2,
+    "ids": [
+      13492,
+      13493
+    ]
+  },
+  {
+    "grupo": 4794,
+    "nombre_ejemplo": "ENRIQUE GONZALEZ GALLEGOS",
+    "cantidad": 2,
+    "ids": [
+      13514,
+      19243
+    ]
+  },
+  {
+    "grupo": 4796,
+    "nombre_ejemplo": "MARTIN CRUZ RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      13516,
+      16830
+    ]
+  },
+  {
+    "grupo": 4798,
+    "nombre_ejemplo": "ABELARDO OLIVO ESPARZA",
+    "cantidad": 2,
+    "ids": [
+      13518,
+      14170
+    ]
+  },
+  {
+    "grupo": 4801,
+    "nombre_ejemplo": "JOSÉ DE JESÚS CHAVEZ MARTÍNEZ",
+    "cantidad": 2,
+    "ids": [
+      13529,
+      15850
+    ]
+  },
+  {
+    "grupo": 4821,
+    "nombre_ejemplo": "Octavio Castelan  ",
+    "cantidad": 2,
+    "ids": [
+      13578,
+      14328
+    ]
+  },
+  {
+    "grupo": 4826,
+    "nombre_ejemplo": "Rosa Lidia Muñoz Tellez  ",
+    "cantidad": 2,
+    "ids": [
+      13590,
+      13594
+    ]
+  },
+  {
+    "grupo": 4836,
+    "nombre_ejemplo": "ROBERTO DAVID HERNÁNDEZ REYES",
+    "cantidad": 2,
+    "ids": [
+      13612,
+      18642
+    ]
+  },
+  {
+    "grupo": 4838,
+    "nombre_ejemplo": "ALBERTO OAYA VARGAS",
+    "cantidad": 2,
+    "ids": [
+      13623,
+      13624
+    ]
+  },
+  {
+    "grupo": 4847,
+    "nombre_ejemplo": "DR. JUAN CARLOS HERNANDEZ FONSECA",
+    "cantidad": 2,
+    "ids": [
+      13653,
+      14953
+    ]
+  },
+  {
+    "grupo": 4858,
+    "nombre_ejemplo": "OMAR PRIMITIVO RODRIGUEZ VERA",
+    "cantidad": 2,
+    "ids": [
+      13687,
+      14246
+    ]
+  },
+  {
+    "grupo": 4860,
+    "nombre_ejemplo": "LABORATORIO CLINICO PROFESIONAL Y BACTERIOLOGICO S.A",
+    "cantidad": 2,
+    "ids": [
+      13690,
+      13940
+    ]
+  },
+  {
+    "grupo": 4861,
+    "nombre_ejemplo": "ARTURO A. MOLINA GUZMÁN",
+    "cantidad": 2,
+    "ids": [
+      13692,
+      14144
+    ]
+  },
+  {
+    "grupo": 4863,
+    "nombre_ejemplo": "MANUEL AGUIRRE VALDEZ",
+    "cantidad": 2,
+    "ids": [
+      13694,
+      14156
+    ]
+  },
+  {
+    "grupo": 4864,
+    "nombre_ejemplo": "ALEJANDRO SALAZAR Y SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      13698,
+      18557
+    ]
+  },
+  {
+    "grupo": 4868,
+    "nombre_ejemplo": "JOVANNI TOCA VILLEGAS",
+    "cantidad": 2,
+    "ids": [
+      13704,
+      15388
+    ]
+  },
+  {
+    "grupo": 4876,
+    "nombre_ejemplo": "DENNIS LACAYO LEÑERO",
+    "cantidad": 2,
+    "ids": [
+      13713,
+      13943
+    ]
+  },
+  {
+    "grupo": 4883,
+    "nombre_ejemplo": "CRISTINA MARTINEZ PACHECO",
+    "cantidad": 2,
+    "ids": [
+      13726,
+      19819
+    ]
+  },
+  {
+    "grupo": 4885,
+    "nombre_ejemplo": "Dr Rubén Villegas  ",
+    "cantidad": 2,
+    "ids": [
+      13729,
+      13793
+    ]
+  },
+  {
+    "grupo": 4889,
+    "nombre_ejemplo": "Dr. Alfredo Carriles  ",
+    "cantidad": 2,
+    "ids": [
+      13734,
+      13735
+    ]
+  },
+  {
+    "grupo": 4902,
+    "nombre_ejemplo": "MARIO GONZALEZ FLORES",
+    "cantidad": 2,
+    "ids": [
+      13755,
+      18375
+    ]
+  },
+  {
+    "grupo": 4903,
+    "nombre_ejemplo": "LUIS MIGUEL CHAVEZ GÓMEZ",
+    "cantidad": 2,
+    "ids": [
+      13756,
+      19784
+    ]
+  },
+  {
+    "grupo": 4904,
+    "nombre_ejemplo": "FEDERICO GARCIA GARCIA",
+    "cantidad": 2,
+    "ids": [
+      13757,
+      18627
+    ]
+  },
+  {
+    "grupo": 4916,
+    "nombre_ejemplo": "JESUS ARMENTA .",
+    "cantidad": 2,
+    "ids": [
+      13779,
+      15350
+    ]
+  },
+  {
+    "grupo": 4920,
+    "nombre_ejemplo": "OMAR SERRANO VILLAMAYOR",
+    "cantidad": 2,
+    "ids": [
+      13794,
+      16578
+    ]
+  },
+  {
+    "grupo": 4923,
+    "nombre_ejemplo": "GILBERTO TENA ALVAREZ",
+    "cantidad": 2,
+    "ids": [
+      13798,
+      13978
+    ]
+  },
+  {
+    "grupo": 4982,
+    "nombre_ejemplo": "JORGE ALBERTO RUIZ MORALES",
+    "cantidad": 2,
+    "ids": [
+      13888,
+      15345
+    ]
+  },
+  {
+    "grupo": 4983,
+    "nombre_ejemplo": "ALBERTO SANTILLAN ARTOLOZAGA",
+    "cantidad": 2,
+    "ids": [
+      13889,
+      16573
+    ]
+  },
+  {
+    "grupo": 4991,
+    "nombre_ejemplo": "GEORGINA TORRES C.",
+    "cantidad": 2,
+    "ids": [
+      13898,
+      14047
+    ]
+  },
+  {
+    "grupo": 4992,
+    "nombre_ejemplo": "LEOPOLDO CESAR SERRANO DIAZ",
+    "cantidad": 2,
+    "ids": [
+      13899,
+      18138
+    ]
+  },
+  {
+    "grupo": 4993,
+    "nombre_ejemplo": "NOEL DIAZ .",
+    "cantidad": 2,
+    "ids": [
+      13901,
+      14119
+    ]
+  },
+  {
+    "grupo": 5001,
+    "nombre_ejemplo": "MARCO ANTONIO SERNA GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      13914,
+      14088
+    ]
+  },
+  {
+    "grupo": 5004,
+    "nombre_ejemplo": "JOSE LUIS LASTIRI BARRIOS",
+    "cantidad": 2,
+    "ids": [
+      13921,
+      18517
+    ]
+  },
+  {
+    "grupo": 5008,
+    "nombre_ejemplo": "MIGUEL ANGEL MARGAIN PAREDES",
+    "cantidad": 2,
+    "ids": [
+      13928,
+      15366
+    ]
+  },
+  {
+    "grupo": 5017,
+    "nombre_ejemplo": "PEDRO MARTÍNEZ .",
+    "cantidad": 2,
+    "ids": [
+      13942,
+      14731
+    ]
+  },
+  {
+    "grupo": 5018,
+    "nombre_ejemplo": "Dra. Gaby Zamora  ",
+    "cantidad": 2,
+    "ids": [
+      13944,
+      14110
+    ]
+  },
+  {
+    "grupo": 5023,
+    "nombre_ejemplo": "LUIS ALBERTO CABRERA .",
+    "cantidad": 2,
+    "ids": [
+      13956,
+      16034
+    ]
+  },
+  {
+    "grupo": 5028,
+    "nombre_ejemplo": "Jovani Bermejo Lepe",
+    "cantidad": 2,
+    "ids": [
+      13965,
+      14474
+    ]
+  },
+  {
+    "grupo": 5041,
+    "nombre_ejemplo": "JUAN  MANUEL MARTINEZ CORTES",
+    "cantidad": 2,
+    "ids": [
+      13986,
+      16109
+    ]
+  },
+  {
+    "grupo": 5069,
+    "nombre_ejemplo": "FRANSUE GARCIA MOLINA",
+    "cantidad": 2,
+    "ids": [
+      14027,
+      14693
+    ]
+  },
+  {
+    "grupo": 5092,
+    "nombre_ejemplo": "CARLOS GAITAN .",
+    "cantidad": 2,
+    "ids": [
+      14064,
+      15383
+    ]
+  },
+  {
+    "grupo": 5114,
+    "nombre_ejemplo": "DR. MISAEL ORTEGA GORDILLO",
+    "cantidad": 2,
+    "ids": [
+      14113,
+      16935
+    ]
+  },
+  {
+    "grupo": 5119,
+    "nombre_ejemplo": "RAUL ALENDRO LOPEZ SAUCEDO",
+    "cantidad": 2,
+    "ids": [
+      14123,
+      19616
+    ]
+  },
+  {
+    "grupo": 5172,
+    "nombre_ejemplo": "MILAGROS CLEMENTINA PEREZ QUINTANILLA",
+    "cantidad": 2,
+    "ids": [
+      14211,
+      16319
+    ]
+  },
+  {
+    "grupo": 5185,
+    "nombre_ejemplo": "FERNANDO LONGUEIRA ROSALES",
+    "cantidad": 2,
+    "ids": [
+      14243,
+      17710
+    ]
+  },
+  {
+    "grupo": 5190,
+    "nombre_ejemplo": "RH  ",
+    "cantidad": 2,
+    "ids": [
+      14255,
+      14329
+    ]
+  },
+  {
+    "grupo": 5203,
+    "nombre_ejemplo": "Dra. Perla Almazán Raya  ",
+    "cantidad": 2,
+    "ids": [
+      14277,
+      14289
+    ]
+  },
+  {
+    "grupo": 5207,
+    "nombre_ejemplo": "Elizabeth Ibarraran  ",
+    "cantidad": 2,
+    "ids": [
+      14286,
+      14367
+    ]
+  },
+  {
+    "grupo": 5219,
+    "nombre_ejemplo": "Dra. Alejandra Rodas Celis  ",
+    "cantidad": 2,
+    "ids": [
+      14310,
+      14475
+    ]
+  },
+  {
+    "grupo": 5223,
+    "nombre_ejemplo": "MIGUEL ANGEL ARAUJO MELENDEZ",
+    "cantidad": 2,
+    "ids": [
+      14321,
+      15966
+    ]
+  },
+  {
+    "grupo": 5226,
+    "nombre_ejemplo": "José Bashbush  ",
+    "cantidad": 2,
+    "ids": [
+      14336,
+      14426
+    ]
+  },
+  {
+    "grupo": 5237,
+    "nombre_ejemplo": "GUILLERMO ALBA MACIEL",
+    "cantidad": 2,
+    "ids": [
+      14358,
+      15340
+    ]
+  },
+  {
+    "grupo": 5239,
+    "nombre_ejemplo": "ÓSCAR RODRIGO ERAZO",
+    "cantidad": 2,
+    "ids": [
+      14360,
+      15544
+    ]
+  },
+  {
+    "grupo": 5243,
+    "nombre_ejemplo": "FRANCISCO JAVIER MAYORGA TERRAZAS  ",
+    "cantidad": 2,
+    "ids": [
+      14370,
+      14402
+    ]
+  },
+  {
+    "grupo": 5249,
+    "nombre_ejemplo": "ANTONIO ALBERTO RUIZ CANALES",
+    "cantidad": 2,
+    "ids": [
+      14397,
+      19417
+    ]
+  },
+  {
+    "grupo": 5250,
+    "nombre_ejemplo": "FELIX SALGADO  ",
+    "cantidad": 2,
+    "ids": [
+      14398,
+      14399
+    ]
+  },
+  {
+    "grupo": 5251,
+    "nombre_ejemplo": "Dr. Juan Gabriel Perez Montiel  ",
+    "cantidad": 2,
+    "ids": [
+      14404,
+      14632
+    ]
+  },
+  {
+    "grupo": 5255,
+    "nombre_ejemplo": "Javier Ferro  ",
+    "cantidad": 2,
+    "ids": [
+      14413,
+      14449
+    ]
+  },
+  {
+    "grupo": 5262,
+    "nombre_ejemplo": "ROBERTO I. ROMERO DIAZ",
+    "cantidad": 2,
+    "ids": [
+      14427,
+      15152
+    ]
+  },
+  {
+    "grupo": 5272,
+    "nombre_ejemplo": "DR. IGNACIO DEL RIO SUAREZ",
+    "cantidad": 2,
+    "ids": [
+      14450,
+      19034
+    ]
+  },
+  {
+    "grupo": 5274,
+    "nombre_ejemplo": "DRA. MARLENE LIZBETH ZAMORA RAMÍREZ",
+    "cantidad": 2,
+    "ids": [
+      14452,
+      14634
+    ]
+  },
+  {
+    "grupo": 5284,
+    "nombre_ejemplo": "DR. GUSTAVO GALICIA NEGRETE",
+    "cantidad": 2,
+    "ids": [
+      14468,
+      19015
+    ]
+  },
+  {
+    "grupo": 5292,
+    "nombre_ejemplo": "DRA. MARIA INES YT CASTORENA",
+    "cantidad": 2,
+    "ids": [
+      14478,
+      19804
+    ]
+  },
+  {
+    "grupo": 5293,
+    "nombre_ejemplo": "IVAN ROMERICO GONZALEZ",
+    "cantidad": 2,
+    "ids": [
+      14479,
+      15214
+    ]
+  },
+  {
+    "grupo": 5299,
+    "nombre_ejemplo": "DR. PABLO JOSE ARIZA VILLARO",
+    "cantidad": 2,
+    "ids": [
+      14494,
+      14514
+    ]
+  },
+  {
+    "grupo": 5303,
+    "nombre_ejemplo": "DRA. GABRIELA LEON FLORES",
+    "cantidad": 2,
+    "ids": [
+      14498,
+      16739
+    ]
+  },
+  {
+    "grupo": 5305,
+    "nombre_ejemplo": "DRA. ADRIANA MERCEDES ACUÑA EUAN",
+    "cantidad": 2,
+    "ids": [
+      14500,
+      17006
+    ]
+  },
+  {
+    "grupo": 5340,
+    "nombre_ejemplo": "ARMANDO RAMÍREZ CARRASCO",
+    "cantidad": 2,
+    "ids": [
+      14592,
+      14593
+    ]
+  },
+  {
+    "grupo": 5355,
+    "nombre_ejemplo": "DRA. GUADALUPE GUERRERO REYES",
+    "cantidad": 2,
+    "ids": [
+      14615,
+      16955
+    ]
+  },
+  {
+    "grupo": 5361,
+    "nombre_ejemplo": "DRA. BERENICE FLORES MALDONADO",
+    "cantidad": 2,
+    "ids": [
+      14626,
+      14970
+    ]
+  },
+  {
+    "grupo": 5377,
+    "nombre_ejemplo": "Surizadith  ",
+    "cantidad": 2,
+    "ids": [
+      14671,
+      14672
+    ]
+  },
+  {
+    "grupo": 5388,
+    "nombre_ejemplo": "HORACIO ORTEGA PINEDA",
+    "cantidad": 2,
+    "ids": [
+      14686,
+      14714
+    ]
+  },
+  {
+    "grupo": 5401,
+    "nombre_ejemplo": "DRA. LAURA VANESA RODRIGUEZ ROCHA",
+    "cantidad": 2,
+    "ids": [
+      14716,
+      14971
+    ]
+  },
+  {
+    "grupo": 5410,
+    "nombre_ejemplo": "NESTOR GOMEZ MALDONADO",
+    "cantidad": 2,
+    "ids": [
+      14735,
+      14780
+    ]
+  },
+  {
+    "grupo": 5425,
+    "nombre_ejemplo": "DAVID VÁLDEZ CABALLERO",
+    "cantidad": 2,
+    "ids": [
+      14757,
+      15175
+    ]
+  },
+  {
+    "grupo": 5426,
+    "nombre_ejemplo": "DRA. BERTHA  INES SALDIVAR CORNEJO",
+    "cantidad": 2,
+    "ids": [
+      14759,
+      16682
+    ]
+  },
+  {
+    "grupo": 5438,
+    "nombre_ejemplo": "DR. LUIS JERONIMO GARCIA TORRES",
+    "cantidad": 2,
+    "ids": [
+      14774,
+      19060
+    ]
+  },
+  {
+    "grupo": 5441,
+    "nombre_ejemplo": "CARLA SANCHEZ RIOS",
+    "cantidad": 2,
+    "ids": [
+      14779,
+      14836
+    ]
+  },
+  {
+    "grupo": 5449,
+    "nombre_ejemplo": "DRA. ITZEL NALLELY ALVARADO MALDONADO",
+    "cantidad": 2,
+    "ids": [
+      14794,
+      18874
+    ]
+  },
+  {
+    "grupo": 5457,
+    "nombre_ejemplo": "MARCEL ALEJANDRO SANABRIA GONZÁLEZ",
+    "cantidad": 2,
+    "ids": [
+      14805,
+      14926
+    ]
+  },
+  {
+    "grupo": 5458,
+    "nombre_ejemplo": "DRA. IVONNE SAMANTHA GARCÍA LÓPEZ",
+    "cantidad": 2,
+    "ids": [
+      14806,
+      16065
+    ]
+  },
+  {
+    "grupo": 5461,
+    "nombre_ejemplo": "JOSE ANTONIO RUIZ PALACIOS",
+    "cantidad": 2,
+    "ids": [
+      14810,
+      15552
+    ]
+  },
+  {
+    "grupo": 5463,
+    "nombre_ejemplo": "DR. JUAN ANTONIO VILLANUEVA HERRERO",
+    "cantidad": 2,
+    "ids": [
+      14813,
+      18210
+    ]
+  },
+  {
+    "grupo": 5473,
+    "nombre_ejemplo": "DR. DANIEL VARELA VALENZUELA  ",
+    "cantidad": 2,
+    "ids": [
+      14827,
+      19925
+    ]
+  },
+  {
+    "grupo": 5476,
+    "nombre_ejemplo": "ALBERTO RAMIREZ ROMERO",
+    "cantidad": 2,
+    "ids": [
+      14830,
+      14883
+    ]
+  },
+  {
+    "grupo": 5481,
+    "nombre_ejemplo": "DR. JESSICA JAZMIN BETANCOURT FERREYRA",
+    "cantidad": 2,
+    "ids": [
+      14838,
+      19779
+    ]
+  },
+  {
+    "grupo": 5484,
+    "nombre_ejemplo": "ANGEL ALBA CASTRO",
+    "cantidad": 2,
+    "ids": [
+      14843,
+      15501
+    ]
+  },
+  {
+    "grupo": 5489,
+    "nombre_ejemplo": "JOSÉ IVANHOE MINOR SÁNCHEZ",
+    "cantidad": 2,
+    "ids": [
+      14849,
+      18045
+    ]
+  },
+  {
+    "grupo": 5507,
+    "nombre_ejemplo": "ABRIL MONTES  ",
+    "cantidad": 2,
+    "ids": [
+      14878,
+      17989
+    ]
+  },
+  {
+    "grupo": 5508,
+    "nombre_ejemplo": "SHAJID EMMANUELLE PEREZ SOTO",
+    "cantidad": 2,
+    "ids": [
+      14879,
+      18925
+    ]
+  },
+  {
+    "grupo": 5530,
+    "nombre_ejemplo": "DRA. MELISSA DESIREE FLORIDA MEJIA MENDOZA",
+    "cantidad": 2,
+    "ids": [
+      14919,
+      17308
+    ]
+  },
+  {
+    "grupo": 5532,
+    "nombre_ejemplo": "DRA. PAULINA VALDES AGUERREBESE",
+    "cantidad": 2,
+    "ids": [
+      14924,
+      16978
+    ]
+  },
+  {
+    "grupo": 5535,
+    "nombre_ejemplo": "JUAN DE DIOS DEL CASTILLO C.",
+    "cantidad": 2,
+    "ids": [
+      14929,
+      17029
+    ]
+  },
+  {
+    "grupo": 5540,
+    "nombre_ejemplo": "DR. JUAN CARLOS FLORES RAYA",
+    "cantidad": 2,
+    "ids": [
+      14937,
+      14938
+    ]
+  },
+  {
+    "grupo": 5541,
+    "nombre_ejemplo": "JUAN CARLOS LARA CASTAÑEDA",
+    "cantidad": 2,
+    "ids": [
+      14939,
+      14940
+    ]
+  },
+  {
+    "grupo": 5544,
+    "nombre_ejemplo": "VIRGILIO REVERA BARRAGAN",
+    "cantidad": 2,
+    "ids": [
+      14943,
+      18258
+    ]
+  },
+  {
+    "grupo": 5556,
+    "nombre_ejemplo": "Lisseth Gómez Ricárdez  ",
+    "cantidad": 2,
+    "ids": [
+      14964,
+      14965
+    ]
+  },
+  {
+    "grupo": 5563,
+    "nombre_ejemplo": "DRA. FATIMA GONZALEZ JAUREGUI DIAZ",
+    "cantidad": 2,
+    "ids": [
+      14976,
+      19656
+    ]
+  },
+  {
+    "grupo": 5564,
+    "nombre_ejemplo": "BRENDA MARTELL .",
+    "cantidad": 2,
+    "ids": [
+      14977,
+      19404
+    ]
+  },
+  {
+    "grupo": 5565,
+    "nombre_ejemplo": "Dr. Arturo Frías  ",
+    "cantidad": 2,
+    "ids": [
+      14978,
+      14995
+    ]
+  },
+  {
+    "grupo": 5567,
+    "nombre_ejemplo": "JORGE CARLOS LOPEZ VALLEJO",
+    "cantidad": 2,
+    "ids": [
+      14980,
+      18021
+    ]
+  },
+  {
+    "grupo": 5576,
+    "nombre_ejemplo": "CHRISTIAN GONZALEZ CERVANTES",
+    "cantidad": 2,
+    "ids": [
+      14990,
+      16142
+    ]
+  },
+  {
+    "grupo": 5578,
+    "nombre_ejemplo": "Isaac jimenez  ",
+    "cantidad": 2,
+    "ids": [
+      14993,
+      17590
+    ]
+  },
+  {
+    "grupo": 5597,
+    "nombre_ejemplo": "JUAN HERNANDEZ .",
+    "cantidad": 2,
+    "ids": [
+      15085,
+      18367
+    ]
+  },
+  {
+    "grupo": 5598,
+    "nombre_ejemplo": "Amaury Alejandro Trejo Rivas",
+    "cantidad": 2,
+    "ids": [
+      15086,
+      19670
+    ]
+  },
+  {
+    "grupo": 5603,
+    "nombre_ejemplo": "ROBERT PELAEZ LUENGAS",
+    "cantidad": 2,
+    "ids": [
+      15095,
+      17601
+    ]
+  },
+  {
+    "grupo": 5635,
+    "nombre_ejemplo": "DR. ALAN MARTIN MONDRAGON LÓPEZ",
+    "cantidad": 2,
+    "ids": [
+      15143,
+      15954
+    ]
+  },
+  {
+    "grupo": 5644,
+    "nombre_ejemplo": "IRENE LOPEZ DE LA CRUZ",
+    "cantidad": 2,
+    "ids": [
+      15154,
+      18372
+    ]
+  },
+  {
+    "grupo": 5652,
+    "nombre_ejemplo": "CHRISTIAN IVAN SANTANDER BECERRA",
+    "cantidad": 2,
+    "ids": [
+      15173,
+      18526
+    ]
+  },
+  {
+    "grupo": 5655,
+    "nombre_ejemplo": "DR GABRIEL ALBERTO GARCIA CASTILLO",
+    "cantidad": 2,
+    "ids": [
+      15180,
+      17032
+    ]
+  },
+  {
+    "grupo": 5656,
+    "nombre_ejemplo": "Yaara Soriano  ",
+    "cantidad": 2,
+    "ids": [
+      15187,
+      16920
+    ]
+  },
+  {
+    "grupo": 5660,
+    "nombre_ejemplo": "RAYMUNDO ARTURO CASTRO ALVAREZ",
+    "cantidad": 2,
+    "ids": [
+      15192,
+      16255
+    ]
+  },
+  {
+    "grupo": 5675,
+    "nombre_ejemplo": "JULIA ANGELINA SAENZ FRIAS",
+    "cantidad": 2,
+    "ids": [
+      15222,
+      16386
+    ]
+  },
+  {
+    "grupo": 5677,
+    "nombre_ejemplo": "DR.FREDY CHABLE MONTERO",
+    "cantidad": 2,
+    "ids": [
+      15227,
+      17196
+    ]
+  },
+  {
+    "grupo": 5700,
+    "nombre_ejemplo": "RICARDO REYES BARAJES",
+    "cantidad": 2,
+    "ids": [
+      15258,
+      18866
+    ]
+  },
+  {
+    "grupo": 5715,
+    "nombre_ejemplo": "DR MARIO ALBERTO TAYLOR MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      15276,
+      18000
+    ]
+  },
+  {
+    "grupo": 5731,
+    "nombre_ejemplo": "IVONNE CAROLIN PÉREZ REYNOSO",
+    "cantidad": 2,
+    "ids": [
+      15298,
+      18910
+    ]
+  },
+  {
+    "grupo": 5737,
+    "nombre_ejemplo": "JOSE VIRAMONTES REYES",
+    "cantidad": 2,
+    "ids": [
+      15310,
+      16454
+    ]
+  },
+  {
+    "grupo": 5740,
+    "nombre_ejemplo": "DRA.HILDA ALEJANDRA MANZON CASTREJO",
+    "cantidad": 2,
+    "ids": [
+      15313,
+      16775
+    ]
+  },
+  {
+    "grupo": 5741,
+    "nombre_ejemplo": "JOSÉ ANTONIO LÓPEZ MARTÍNEZ",
+    "cantidad": 2,
+    "ids": [
+      15314,
+      16267
+    ]
+  },
+  {
+    "grupo": 5761,
+    "nombre_ejemplo": "DR. HECTOR ARIAS CEBALLOS  ",
+    "cantidad": 2,
+    "ids": [
+      15348,
+      15403
+    ]
+  },
+  {
+    "grupo": 5787,
+    "nombre_ejemplo": "MERCEDES DEL PILAR ALVAREZ GORI",
+    "cantidad": 2,
+    "ids": [
+      15389,
+      16787
+    ]
+  },
+  {
+    "grupo": 5819,
+    "nombre_ejemplo": "JOEL ORIHUELA ORIHUELA",
+    "cantidad": 2,
+    "ids": [
+      15432,
+      19118
+    ]
+  },
+  {
+    "grupo": 5823,
+    "nombre_ejemplo": "José Martín Humberto Villegas Robles  ",
+    "cantidad": 2,
+    "ids": [
+      15436,
+      15437
+    ]
+  },
+  {
+    "grupo": 5841,
+    "nombre_ejemplo": "RENA ISABEL BOHORQUEZ MEZA",
+    "cantidad": 2,
+    "ids": [
+      15467,
+      15637
+    ]
+  },
+  {
+    "grupo": 5846,
+    "nombre_ejemplo": "FERNANDO ARANDA SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      15473,
+      19189
+    ]
+  },
+  {
+    "grupo": 5849,
+    "nombre_ejemplo": "DRA. ALICIA GARMENDIA REBOLLEDO  ",
+    "cantidad": 2,
+    "ids": [
+      15477,
+      16375
+    ]
+  },
+  {
+    "grupo": 5857,
+    "nombre_ejemplo": "DOCTORA MARTELL .",
+    "cantidad": 2,
+    "ids": [
+      15490,
+      15491
+    ]
+  },
+  {
+    "grupo": 5858,
+    "nombre_ejemplo": "DANIELLA GÓMEZ PUE",
+    "cantidad": 2,
+    "ids": [
+      15493,
+      18224
+    ]
+  },
+  {
+    "grupo": 5883,
+    "nombre_ejemplo": "Leopoldo Galindo  ",
+    "cantidad": 2,
+    "ids": [
+      15531,
+      15585
+    ]
+  },
+  {
+    "grupo": 5894,
+    "nombre_ejemplo": "DR. JOSÉ DANIEL FLORES ALATRISTE",
+    "cantidad": 2,
+    "ids": [
+      15551,
+      15864
+    ]
+  },
+  {
+    "grupo": 5901,
+    "nombre_ejemplo": "DR. CHRISTIAN LUIS SALINAS OCAMPO",
+    "cantidad": 2,
+    "ids": [
+      15562,
+      18495
+    ]
+  },
+  {
+    "grupo": 5913,
+    "nombre_ejemplo": "DR. JUAN ANTONIO GUTIERREZ OCHOA",
+    "cantidad": 2,
+    "ids": [
+      15581,
+      18522
+    ]
+  },
+  {
+    "grupo": 5916,
+    "nombre_ejemplo": "ALEJANDRA REBOLLEDO .",
+    "cantidad": 2,
+    "ids": [
+      15586,
+      15769
+    ]
+  },
+  {
+    "grupo": 5919,
+    "nombre_ejemplo": "Angélica Ponce  ",
+    "cantidad": 2,
+    "ids": [
+      15589,
+      16003
+    ]
+  },
+  {
+    "grupo": 5920,
+    "nombre_ejemplo": "GUILLERMO J. RUIZ .",
+    "cantidad": 2,
+    "ids": [
+      15590,
+      19272
+    ]
+  },
+  {
+    "grupo": 5952,
+    "nombre_ejemplo": "Hector Alcala  ",
+    "cantidad": 2,
+    "ids": [
+      15645,
+      16917
+    ]
+  },
+  {
+    "grupo": 5964,
+    "nombre_ejemplo": "JOSÉ CARLOS FERNÁNDEZ GARRIDO",
+    "cantidad": 2,
+    "ids": [
+      15659,
+      15660
+    ]
+  },
+  {
+    "grupo": 5988,
+    "nombre_ejemplo": "DR.RENIER ARANGO DELGADO",
+    "cantidad": 2,
+    "ids": [
+      15701,
+      16315
+    ]
+  },
+  {
+    "grupo": 5993,
+    "nombre_ejemplo": "DR. OCTAVIO CEDILLO LEY",
+    "cantidad": 2,
+    "ids": [
+      15708,
+      16193
+    ]
+  },
+  {
+    "grupo": 5995,
+    "nombre_ejemplo": "Lic. Maricarmen Maza  ",
+    "cantidad": 2,
+    "ids": [
+      15711,
+      15727
+    ]
+  },
+  {
+    "grupo": 6008,
+    "nombre_ejemplo": "GUSTAVO AGUIRRE RAMOS",
+    "cantidad": 2,
+    "ids": [
+      15726,
+      19889
+    ]
+  },
+  {
+    "grupo": 6016,
+    "nombre_ejemplo": "Lic. Maza  ",
+    "cantidad": 2,
+    "ids": [
+      15737,
+      15738
+    ]
+  },
+  {
+    "grupo": 6030,
+    "nombre_ejemplo": "DR. ALEJANDRO PASTRANA MURGÍA",
+    "cantidad": 2,
+    "ids": [
+      15762,
+      18676
+    ]
+  },
+  {
+    "grupo": 6031,
+    "nombre_ejemplo": "PABLO JOAQUÍN CERVANTES MONDRAGÓN",
+    "cantidad": 2,
+    "ids": [
+      15763,
+      18494
+    ]
+  },
+  {
+    "grupo": 6035,
+    "nombre_ejemplo": "Christian Ortega González  ",
+    "cantidad": 2,
+    "ids": [
+      15770,
+      15929
+    ]
+  },
+  {
+    "grupo": 6044,
+    "nombre_ejemplo": "ALEJANDRA SALAZAR PEREZ",
+    "cantidad": 2,
+    "ids": [
+      15787,
+      18388
+    ]
+  },
+  {
+    "grupo": 6049,
+    "nombre_ejemplo": "MANUEL CERÓN RODRÍGUEZ",
+    "cantidad": 2,
+    "ids": [
+      15793,
+      15852
+    ]
+  },
+  {
+    "grupo": 6054,
+    "nombre_ejemplo": "JOSÉ ERNESTO ESTRADA AGUILA",
+    "cantidad": 2,
+    "ids": [
+      15799,
+      18548
+    ]
+  },
+  {
+    "grupo": 6064,
+    "nombre_ejemplo": "GERARDO ESPINOZA ESPARZA",
+    "cantidad": 2,
+    "ids": [
+      15812,
+      16976
+    ]
+  },
+  {
+    "grupo": 6082,
+    "nombre_ejemplo": "DR. FRANCISCO JAVIER RODRÍGUEZ ABARCA",
+    "cantidad": 2,
+    "ids": [
+      15835,
+      19329
+    ]
+  },
+  {
+    "grupo": 6083,
+    "nombre_ejemplo": "DR. AGUSTÍN REYES ROMERO",
+    "cantidad": 2,
+    "ids": [
+      15836,
+      18078
+    ]
+  },
+  {
+    "grupo": 6090,
+    "nombre_ejemplo": "DR. FRANCISCO JAVIER BORRRAJO CARBAJAL",
+    "cantidad": 2,
+    "ids": [
+      15846,
+      18132
+    ]
+  },
+  {
+    "grupo": 6109,
+    "nombre_ejemplo": "FERNANDO URQUIZA Y CONDE",
+    "cantidad": 2,
+    "ids": [
+      15879,
+      16305
+    ]
+  },
+  {
+    "grupo": 6111,
+    "nombre_ejemplo": "ANTONIO GUILLERMO ZALDIVAR NEAL",
+    "cantidad": 2,
+    "ids": [
+      15881,
+      15937
+    ]
+  },
+  {
+    "grupo": 6115,
+    "nombre_ejemplo": "DR. MARIO MARTÍNEZ RUÍZ",
+    "cantidad": 2,
+    "ids": [
+      15888,
+      17962
+    ]
+  },
+  {
+    "grupo": 6122,
+    "nombre_ejemplo": "DR. GABRIEL MUÑOZ LUMBRERAS",
+    "cantidad": 2,
+    "ids": [
+      15895,
+      15984
+    ]
+  },
+  {
+    "grupo": 6173,
+    "nombre_ejemplo": "ILIANA MARTINEZ .",
+    "cantidad": 2,
+    "ids": [
+      15970,
+      16668
+    ]
+  },
+  {
+    "grupo": 6176,
+    "nombre_ejemplo": "JOSÉ ALEJANDRO RIVERA RAMÍREZ",
+    "cantidad": 2,
+    "ids": [
+      15974,
+      17300
+    ]
+  },
+  {
+    "grupo": 6178,
+    "nombre_ejemplo": "Dr. Emanuel Rendón  ",
+    "cantidad": 2,
+    "ids": [
+      15978,
+      15981
+    ]
+  },
+  {
+    "grupo": 6207,
+    "nombre_ejemplo": "DR. JACOBO CHOY GÓMEZ",
+    "cantidad": 2,
+    "ids": [
+      16011,
+      16521
+    ]
+  },
+  {
+    "grupo": 6214,
+    "nombre_ejemplo": "DRA. MARINA SAEZ CASTELLANOS",
+    "cantidad": 2,
+    "ids": [
+      16021,
+      18232
+    ]
+  },
+  {
+    "grupo": 6221,
+    "nombre_ejemplo": "ADRIANA CRISTINA SANCHEZ GAMEZ",
+    "cantidad": 2,
+    "ids": [
+      16030,
+      16271
+    ]
+  },
+  {
+    "grupo": 6223,
+    "nombre_ejemplo": "DRA. PENNELOPE ISSEL CASANOVA LÓPEZ",
+    "cantidad": 2,
+    "ids": [
+      16035,
+      17153
+    ]
+  },
+  {
+    "grupo": 6227,
+    "nombre_ejemplo": "MARTIN CEREZO PALAFOX  ",
+    "cantidad": 2,
+    "ids": [
+      16039,
+      16311
+    ]
+  },
+  {
+    "grupo": 6231,
+    "nombre_ejemplo": "DRA. ALEJANDRA NÚÑEZ VENZOR",
+    "cantidad": 2,
+    "ids": [
+      16043,
+      17974
+    ]
+  },
+  {
+    "grupo": 6242,
+    "nombre_ejemplo": "DELIA VIRGINIA CRUZ RODRÍGUEZ",
+    "cantidad": 2,
+    "ids": [
+      16057,
+      17432
+    ]
+  },
+  {
+    "grupo": 6243,
+    "nombre_ejemplo": "SERGIO ALBERTO VILLA",
+    "cantidad": 2,
+    "ids": [
+      16058,
+      16642
+    ]
+  },
+  {
+    "grupo": 6254,
+    "nombre_ejemplo": "GERARDO MARTINEZ PONCE",
+    "cantidad": 2,
+    "ids": [
+      16070,
+      16834
+    ]
+  },
+  {
+    "grupo": 6278,
+    "nombre_ejemplo": "DRA. CARLA ROMINA ILLANES ITURRI",
+    "cantidad": 2,
+    "ids": [
+      16101,
+      19303
+    ]
+  },
+  {
+    "grupo": 6314,
+    "nombre_ejemplo": "JULIETA MARGARITA SOTELO ORTIZ",
+    "cantidad": 2,
+    "ids": [
+      16152,
+      17632
+    ]
+  },
+  {
+    "grupo": 6343,
+    "nombre_ejemplo": "MANUEL ANGEL PEREZ CORRO",
+    "cantidad": 2,
+    "ids": [
+      16187,
+      16826
+    ]
+  },
+  {
+    "grupo": 6348,
+    "nombre_ejemplo": "DRA. RACHEL FISZMAN AMORA",
+    "cantidad": 2,
+    "ids": [
+      16194,
+      16195
+    ]
+  },
+  {
+    "grupo": 6383,
+    "nombre_ejemplo": "ALAN ULISES CISNEROS CASTRO",
+    "cantidad": 2,
+    "ids": [
+      16246,
+      18612
+    ]
+  },
+  {
+    "grupo": 6385,
+    "nombre_ejemplo": "JESÚS GUILLERMO PÉREZ FONSECA",
+    "cantidad": 2,
+    "ids": [
+      16248,
+      16520
+    ]
+  },
+  {
+    "grupo": 6398,
+    "nombre_ejemplo": "CESAR ESPEJEL VALDES",
+    "cantidad": 2,
+    "ids": [
+      16265,
+      18415
+    ]
+  },
+  {
+    "grupo": 6414,
+    "nombre_ejemplo": "DRA. DANIELA PERALTA CHARPENEL",
+    "cantidad": 2,
+    "ids": [
+      16285,
+      19197
+    ]
+  },
+  {
+    "grupo": 6454,
+    "nombre_ejemplo": "MIRIAM BELTRAN LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      16344,
+      17053
+    ]
+  },
+  {
+    "grupo": 6461,
+    "nombre_ejemplo": "SALOMON MORALES REGALADO",
+    "cantidad": 2,
+    "ids": [
+      16352,
+      16451
+    ]
+  },
+  {
+    "grupo": 6486,
+    "nombre_ejemplo": "Armando Loya Galindo  ",
+    "cantidad": 2,
+    "ids": [
+      16382,
+      19110
+    ]
+  },
+  {
+    "grupo": 6489,
+    "nombre_ejemplo": "FERNADO CAHUANTZI JARDON",
+    "cantidad": 2,
+    "ids": [
+      16385,
+      19606
+    ]
+  },
+  {
+    "grupo": 6492,
+    "nombre_ejemplo": "MONNTSERRAT ARIADNA DEL CASTILLO RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      16390,
+      17030
+    ]
+  },
+  {
+    "grupo": 6520,
+    "nombre_ejemplo": "Dra Teresa Navarrete  ",
+    "cantidad": 2,
+    "ids": [
+      16428,
+      16447
+    ]
+  },
+  {
+    "grupo": 6526,
+    "nombre_ejemplo": "YOLANDA TSUJMADSA REYES VILLASANA",
+    "cantidad": 2,
+    "ids": [
+      16437,
+      17181
+    ]
+  },
+  {
+    "grupo": 6531,
+    "nombre_ejemplo": "VICTOR MANUEL MUCIENTES AVELLANADA",
+    "cantidad": 2,
+    "ids": [
+      16445,
+      17785
+    ]
+  },
+  {
+    "grupo": 6554,
+    "nombre_ejemplo": "DIANE AGUILAR Y MENDEZ",
+    "cantidad": 2,
+    "ids": [
+      16484,
+      16485
+    ]
+  },
+  {
+    "grupo": 6569,
+    "nombre_ejemplo": "DR. JOSE ALEJANDRO AVALOS BRACHO",
+    "cantidad": 2,
+    "ids": [
+      16509,
+      18193
+    ]
+  },
+  {
+    "grupo": 6573,
+    "nombre_ejemplo": "YAHIR ERNESTO HERNANDEZ RINCON",
+    "cantidad": 2,
+    "ids": [
+      16514,
+      17757
+    ]
+  },
+  {
+    "grupo": 6597,
+    "nombre_ejemplo": "KARLA ALEJANDRA SANTOS JASSO",
+    "cantidad": 2,
+    "ids": [
+      16548,
+      19782
+    ]
+  },
+  {
+    "grupo": 6623,
+    "nombre_ejemplo": "FERNANDA VERA ARELLANO",
+    "cantidad": 2,
+    "ids": [
+      16585,
+      17865
+    ]
+  },
+  {
+    "grupo": 6652,
+    "nombre_ejemplo": "DRA. ELDA ESMERALDA GUDALUPE GODOY DE DAHBURA",
+    "cantidad": 2,
+    "ids": [
+      16632,
+      19688
+    ]
+  },
+  {
+    "grupo": 6656,
+    "nombre_ejemplo": "MONTSERRAT LOPEZ VITE",
+    "cantidad": 2,
+    "ids": [
+      16638,
+      19823
+    ]
+  },
+  {
+    "grupo": 6683,
+    "nombre_ejemplo": "ARIADNA ANNETE ALVELAIS ARZAMENDI",
+    "cantidad": 2,
+    "ids": [
+      16676,
+      16714
+    ]
+  },
+  {
+    "grupo": 6690,
+    "nombre_ejemplo": "MARCO ANTONIO LOERA TORRES",
+    "cantidad": 2,
+    "ids": [
+      16691,
+      18591
+    ]
+  },
+  {
+    "grupo": 6699,
+    "nombre_ejemplo": "Luis Salvador Rodríguez Guadarrama",
+    "cantidad": 2,
+    "ids": [
+      16707,
+      17242
+    ]
+  },
+  {
+    "grupo": 6714,
+    "nombre_ejemplo": "DRA. MYRNA SOURAYE GODÍNES ENRÍQUEZ",
+    "cantidad": 2,
+    "ids": [
+      16727,
+      18542
+    ]
+  },
+  {
+    "grupo": 6715,
+    "nombre_ejemplo": "DR. EDUARDO FIGUEROA PÉREZ",
+    "cantidad": 2,
+    "ids": [
+      16728,
+      19707
+    ]
+  },
+  {
+    "grupo": 6733,
+    "nombre_ejemplo": "FRANCISCO DE ITA MEJIA",
+    "cantidad": 2,
+    "ids": [
+      16751,
+      17770
+    ]
+  },
+  {
+    "grupo": 6740,
+    "nombre_ejemplo": "Cuamatzi  ",
+    "cantidad": 2,
+    "ids": [
+      16760,
+      16765
+    ]
+  },
+  {
+    "grupo": 6765,
+    "nombre_ejemplo": "VICENTE ARTURO SALDAÑA QUIROZ",
+    "cantidad": 2,
+    "ids": [
+      16801,
+      16818
+    ]
+  },
+  {
+    "grupo": 6776,
+    "nombre_ejemplo": "MARIO ALBERTO MARTINEZ RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      16815,
+      17301
+    ]
+  },
+  {
+    "grupo": 6780,
+    "nombre_ejemplo": "JOHN FERNANDO RODRIGUEZ PATZI",
+    "cantidad": 2,
+    "ids": [
+      16821,
+      17026
+    ]
+  },
+  {
+    "grupo": 6781,
+    "nombre_ejemplo": "RICARDO DANIEL ROMERO MORELOS",
+    "cantidad": 2,
+    "ids": [
+      16822,
+      16850
+    ]
+  },
+  {
+    "grupo": 6813,
+    "nombre_ejemplo": "Dr. Enrique Cházaro Estañol  ",
+    "cantidad": 2,
+    "ids": [
+      16865,
+      17132
+    ]
+  },
+  {
+    "grupo": 6851,
+    "nombre_ejemplo": "ARMENUI MARROQUIN MORALES",
+    "cantidad": 2,
+    "ids": [
+      16915,
+      18773
+    ]
+  },
+  {
+    "grupo": 6876,
+    "nombre_ejemplo": "Dr Jaime Hidalgo  ",
+    "cantidad": 2,
+    "ids": [
+      16961,
+      17031
+    ]
+  },
+  {
+    "grupo": 6907,
+    "nombre_ejemplo": "LAURA ESMERALDA GONZALEZ LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      17008,
+      17492
+    ]
+  },
+  {
+    "grupo": 6939,
+    "nombre_ejemplo": "Hector Hugo  Escutia Cuevas",
+    "cantidad": 2,
+    "ids": [
+      17064,
+      19460
+    ]
+  },
+  {
+    "grupo": 6943,
+    "nombre_ejemplo": "RICARDO GONZALEZ DE ANDA",
+    "cantidad": 2,
+    "ids": [
+      17075,
+      19582
+    ]
+  },
+  {
+    "grupo": 6990,
+    "nombre_ejemplo": "MARÍA DE LOURDES HERNÁNDEZ DURÁN",
+    "cantidad": 2,
+    "ids": [
+      17171,
+      17449
+    ]
+  },
+  {
+    "grupo": 7029,
+    "nombre_ejemplo": "DRA. KAREN YADHIRA SANCHEZ LASTRA",
+    "cantidad": 2,
+    "ids": [
+      17235,
+      18057
+    ]
+  },
+  {
+    "grupo": 7052,
+    "nombre_ejemplo": "MAURICIO MUÑOZ RAVELL",
+    "cantidad": 2,
+    "ids": [
+      17271,
+      18633
+    ]
+  },
+  {
+    "grupo": 7056,
+    "nombre_ejemplo": "JORGE GERARDO OVIEDO ORTEGA",
+    "cantidad": 2,
+    "ids": [
+      17277,
+      17781
+    ]
+  },
+  {
+    "grupo": 7058,
+    "nombre_ejemplo": "Sara Elizabeth Cameras Melchor",
+    "cantidad": 2,
+    "ids": [
+      17279,
+      17645
+    ]
+  },
+  {
+    "grupo": 7088,
+    "nombre_ejemplo": "DR. ENRIQUE FERNANDEZ CASTRO",
+    "cantidad": 2,
+    "ids": [
+      17327,
+      18544
+    ]
+  },
+  {
+    "grupo": 7130,
+    "nombre_ejemplo": "FERNANDO MINCHACA SILVA",
+    "cantidad": 2,
+    "ids": [
+      17412,
+      19114
+    ]
+  },
+  {
+    "grupo": 7131,
+    "nombre_ejemplo": "DRA. VERÓNICA ENSASTIGA CASTILLO",
+    "cantidad": 2,
+    "ids": [
+      17413,
+      18987
+    ]
+  },
+  {
+    "grupo": 7141,
+    "nombre_ejemplo": "DR. SAMUEL GOVEA PELAEZ",
+    "cantidad": 2,
+    "ids": [
+      17434,
+      18080
+    ]
+  },
+  {
+    "grupo": 7144,
+    "nombre_ejemplo": "DR. JOSE NICOLAS GARCIA MARTIN DEL CMAPO",
+    "cantidad": 2,
+    "ids": [
+      17437,
+      17458
+    ]
+  },
+  {
+    "grupo": 7148,
+    "nombre_ejemplo": "LUIS ARTURO CUEVA MEZO",
+    "cantidad": 2,
+    "ids": [
+      17443,
+      19096
+    ]
+  },
+  {
+    "grupo": 7159,
+    "nombre_ejemplo": "ARIADNA B HEREDIA PULIDO",
+    "cantidad": 2,
+    "ids": [
+      17462,
+      19256
+    ]
+  },
+  {
+    "grupo": 7160,
+    "nombre_ejemplo": "MAURICIO ERIK VARGAS CUAUTLE",
+    "cantidad": 2,
+    "ids": [
+      17465,
+      18746
+    ]
+  },
+  {
+    "grupo": 7168,
+    "nombre_ejemplo": "MANUEL ALEJANDRO MONTES MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      17480,
+      18959
+    ]
+  },
+  {
+    "grupo": 7183,
+    "nombre_ejemplo": "RAFAEL LEAL GUSTAMANTE  ",
+    "cantidad": 2,
+    "ids": [
+      17514,
+      19018
+    ]
+  },
+  {
+    "grupo": 7191,
+    "nombre_ejemplo": "Luis Felipe Garcia Viveros",
+    "cantidad": 2,
+    "ids": [
+      17526,
+      18324
+    ]
+  },
+  {
+    "grupo": 7206,
+    "nombre_ejemplo": "DR. JORGE D. MUÑOZ HINOJOSA  ",
+    "cantidad": 2,
+    "ids": [
+      17550,
+      17986
+    ]
+  },
+  {
+    "grupo": 7221,
+    "nombre_ejemplo": "JULIETA PEREZ ROMO  ",
+    "cantidad": 2,
+    "ids": [
+      17571,
+      17919
+    ]
+  },
+  {
+    "grupo": 7228,
+    "nombre_ejemplo": "ANA PAOLA SANCHEZ MANY",
+    "cantidad": 2,
+    "ids": [
+      17582,
+      17583
+    ]
+  },
+  {
+    "grupo": 7236,
+    "nombre_ejemplo": "DR. ANDRES ALBERTO MERCADO POMPA",
+    "cantidad": 2,
+    "ids": [
+      17602,
+      18124
+    ]
+  },
+  {
+    "grupo": 7254,
+    "nombre_ejemplo": "DORI DAISY RIVERA OLIVA",
+    "cantidad": 2,
+    "ids": [
+      17636,
+      18980
+    ]
+  },
+  {
+    "grupo": 7285,
+    "nombre_ejemplo": "RICARDO HERIBERTO OROZCO ANGULO",
+    "cantidad": 2,
+    "ids": [
+      17695,
+      18989
+    ]
+  },
+  {
+    "grupo": 7290,
+    "nombre_ejemplo": "JAZMIN GABRIELA HERNANDEZ MUÑOZ  ",
+    "cantidad": 2,
+    "ids": [
+      17701,
+      18656
+    ]
+  },
+  {
+    "grupo": 7303,
+    "nombre_ejemplo": "CESAR AZCARRAGA  ",
+    "cantidad": 2,
+    "ids": [
+      17726,
+      17736
+    ]
+  },
+  {
+    "grupo": 7312,
+    "nombre_ejemplo": "ENRIQUE  HANFF LARA BARRAGAN",
+    "cantidad": 2,
+    "ids": [
+      17741,
+      18658
+    ]
+  },
+  {
+    "grupo": 7332,
+    "nombre_ejemplo": "DIANA LAURA HERNANDEZ ALEJANDRO  ",
+    "cantidad": 2,
+    "ids": [
+      17776,
+      19591
+    ]
+  },
+  {
+    "grupo": 7359,
+    "nombre_ejemplo": "DRA. CINTHIA MONSERRAT CUELLAR MARTÍNEZ",
+    "cantidad": 2,
+    "ids": [
+      17824,
+      19844
+    ]
+  },
+  {
+    "grupo": 7365,
+    "nombre_ejemplo": "RAFAEL CAMARILLO LOPEZ",
+    "cantidad": 2,
+    "ids": [
+      17840,
+      19389
+    ]
+  },
+  {
+    "grupo": 7367,
+    "nombre_ejemplo": "GENARO ESPEJO SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      17844,
+      19716
+    ]
+  },
+  {
+    "grupo": 7417,
+    "nombre_ejemplo": "VERONICA BEMUDEZ BALBUENA Y GUSTAVO CASTAÑEDA PEREZ  ",
+    "cantidad": 2,
+    "ids": [
+      17937,
+      17938
+    ]
+  },
+  {
+    "grupo": 7440,
+    "nombre_ejemplo": "JULIO CESAR LEONARDO .",
+    "cantidad": 2,
+    "ids": [
+      17982,
+      19620
+    ]
+  },
+  {
+    "grupo": 7501,
+    "nombre_ejemplo": "SERGIO VILLALOBOS ACOSTA",
+    "cantidad": 2,
+    "ids": [
+      18100,
+      18971
+    ]
+  },
+  {
+    "grupo": 7506,
+    "nombre_ejemplo": "DR. CARLOS GARCÍA HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      18109,
+      18351
+    ]
+  },
+  {
+    "grupo": 7571,
+    "nombre_ejemplo": "MONSERRAT BARROS CARLOS",
+    "cantidad": 2,
+    "ids": [
+      18217,
+      19767
+    ]
+  },
+  {
+    "grupo": 7613,
+    "nombre_ejemplo": "FERNANDO DIAZ MEDINA",
+    "cantidad": 2,
+    "ids": [
+      18311,
+      19831
+    ]
+  },
+  {
+    "grupo": 7617,
+    "nombre_ejemplo": "BEATRIZ VENTURA MORALES  ",
+    "cantidad": 2,
+    "ids": [
+      18321,
+      19994
+    ]
+  },
+  {
+    "grupo": 7679,
+    "nombre_ejemplo": "LEONARDO ROMAN HUERTA",
+    "cantidad": 2,
+    "ids": [
+      18469,
+      18555
+    ]
+  },
+  {
+    "grupo": 7686,
+    "nombre_ejemplo": "DRA. CANALES  ",
+    "cantidad": 2,
+    "ids": [
+      18479,
+      18560
+    ]
+  },
+  {
+    "grupo": 7697,
+    "nombre_ejemplo": "ANDREA GARCIA VARGAS",
+    "cantidad": 2,
+    "ids": [
+      18498,
+      18907
+    ]
+  },
+  {
+    "grupo": 7730,
+    "nombre_ejemplo": "CORAL GARCÍA  ",
+    "cantidad": 2,
+    "ids": [
+      18566,
+      18791
+    ]
+  },
+  {
+    "grupo": 7764,
+    "nombre_ejemplo": "MARIA DE LOS ANGELES HERRERA RAMIREZ",
+    "cantidad": 2,
+    "ids": [
+      18643,
+      19381
+    ]
+  },
+  {
+    "grupo": 7777,
+    "nombre_ejemplo": "NATALIA MARTINEZ  ",
+    "cantidad": 2,
+    "ids": [
+      18674,
+      18675
+    ]
+  },
+  {
+    "grupo": 7798,
+    "nombre_ejemplo": "LUIS ANTONIO CABRERA MIRANDA",
+    "cantidad": 2,
+    "ids": [
+      18717,
+      18764
+    ]
+  },
+  {
+    "grupo": 7810,
+    "nombre_ejemplo": "STAPHANNIE JOSELLIN RAMÍREZ AYALA",
+    "cantidad": 2,
+    "ids": [
+      18734,
+      19771
+    ]
+  },
+  {
+    "grupo": 7831,
+    "nombre_ejemplo": "CARMEN BALVINA LUGO ALVAREZ  ",
+    "cantidad": 2,
+    "ids": [
+      18783,
+      19279
+    ]
+  },
+  {
+    "grupo": 7848,
+    "nombre_ejemplo": "LAURA EDITH GONZALEZ RODRIGUEZ",
+    "cantidad": 2,
+    "ids": [
+      18827,
+      19135
+    ]
+  },
+  {
+    "grupo": 7865,
+    "nombre_ejemplo": "DRA. GUADALLUPE ORALIA CALDERON MARTINEZ",
+    "cantidad": 2,
+    "ids": [
+      18868,
+      18965
+    ]
+  },
+  {
+    "grupo": 7868,
+    "nombre_ejemplo": "MARIN BETHBIRAI RIVERA",
+    "cantidad": 2,
+    "ids": [
+      18880,
+      18915
+    ]
+  },
+  {
+    "grupo": 7891,
+    "nombre_ejemplo": "JOSE SALVADOR REYES SALINAS",
+    "cantidad": 2,
+    "ids": [
+      18929,
+      19209
+    ]
+  },
+  {
+    "grupo": 7904,
+    "nombre_ejemplo": "LETICIA SOFIA NAVARRETE VAZQUEZ  ",
+    "cantidad": 2,
+    "ids": [
+      18957,
+      18976
+    ]
+  },
+  {
+    "grupo": 7916,
+    "nombre_ejemplo": "DR. MIGUEL ANGEL MARTINEZ AMBROCIO  ",
+    "cantidad": 2,
+    "ids": [
+      18981,
+      19012
+    ]
+  },
+  {
+    "grupo": 8036,
+    "nombre_ejemplo": "JOSE FRANCISCO LOPEZ SANCHEZ",
+    "cantidad": 2,
+    "ids": [
+      19213,
+      19867
+    ]
+  },
+  {
+    "grupo": 8057,
+    "nombre_ejemplo": "ANDRES MONTESINOS  ",
+    "cantidad": 2,
+    "ids": [
+      19249,
+      19250
+    ]
+  },
+  {
+    "grupo": 8132,
+    "nombre_ejemplo": "OLGA GEORGINA ALVAREZ KRAUSS",
+    "cantidad": 2,
+    "ids": [
+      19470,
+      19833
+    ]
+  },
+  {
+    "grupo": 8145,
+    "nombre_ejemplo": "BRENDA LETICIA GONZALEZ GARCIA",
+    "cantidad": 2,
+    "ids": [
+      19531,
+      19879
+    ]
+  },
+  {
+    "grupo": 8211,
+    "nombre_ejemplo": "DANIEL HASFIELD SARABIA",
+    "cantidad": 2,
+    "ids": [
+      19645,
+      19753
+    ]
+  },
+  {
+    "grupo": 8213,
+    "nombre_ejemplo": "DANIEL MOTOLA KABA",
+    "cantidad": 2,
+    "ids": [
+      19649,
+      19825
+    ]
+  },
+  {
+    "grupo": 8265,
+    "nombre_ejemplo": "RAFAEL COREY CANO",
+    "cantidad": 2,
+    "ids": [
+      19746,
+      19862
+    ]
+  },
+  {
+    "grupo": 8285,
+    "nombre_ejemplo": "ALEJANDRO NOLASCO HERNANDEZ",
+    "cantidad": 2,
+    "ids": [
+      19777,
+      19796
+    ]
+  },
+  {
+    "grupo": 8327,
+    "nombre_ejemplo": "Santiago Toscano Igartua",
+    "cantidad": 2,
+    "ids": [
+      19866,
+      19869
+    ]
+  },
+  {
+    "grupo": 8329,
+    "nombre_ejemplo": "PABLO FLORES SANTIAGO",
+    "cantidad": 2,
+    "ids": [
+      19870,
+      19957
+    ]
+  },
+  {
+    "grupo": 8330,
+    "nombre_ejemplo": "Irving Jasiel Lovera Zaldivar",
+    "cantidad": 2,
+    "ids": [
+      19871,
+      19872
+    ]
+  },
+  {
+    "grupo": 8377,
+    "nombre_ejemplo": "Dra. Alma Diana Huerta López  ",
+    "cantidad": 2,
+    "ids": [
+      19950,
+      19956
+    ]
+  }
+]
